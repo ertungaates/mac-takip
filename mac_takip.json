@@ -44,21 +44,6 @@
       "tercih": "KG VAR (Canli)",
       "tercih_orani": 1.65,
       "saat_sirala": "07.12 22:45"
-    },
-    "401882778": {
-      "id": "401882778",
-      "lig": "all",
-      "durum": "CANLI (44')",
-      "state": "in",
-      "ev": "Sevilla",
-      "skor": "2 - 1",
-      "dep": "Málaga",
-      "ev_gol": 2,
-      "dep_gol": 1,
-      "oranlar": "1.83 / 2.82 / 5.35",
-      "tercih": "3.5 UST (Canli)",
-      "tercih_orani": 1.55,
-      "saat_sirala": "07.12 23:00"
     }
   },
   "son_skorlar": {
