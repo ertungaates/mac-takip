@@ -1,0 +1,26 @@
+name: Canli Mac 7/24 Takip
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  takip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Maclari Kontrol Et
+        run: python bulut_takip.py
+      - name: Guncel Skorlari Kaydet
+        run: |
+          git config user.name "MacTakipBot"
+          git config user.email "bot@https://github.com"
+          git add mac_takip.json
+          git commit -m "Skor guncelleme" || exit 0
+          git push
