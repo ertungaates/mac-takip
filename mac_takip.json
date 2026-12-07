@@ -44,21 +44,6 @@
       "tercih": "1.5 UST (Canli)",
       "tercih_orani": 1.48,
       "saat_sirala": "07.12 21:15"
-    },
-    "401875011": {
-      "id": "401875011",
-      "lig": "all",
-      "durum": "CANLI (46')",
-      "state": "in",
-      "ev": "Venezia",
-      "skor": "0 - 1",
-      "dep": "Sassuolo",
-      "ev_gol": 0,
-      "dep_gol": 1,
-      "oranlar": "3.27 / 2.06 / 3.39",
-      "tercih": "KG VAR (Canli)",
-      "tercih_orani": 1.65,
-      "saat_sirala": "07.12 20:30"
     }
   },
   "son_skorlar": {
