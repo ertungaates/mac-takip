@@ -14,36 +14,6 @@
       "tercih": "1.5 UST (Canli)",
       "tercih_orani": 1.48,
       "saat_sirala": "07.12 21:15"
-    },
-    "401874729": {
-      "id": "401874729",
-      "lig": "all",
-      "durum": "CANLI (37')",
-      "state": "in",
-      "ev": "Viborg",
-      "skor": "2 - 0",
-      "dep": "Sønderjyske",
-      "ev_gol": 2,
-      "dep_gol": 0,
-      "oranlar": "1.71 / 3.08 / 5.63",
-      "tercih": "KG VAR (Canli)",
-      "tercih_orani": 1.65,
-      "saat_sirala": "07.12 21:00"
-    },
-    "401912578": {
-      "id": "401912578",
-      "lig": "all",
-      "durum": "CANLI (20')",
-      "state": "in",
-      "ev": "Al Hilal",
-      "skor": "0 - 0",
-      "dep": "Al Ain",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "2.48 / 4.74 / 2.12",
-      "tercih": "1.5 UST (Canli)",
-      "tercih_orani": 1.48,
-      "saat_sirala": "07.12 21:15"
     }
   },
   "son_skorlar": {
