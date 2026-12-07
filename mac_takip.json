@@ -59,21 +59,6 @@
       "tercih": "KG VAR (Canli)",
       "tercih_orani": 1.65,
       "saat_sirala": "07.12 20:30"
-    },
-    "401883098": {
-      "id": "401883098",
-      "lig": "all",
-      "durum": "CANLI (50')",
-      "state": "in",
-      "ev": "Córdoba",
-      "skor": "0 - 0",
-      "dep": "Las Palmas",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "2.33 / 3.69 / 2.59",
-      "tercih": "1.5 UST (Canli)",
-      "tercih_orani": 1.48,
-      "saat_sirala": "07.12 20:30"
     }
   },
   "son_skorlar": {
