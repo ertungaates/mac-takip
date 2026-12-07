@@ -59,21 +59,6 @@
       "tercih": "3.5 UST (Canli)",
       "tercih_orani": 1.55,
       "saat_sirala": "07.12 23:00"
-    },
-    "401885384": {
-      "id": "401885384",
-      "lig": "all",
-      "durum": "CANLI (29')",
-      "state": "in",
-      "ev": "Alverca",
-      "skor": "1 - 0",
-      "dep": "Moreirense",
-      "ev_gol": 1,
-      "dep_gol": 0,
-      "oranlar": "2.4 / 3.02 / 2.95",
-      "tercih": "KG VAR (Canli)",
-      "tercih_orani": 1.65,
-      "saat_sirala": "07.12 23:15"
     }
   },
   "son_skorlar": {
