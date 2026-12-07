@@ -1,20 +1,5 @@
 {
   "takipteki_kupon": {
-    "401912568": {
-      "id": "401912568",
-      "lig": "all",
-      "durum": "CANLI (22')",
-      "state": "in",
-      "ev": "Al Sadd",
-      "skor": "2 - 0",
-      "dep": "Al-Quwa",
-      "ev_gol": 2,
-      "dep_gol": 0,
-      "oranlar": "4.51 / 2.37 / 2.25",
-      "tercih": "KG VAR (Canli)",
-      "tercih_orani": 1.65,
-      "saat_sirala": "07.12 21:15"
-    },
     "401912590": {
       "id": "401912590",
       "lig": "all",
