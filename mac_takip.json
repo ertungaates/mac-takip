@@ -1,21 +1,5 @@
 {
-  "takipteki_kupon": {
-    "401875107": {
-      "id": "401875107",
-      "lig": "all",
-      "durum": "CANLI (HT)",
-      "state": "in",
-      "ev": "Fiorentina",
-      "skor": "2 - 1",
-      "dep": "Cagliari",
-      "ev_gol": 2,
-      "dep_gol": 1,
-      "oranlar": "3.42 / 2.62 / 2.43",
-      "tercih": "3.5 UST (Canli)",
-      "tercih_orani": 1.55,
-      "saat_sirala": "07.12 22:45"
-    }
-  },
+  "takipteki_kupon": {},
   "son_skorlar": {
     "401888235": [
       1,
