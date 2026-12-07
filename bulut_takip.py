@@ -36,7 +36,7 @@ def komutlari_isle(veri):
 
         msg = u.get("channel_post") or u.get("message") or {}
         chat_id = str(msg.get("chat", {}).get("id", ""))
-        if chat_id != str(TELEGRAM_CHAT_ID):
+        if chat_id != str(TELEGRAM_CHAT_ID) and msg.get("chat", {}).get("type") != "private":
             continue
 
         metin = (msg.get("text") or "").strip().lower()
@@ -116,3 +116,4 @@ def kontrol_et():
 
 if __name__ == "__main__":
     kontrol_et()
+
