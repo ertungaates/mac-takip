@@ -1,21 +1,5 @@
 {
-  "takipteki_kupon": {
-    "401912590": {
-      "id": "401912590",
-      "lig": "all",
-      "durum": "CANLI (21')",
-      "state": "in",
-      "ev": "Esteghlal FC",
-      "skor": "0 - 0",
-      "dep": "Neftchi Fergana",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "1.82 / 3.49 / 3.98",
-      "tercih": "1.5 UST (Canli)",
-      "tercih_orani": 1.48,
-      "saat_sirala": "07.12 21:15"
-    }
-  },
+  "takipteki_kupon": {},
   "son_skorlar": {
     "401888235": [
       1,
