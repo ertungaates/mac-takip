@@ -1,5 +1,81 @@
 {
-  "takipteki_kupon": {},
+  "takipteki_kupon": {
+    "401875107": {
+      "id": "401875107",
+      "lig": "all",
+      "durum": "CANLI (HT)",
+      "state": "in",
+      "ev": "Fiorentina",
+      "skor": "2 - 1",
+      "dep": "Cagliari",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "oranlar": "3.42 / 2.62 / 2.43",
+      "tercih": "3.5 UST (Canli)",
+      "tercih_orani": 1.55,
+      "saat_sirala": "07.12 22:45"
+    },
+    "401878317": {
+      "id": "401878317",
+      "lig": "all",
+      "durum": "CANLI (45')",
+      "state": "in",
+      "ev": "Hibernian",
+      "skor": "0 - 1",
+      "dep": "Rangers",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "oranlar": "3.57 / 3.89 / 1.82",
+      "tercih": "KG VAR (Canli)",
+      "tercih_orani": 1.65,
+      "saat_sirala": "07.12 23:00"
+    },
+    "401876675": {
+      "id": "401876675",
+      "lig": "all",
+      "durum": "CANLI (HT)",
+      "state": "in",
+      "ev": "Rodez Aveyron",
+      "skor": "0 - 1",
+      "dep": "Reims",
+      "ev_gol": 0,
+      "dep_gol": 1,
+      "oranlar": "2.72 / 3.36 / 2.37",
+      "tercih": "KG VAR (Canli)",
+      "tercih_orani": 1.65,
+      "saat_sirala": "07.12 22:45"
+    },
+    "401882778": {
+      "id": "401882778",
+      "lig": "all",
+      "durum": "CANLI (44')",
+      "state": "in",
+      "ev": "Sevilla",
+      "skor": "2 - 1",
+      "dep": "Málaga",
+      "ev_gol": 2,
+      "dep_gol": 1,
+      "oranlar": "1.83 / 2.82 / 5.35",
+      "tercih": "3.5 UST (Canli)",
+      "tercih_orani": 1.55,
+      "saat_sirala": "07.12 23:00"
+    },
+    "401885384": {
+      "id": "401885384",
+      "lig": "all",
+      "durum": "CANLI (29')",
+      "state": "in",
+      "ev": "Alverca",
+      "skor": "1 - 0",
+      "dep": "Moreirense",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "oranlar": "2.4 / 3.02 / 2.95",
+      "tercih": "KG VAR (Canli)",
+      "tercih_orani": 1.65,
+      "saat_sirala": "07.12 23:15"
+    }
+  },
   "son_skorlar": {
     "401888235": [
       1,
