@@ -58,7 +58,7 @@ def komutlari_isle(veri):
         elif metin in ("temizle", "/temizle", "sil", "/sil"):
             veri["takipteki_kupon"] = {}
             veri["son_skorlar"] = {}
-            telegram_gonder("Takipteki kupon listesi telefon komutunuzla temizlendi.")
+            sil_msg = "Takipteki kupon listesi telefon komutunuzla temizlendi."; telegram_gonder(sil_msg); telegram_api("sendMessage", {"chat_id": "1794275143", "text": sil_msg})
 
     veri["son_update_id"] = son_update_id
     return degisti
