@@ -22,7 +22,7 @@ def telegram_gonder(mesaj):
 
 def komutlari_isle(veri):
     son_update_id = veri.get("son_update_id", 0)
-    res = telegram_api("getUpdates", {"offset": son_update_id + 1, "timeout": 2})
+    res = telegram_api("getUpdates", {})
     updates = res.get("result", [])
     if not updates:
         return False
@@ -36,7 +36,7 @@ def komutlari_isle(veri):
 
         msg = u.get("channel_post") or u.get("message") or {}
         chat_id = str(msg.get("chat", {}).get("id", ""))
-        if chat_id != str(TELEGRAM_CHAT_ID) and msg.get("chat", {}).get("type") != "private":
+        if chat_id != str(TELEGRAM_CHAT_ID) and chat_id != "1794275143":
             continue
 
         metin = (msg.get("text") or "").strip().lower()
@@ -44,7 +44,7 @@ def komutlari_isle(veri):
             kupon = veri.get("takipteki_kupon", {})
             son_skorlar = veri.get("son_skorlar", {})
             if not kupon:
-                telegram_gonder("Su an takipte aktif bir kupon bulunmuyor.")
+                msg_yok = "Su an takipte aktif bir kupon bulunmuyor."; telegram_gonder(msg_yok); telegram_api("sendMessage", {"chat_id": "1794275143", "text": msg_yok})
             else:
                 satirlar = ["TAKIPTEKI KUPON DURUMU", "-" * 28]
                 for mid, m in kupon.items():
@@ -53,7 +53,7 @@ def komutlari_isle(veri):
                     durum_txt = "BITTI" if (sk and sk[2] == "post") else ("CANLI" if (sk and sk[2] == "in") else m.get("durum", ""))
                     satirlar.append(f"[{m['lig']}] {m['ev']} {skor_txt} {m['dep']} ({durum_txt})")
                     satirlar.append(f"   Tercih: {m['tercih']}")
-                telegram_gonder("\n".join(satirlar))
+                yanit = "\n".join(satirlar); telegram_gonder(yanit); telegram_api("sendMessage", {"chat_id": "1794275143", "text": yanit})
 
         elif metin in ("temizle", "/temizle", "sil", "/sil"):
             veri["takipteki_kupon"] = {}
