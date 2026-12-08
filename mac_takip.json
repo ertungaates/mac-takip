@@ -1,21 +1,5 @@
 {
-  "takipteki_kupon": {
-    "401882438": {
-      "id": "401882438",
-      "lig": "all",
-      "durum": "TR 08.12 21:00",
-      "state": "pre",
-      "ev": "Real Madrid",
-      "skor": "v",
-      "dep": "Madrid CFF",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "1.98 / 4.23 / 2.89",
-      "tercih": "MS 1",
-      "tercih_orani": 1.98,
-      "saat_sirala": "08.12 21:00"
-    }
-  },
+  "takipteki_kupon": {},
   "son_skorlar": {
     "401888235": [
       1,
