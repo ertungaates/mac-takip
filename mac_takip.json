@@ -1,5 +1,21 @@
 {
-  "takipteki_kupon": {},
+  "takipteki_kupon": {
+    "401888364": {
+      "id": "401888364",
+      "lig": "Super Lig",
+      "durum": "TR 11.12 20:00",
+      "state": "pre",
+      "ev": "Çorum FK",
+      "skor": "v",
+      "dep": "Amed SFK",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "3.05 / 3.54 / 2.09",
+      "tercih": "X2 Cifte Sans",
+      "tercih_orani": 1.31,
+      "saat_sirala": "11.12 20:00"
+    }
+  },
   "son_skorlar": {
     "401888235": [
       1,
