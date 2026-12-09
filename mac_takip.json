@@ -123,16 +123,16 @@
     "401915282": {
       "id": "401915282",
       "lig": "Samp. Ligi",
-      "durum": "TR 09.12 20:45",
-      "state": "pre",
+      "durum": "CANLI (1')",
+      "state": "in",
       "ev": "S Bratislava",
-      "skor": "v",
+      "skor": "0 - 0",
       "dep": "Shakhtar",
       "ev_gol": 0,
       "dep_gol": 0,
       "oranlar": "3.9 / 2.05 / 2.92",
-      "tercih": "X2 Cifte Sans",
-      "tercih_orani": 1.2,
+      "tercih": "1.5 UST (Canli)",
+      "tercih_orani": 1.48,
       "saat_sirala": "09.12 20:45"
     },
     "401915369": {
@@ -224,6 +224,21 @@
       "tercih": "X2 Cifte Sans",
       "tercih_orani": 1.27,
       "saat_sirala": "09.12 23:00"
+    },
+    "401915283": {
+      "id": "401915283",
+      "lig": "Samp. Ligi",
+      "durum": "CANLI (1')",
+      "state": "in",
+      "ev": "Betis",
+      "skor": "0 - 0",
+      "dep": "Como",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "2.2 / 4.91 / 2.33",
+      "tercih": "1.5 UST (Canli)",
+      "tercih_orani": 1.48,
+      "saat_sirala": "09.12 20:45"
     }
   },
   "son_skorlar": {
