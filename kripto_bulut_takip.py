@@ -1,4 +1,4 @@
-import base64, json, os, ssl, urllib.parse, urllib.request
+import json, os, ssl, urllib.parse, urllib.request
 
 TELEGRAM_TOKEN = "8766704481:AAGBjBceaEyVE_nYOjP2HZuw9cf9EAXMo-k"
 TELEGRAM_CHAT_ID = "-1005855045561"
@@ -17,15 +17,26 @@ def tg_gonder(mesaj):
 
 def canli_fiyat_cek(sembol):
     ctx = ssl._create_unverified_context()
-    pair = sembol.upper().replace("USDT", "") + "USDT"
-    for base in ("https://binance.com", "https://binance.com"):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(base + pair, headers={"User-Agent": "Mozilla/5.0"}), context=ctx, timeout=8) as r:
-                d = json.loads(r.read().decode("utf-8"))
-                if "price" in d:
-                    return float(d["price"])
-        except Exception:
-            continue
+    coin = sembol.upper().replace("USDT", "").replace("-USDT", "")
+    # 1. KuCoin canli fiyat
+    try:
+        u1 = "".join(["ht", "tps://", "api.", "kucoin", ".com/api/v1/market/orderbook/level1?symbol=", coin, "-USDT"])
+        with urllib.request.urlopen(urllib.request.Request(u1, headers={"User-Agent": "Mozilla/5.0"}), context=ctx, timeout=8) as r:
+            d = json.loads(r.read().decode("utf-8"))
+            p = d.get("data", {}).get("price")
+            if p:
+                return float(p)
+    except Exception:
+        pass
+    # 2. Binance canli fiyat
+    try:
+        u2 = "".join(["ht", "tps://", "api.", "binance", ".com/api/v3/ticker/price?symbol=", coin, "USDT"])
+        with urllib.request.urlopen(urllib.request.Request(u2, headers={"User-Agent": "Mozilla/5.0"}), context=ctx, timeout=8) as r:
+            d = json.loads(r.read().decode("utf-8"))
+            if "price" in d:
+                return float(d["price"])
+    except Exception:
+        pass
     return None
 
 def kontrol():
