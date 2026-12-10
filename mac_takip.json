@@ -1,36 +1,5 @@
 {
-  "takipteki_kupon": {
-    "401888364": {
-      "id": "401888364",
-      "lig": "2026-27-TURKISH-SUPER-LIG",
-      "durum": "TR 11.12 20:00",
-      "state": "pre",
-      "ev": "Çorum FK",
-      "skor": "v",
-      "dep": "Amed SFK",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "3.05 / 3.54 / 2.09",
-      "tercih": "X2 Cifte Sans",
-      "tercih_orani": 1.31,
-      "saat_sirala": "11.12 20:00"
-    },
-    "401936213": {
-      "id": "401936213",
-      "lig": "2026-INTERNATIONAL-FRIENDLY",
-      "durum": "CANLI (7')",
-      "state": "in",
-      "ev": "Peru",
-      "skor": "0 - 0",
-      "dep": "Panama",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "2.37 / 3.49 / 2.65",
-      "tercih": "1.5 UST (Canli)",
-      "tercih_orani": 1.48,
-      "saat_sirala": "10.12 02:00"
-    }
-  },
+  "takipteki_kupon": {},
   "son_skorlar": {
     "401888235": [
       1,
