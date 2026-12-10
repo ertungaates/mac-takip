@@ -1,8 +1,9 @@
-﻿from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone
 import json, os, ssl, urllib.parse, urllib.request
 
 TELEGRAM_TOKEN = "8766704481:AAGBjBceaEyVE_nYOjP2HZuw9cf9EAXMo-k"
 TELEGRAM_CHAT_ID = "-1005855045561"
+OZEL_CHAT_ID = "1794275143"
 TR_TZ = timezone(timedelta(hours=3))
 TAKIP_DOSYASI = "mac_takip.json"
 
@@ -16,13 +17,13 @@ def telegram_api(metod, params=None):
     except Exception:
         return {}
 
-def telegram_gonder(mesaj):
-    res = telegram_api("sendMessage", {"chat_id": TELEGRAM_CHAT_ID, "text": mesaj})
-    return bool(res.get("ok"))
+def herkese_gonder(mesaj):
+    telegram_api("sendMessage", {"chat_id": TELEGRAM_CHAT_ID, "text": mesaj})
+    telegram_api("sendMessage", {"chat_id": OZEL_CHAT_ID, "text": mesaj})
 
 def komutlari_isle(veri):
     son_update_id = veri.get("son_update_id", 0)
-    res = telegram_api("getUpdates", {})
+    res = telegram_api("getUpdates", {"offset": son_update_id + 1} if son_update_id > 0 else {})
     updates = res.get("result", [])
     if not updates:
         return False
@@ -36,7 +37,7 @@ def komutlari_isle(veri):
 
         msg = u.get("channel_post") or u.get("message") or {}
         chat_id = str(msg.get("chat", {}).get("id", ""))
-        if chat_id != str(TELEGRAM_CHAT_ID) and chat_id != "1794275143":
+        if chat_id not in (str(TELEGRAM_CHAT_ID), str(OZEL_CHAT_ID)):
             continue
 
         metin = (msg.get("text") or "").strip().lower()
@@ -44,7 +45,7 @@ def komutlari_isle(veri):
             kupon = veri.get("takipteki_kupon", {})
             son_skorlar = veri.get("son_skorlar", {})
             if not kupon:
-                msg_yok = "Su an takipte aktif bir kupon bulunmuyor."; telegram_gonder(msg_yok); telegram_api("sendMessage", {"chat_id": "1794275143", "text": msg_yok})
+                herkese_gonder("Su an takipte aktif bir kupon bulunmuyor.")
             else:
                 satirlar = ["TAKIPTEKI KUPON DURUMU", "-" * 28]
                 for mid, m in kupon.items():
@@ -53,12 +54,12 @@ def komutlari_isle(veri):
                     durum_txt = "BITTI" if (sk and sk[2] == "post") else ("CANLI" if (sk and sk[2] == "in") else m.get("durum", ""))
                     satirlar.append(f"[{m['lig']}] {m['ev']} {skor_txt} {m['dep']} ({durum_txt})")
                     satirlar.append(f"   Tercih: {m['tercih']}")
-                yanit = "\n".join(satirlar); telegram_gonder(yanit); telegram_api("sendMessage", {"chat_id": "1794275143", "text": yanit})
+                herkese_gonder("\n".join(satirlar))
 
         elif metin in ("temizle", "/temizle", "sil", "/sil"):
             veri["takipteki_kupon"] = {}
             veri["son_skorlar"] = {}
-            sil_msg = "Takipteki kupon listesi telefon komutunuzla temizlendi."; telegram_gonder(sil_msg); telegram_api("sendMessage", {"chat_id": "1794275143", "text": sil_msg})
+            herkese_gonder("Takipteki kupon listesi telefon komutunuzla temizlendi.")
 
     veri["son_update_id"] = son_update_id
     return degisti
@@ -102,9 +103,9 @@ def kontrol_et():
                             degisti = True
                             m = kupon[mid]
                             if eski and (ev_gol > eski[0] or dep_gol > eski[1]):
-                                telegram_gonder(f"BULUT GOL! [{m['lig']}] {m['ev']} {ev_gol}-{dep_gol} {m['dep']} ({detay}) | Tercih: {m['tercih']}")
+                                herkese_gonder(f"BULUT GOL! [{m['lig']}] {m['ev']} {ev_gol}-{dep_gol} {m['dep']} ({detay}) | Tercih: {m['tercih']}")
                             if (not eski or eski[2] != "post") and state == "post":
-                                telegram_gonder(f"BULUT MAC SONU! [{m['lig']}] {m['ev']} {ev_gol}-{dep_gol} {m['dep']} | Tercih: {m['tercih']}")
+                                herkese_gonder(f"BULUT MAC SONU! [{m['lig']}] {m['ev']} {ev_gol}-{dep_gol} {m['dep']} | Tercih: {m['tercih']}")
                             son_skorlar[mid] = yeni
                 except Exception:
                     continue
@@ -116,4 +117,3 @@ def kontrol_et():
 
 if __name__ == "__main__":
     kontrol_et()
-
