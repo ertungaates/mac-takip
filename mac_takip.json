@@ -1,5 +1,81 @@
 {
-  "takipteki_kupon": {},
+  "takipteki_kupon": {
+    "401915494": {
+      "id": "401915494",
+      "lig": "LEAGUE-PHASE",
+      "durum": "TR 10.12 20:45",
+      "state": "pre",
+      "ev": "AZ Alkmaar",
+      "skor": "v",
+      "dep": "Sturm Graz",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.82 / 3.16 / 4.5",
+      "tercih": "MS 1",
+      "tercih_orani": 1.82,
+      "saat_sirala": "10.12 20:45"
+    },
+    "401915495": {
+      "id": "401915495",
+      "lig": "LEAGUE-PHASE",
+      "durum": "TR 10.12 20:45",
+      "state": "pre",
+      "ev": "Marseille",
+      "skor": "v",
+      "dep": "Celta Vigo",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "2.08 / 2.52 / 4.78",
+      "tercih": "MS 1",
+      "tercih_orani": 2.08,
+      "saat_sirala": "10.12 20:45"
+    },
+    "401915511": {
+      "id": "401915511",
+      "lig": "LEAGUE-PHASE",
+      "durum": "TR 10.12 20:45",
+      "state": "pre",
+      "ev": "Anderlecht",
+      "skor": "v",
+      "dep": "Hoffenheim",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "2.1 / 3.65 / 2.97",
+      "tercih": "MS 1",
+      "tercih_orani": 2.1,
+      "saat_sirala": "10.12 20:45"
+    },
+    "401915496": {
+      "id": "401915496",
+      "lig": "LEAGUE-PHASE",
+      "durum": "TR 10.12 20:45",
+      "state": "pre",
+      "ev": "Jagiellonia ",
+      "skor": "v",
+      "dep": "C Palace",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "3.49 / 3.0 / 2.14",
+      "tercih": "X2 Cifte Sans",
+      "tercih_orani": 1.25,
+      "saat_sirala": "10.12 20:45"
+    },
+    "401915497": {
+      "id": "401915497",
+      "lig": "LEAGUE-PHASE",
+      "durum": "TR 10.12 20:45",
+      "state": "pre",
+      "ev": "Rennes",
+      "skor": "v",
+      "dep": "Dinamo Zagreb",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "2.61 / 3.16 / 2.57",
+      "tercih": "X2 Cifte Sans",
+      "tercih_orani": 1.42,
+      "saat_sirala": "10.12 20:45"
+    }
+  },
   "son_skorlar": {
     "401888235": [
       1,
