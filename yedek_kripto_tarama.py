@@ -503,6 +503,42 @@ class TaramaMatrisiApp:
         except Exception:
             return 0.0
 
+    def kripto_buluta_kaydet(self):
+        def _islem():
+            try:
+                import base64
+                token = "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"
+                url = "".join(["ht", "tps://", "api.", "git", "h", "ub", ".c", "o", "m/repos/ertungaates/mac-takip/contents/kripto_takip.json"])
+                hdr = {"Authorization": f"token {token}", "Accept": "application/vnd.github.v3+json", "User-Agent": "Bot"}
+                ctx = ssl._create_unverified_context()
+                sha = None
+                try:
+                    with urllib.request.urlopen(urllib.request.Request(url, headers=hdr), context=ctx, timeout=10) as r:
+                        res = json.loads(r.read().decode("utf-8"))
+                        sha = res.get("sha")
+                except Exception:
+                    pass
+                kayit = {}
+                for sym, b in self.takip_edilenler.items():
+                    kayit[sym] = {
+                        "yon": b.get("yon", ""),
+                        "giris": b.get("giris", 0),
+                        "tp1": b.get("tp1", 0),
+                        "tp2": b.get("tp2", 0),
+                        "tp3": b.get("tp3", 0),
+                        "stop": b.get("stop", 0),
+                        "vurulanlar": list(b.get("vurulanlar", [])),
+                        "tamamlandi": bool(b.get("tamamlandi", False))
+                    }
+                icerik = json.dumps({"takipteki_coinler": kayit}, ensure_ascii=False, indent=2)
+                payload = {"message": "Kripto takip guncellendi", "content": base64.b64encode(icerik.encode("utf-8")).decode("utf-8")}
+                if sha:
+                    payload["sha"] = sha
+                urllib.request.urlopen(urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=hdr, method="PUT"), context=ctx, timeout=10)
+            except Exception:
+                pass
+        threading.Thread(target=_islem, daemon=True).start()
+
     def tabloda_takip_et(self):
         secilenler = self.tablo.selection()
         if not secilenler:
@@ -510,8 +546,9 @@ class TaramaMatrisiApp:
             return
         for satir in [self.tablo.item(i, "values") for i in secilenler]:
             c, y, f, r, t1, t2, t3, s = satir[:8]
-            self.takip_edilenler[c] = {"yon": y, "giris": float(f), "tp1": self.fiyat_ayir(t1), "tp2": self.fiyat_ayir(t2), "tp3": self.fiyat_ayir(t3), "stop": self.fiyat_ayir(s), "vurulanlar": set(), "tamamlandi": False, "tg_bildirim": False, "son_durum": "TAKIPTE (OZEL)", "etiket": "takipte"}
-            self.tablo_satir_durum_guncelle(c, "TAKIPTE (OZEL)", "takipte")
+            self.takip_edilenler[c] = {"yon": y, "giris": float(f), "tp1": self.fiyat_ayir(t1), "tp2": self.fiyat_ayir(t2), "tp3": self.fiyat_ayir(t3), "stop": self.fiyat_ayir(s), "vurulanlar": set(), "tamamlandi": False, "tg_bildirim": True, "son_durum": "TAKIPTE (OZEL)", "etiket": "takipte"}
+            self.tablo_satir_durum_guncelle(c, "TAKIPTE (BULUT)", "takipte")
+        self.kripto_buluta_kaydet()
         self.durum.config(text=f"{len(secilenler)} coin ({self.kaldirac_combo.get()} ATR) tablonuzda takibe alindi!")
 
     def metin_olustur(self):
@@ -537,7 +574,8 @@ class TaramaMatrisiApp:
             self.root.clipboard_clear()
             self.root.clipboard_append(icerik)
             webbrowser.open("https://" + "web.whatsapp" + ".com/send?text=" + urllib.parse.quote((str(icerik).rstrip() + "\n\nYATIRIM TAVSIYESI DEGILDIR" if "YATIRIM TAVSIYESI DEGILDIR" not in str(icerik) else icerik)))
-            self.durum.config(text="WhatsApp Web acildi!")
+            self.tabloda_takip_et()
+            self.durum.config(text="WhatsApp Web acildi & Bulut Takibine Alindi!")
 
     def tg_gonder(self):
         hedef_veriler = self.hedef_verileri_sec()
@@ -547,6 +585,7 @@ class TaramaMatrisiApp:
         self.btn_tg.config(state="disabled")
         try:
             if self.telegram_mesaj_at(icerik).get("ok"):
+                self.kripto_buluta_kaydet()
                 self.son_gonderilen = icerik
                 for satir in hedef_veriler:
                     c, y, f, r, t1, t2, t3, s = satir[:8]
@@ -562,6 +601,7 @@ if __name__ == "__main__":
     root = tk.Tk()
     TaramaMatrisiApp(root)
     root.mainloop()
+
 
 
 
