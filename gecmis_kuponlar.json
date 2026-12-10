@@ -1,4 +1,22 @@
 {
+    "401915372_MS 1":  {
+                           "tarih":  "09.12.2026 09:48",
+                           "tercih":  "MS 1",
+                           "id":  "401915372",
+                           "dep":  "Sabah",
+                           "skor":  "v",
+                           "ev":  "Villarreal",
+                           "lig":  "Samp. Ligi"
+                       },
+    "401915371_MS 1":  {
+                           "tarih":  "09.12.2026 09:48",
+                           "tercih":  "MS 1",
+                           "id":  "401915371",
+                           "dep":  "RB Leipzig",
+                           "skor":  "v",
+                           "ev":  "Man Utd",
+                           "lig":  "Samp. Ligi"
+                       },
     "401915288_1.5 UST (Canli)":  {
                                       "tarih":  "10.12.2026 01:43",
                                       "tercih":  "1.5 UST (Canli)",
@@ -8,6 +26,15 @@
                                       "ev":  "AS Roma",
                                       "lig":  "LEAGUE-PHASE"
                                   },
+    "401915282_X2 Cifte Sans":  {
+                                    "tarih":  "09.12.2026 20:46",
+                                    "tercih":  "X2 Cifte Sans",
+                                    "id":  "401915282",
+                                    "dep":  "Shakhtar",
+                                    "skor":  "v",
+                                    "ev":  "S Bratislava",
+                                    "lig":  "Samp. Ligi"
+                                },
     "401915735_X2 Cifte Sans":  {
                                     "tarih":  "10.12.2026 17:26",
                                     "tercih":  "X2 Cifte Sans",
@@ -26,6 +53,15 @@
                                      "ev":  "Kairat Almaty",
                                      "lig":  "LEAGUE-PHASE"
                                  },
+    "401915289_X2 Cifte Sans":  {
+                                    "tarih":  "09.12.2026 09:48",
+                                    "tercih":  "X2 Cifte Sans",
+                                    "id":  "401915289",
+                                    "dep":  "Galatasaray",
+                                    "skor":  "v",
+                                    "ev":  "AEK Athens",
+                                    "lig":  "Samp. Ligi"
+                                },
     "401915284_5.5 UST (Canli)":  {
                                       "tarih":  "10.12.2026 01:43",
                                       "tercih":  "5.5 UST (Canli)",
@@ -36,7 +72,7 @@
                                       "lig":  "LEAGUE-PHASE"
                                   },
     "401915497_X2 Cifte Sans":  {
-                                    "tarih":  "10.12.2026 20:41",
+                                    "tarih":  "10.12.2026 21:58",
                                     "tercih":  "X2 Cifte Sans",
                                     "id":  "401915497",
                                     "dep":  "Dinamo Zagreb",
@@ -62,6 +98,15 @@
                                      "ev":  "Aston Villa",
                                      "lig":  "LEAGUE-PHASE"
                                  },
+    "401915290_MS 1":  {
+                           "tarih":  "09.12.2026 09:48",
+                           "tercih":  "MS 1",
+                           "id":  "401915290",
+                           "dep":  "Feyenoord",
+                           "skor":  "v",
+                           "ev":  "Viking FK",
+                           "lig":  "Samp. Ligi"
+                       },
     "401915287_2.5 UST (Canli)":  {
                                       "tarih":  "10.12.2026 01:43",
                                       "tercih":  "2.5 UST (Canli)",
@@ -116,6 +161,15 @@
                                     "ev":  "AGF",
                                     "lig":  "Konferans Ligi"
                                 },
+    "401915285_MS 1":  {
+                           "tarih":  "09.12.2026 09:48",
+                           "tercih":  "MS 1",
+                           "id":  "401915285",
+                           "dep":  "Man City",
+                           "skor":  "v",
+                           "ev":  "Barcelona",
+                           "lig":  "Samp. Ligi"
+                       },
     "401937034_3.5 UST (Canli)":  {
                                       "tarih":  "10.12.2026 19:45",
                                       "tercih":  "3.5 UST (Canli)",
@@ -144,7 +198,7 @@
                            "lig":  "Avrupa Ligi"
                        },
     "401915511_MS 1":  {
-                           "tarih":  "10.12.2026 20:41",
+                           "tarih":  "10.12.2026 21:58",
                            "tercih":  "MS 1",
                            "id":  "401915511",
                            "dep":  "Hoffenheim",
@@ -152,6 +206,15 @@
                            "ev":  "Anderlecht",
                            "lig":  "LEAGUE-PHASE"
                        },
+    "401915287_X2 Cifte Sans":  {
+                                    "tarih":  "09.12.2026 09:48",
+                                    "tercih":  "X2 Cifte Sans",
+                                    "id":  "401915287",
+                                    "dep":  "Club Brugge",
+                                    "skor":  "v",
+                                    "ev":  "Napoli",
+                                    "lig":  "Samp. Ligi"
+                                },
     "401915628_MS 1":  {
                            "tarih":  "10.12.2026 17:26",
                            "tercih":  "MS 1",
@@ -215,6 +278,15 @@
                                     "ev":  "Riga FC",
                                     "lig":  "Konferans Ligi"
                                 },
+    "401915288_X2 Cifte Sans":  {
+                                    "tarih":  "09.12.2026 09:48",
+                                    "tercih":  "X2 Cifte Sans",
+                                    "id":  "401915288",
+                                    "dep":  "Sporting",
+                                    "skor":  "v",
+                                    "ev":  "AS Roma",
+                                    "lig":  "Samp. Ligi"
+                                },
     "401915282_1.5 UST (Canli)":  {
                                       "tarih":  "10.12.2026 01:43",
                                       "tercih":  "1.5 UST (Canli)",
@@ -225,7 +297,7 @@
                                       "lig":  "Samp. Ligi"
                                   },
     "401915495_MS 1":  {
-                           "tarih":  "10.12.2026 20:41",
+                           "tarih":  "10.12.2026 21:58",
                            "tercih":  "MS 1",
                            "id":  "401915495",
                            "dep":  "Celta Vigo",
@@ -242,6 +314,15 @@
                                     "ev":  "Getafe",
                                     "lig":  "Konferans Ligi"
                                 },
+    "401915284_MS 1":  {
+                           "tarih":  "09.12.2026 09:48",
+                           "tercih":  "MS 1",
+                           "id":  "401915284",
+                           "dep":  "Slavia Prague",
+                           "skor":  "v",
+                           "ev":  "Bayern",
+                           "lig":  "Samp. Ligi"
+                       },
     "401915796_MS 1":  {
                            "tarih":  "10.12.2026 19:40",
                            "tercih":  "MS 1",
@@ -278,8 +359,17 @@
                                     "ev":  "Hearts",
                                     "lig":  "Konferans Ligi"
                                 },
+    "401915286_X2 Cifte Sans":  {
+                                    "tarih":  "09.12.2026 09:48",
+                                    "tercih":  "X2 Cifte Sans",
+                                    "id":  "401915286",
+                                    "dep":  "PSG",
+                                    "skor":  "v",
+                                    "ev":  "Aston Villa",
+                                    "lig":  "Samp. Ligi"
+                                },
     "401915496_X2 Cifte Sans":  {
-                                    "tarih":  "10.12.2026 20:41",
+                                    "tarih":  "10.12.2026 21:58",
                                     "tercih":  "X2 Cifte Sans",
                                     "id":  "401915496",
                                     "dep":  "C Palace",
@@ -396,7 +486,7 @@
                              "lig":  "Konferans Ligi"
                          },
     "401915494_MS 1":  {
-                           "tarih":  "10.12.2026 20:41",
+                           "tarih":  "10.12.2026 21:58",
                            "tercih":  "MS 1",
                            "id":  "401915494",
                            "dep":  "Sturm Graz",
