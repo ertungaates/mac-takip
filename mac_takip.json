@@ -1,5 +1,21 @@
 {
-  "takipteki_kupon": {},
+  "takipteki_kupon": {
+    "401915796": {
+      "id": "401915796",
+      "lig": "LEAGUE-PHASE",
+      "durum": "TR 10.12 20:45",
+      "state": "pre",
+      "ev": "Trabzonspor",
+      "skor": "v",
+      "dep": "Jablonec",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.83 / 3.89 / 3.55",
+      "tercih": "MS 1",
+      "tercih_orani": 1.83,
+      "saat_sirala": "10.12 20:45"
+    }
+  },
   "son_skorlar": {
     "401888235": [
       1,
