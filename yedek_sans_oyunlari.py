@@ -136,8 +136,8 @@ def webden_sonuc_ara(oyun_adi, hedef_tarih_str, ctx):
     basliklar = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)", "Accept": "text/html,application/json"}
 
     aday_urller = [
-        f"https://https://millipiyangoonline.com" + OYUNLAR[self.oyun_combo.get()]["slug"] + "/cekilis-sonuclari",
-        f"https://https://millipiyangoonline.com" + OYUNLAR[self.oyun_combo.get()]["slug"] + "/cekilis-sonuclari",
+        f"https://https://millipiyangoonline.com" + OYUNLAR[oyun_adi]["slug"] + "/cekilis-sonuclari",
+        f"https://https://millipiyangoonline.com" + OYUNLAR[oyun_adi]["slug"] + "/cekilis-sonuclari",
     ]
     for u in aday_urller:
         try:
@@ -541,6 +541,7 @@ if __name__ == "__main__":
     root = tk.Tk()
     SansOyunlariApp(root)
     root.mainloop()
+
 
 
 
