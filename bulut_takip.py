@@ -110,7 +110,7 @@ def kontrol_et():
                     continue
 
     if degisti:
-        veri["son_skorlar"] = son_skorlar
+        veri["son_skorlar"] = {k: v for k, v in son_skorlar.items() if k in kupon}
         with open(TAKIP_DOSYASI, "w", encoding="utf-8") as f:
             json.dump(veri, f, ensure_ascii=False, indent=2)
 
