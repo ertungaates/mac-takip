@@ -1,12 +1,12 @@
 {
   "takipteki_coinler": {
-    "BTCUSDT": {
-      "yon": "LONG (GUCLU)",
-      "giris": 47473.0,
-      "tp1": 48000.0,
-      "tp2": 48526.0,
-      "tp3": 49157.0,
-      "stop": 47131.0,
+    "ATUSDT": {
+      "yon": "SHORT (GUCLU)",
+      "giris": 0.151,
+      "tp1": 0.14345,
+      "tp2": 0.1359,
+      "tp3": 0.12684,
+      "stop": 0.15591,
       "vurulanlar": [],
       "tamamlandi": false
     }
