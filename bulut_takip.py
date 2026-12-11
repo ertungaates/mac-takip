@@ -6,6 +6,7 @@ TELEGRAM_CHAT_ID = "-1005855045561"
 OZEL_CHAT_ID = "1794275143"
 TR_TZ = timezone(timedelta(hours=3))
 TAKIP_DOSYASI = "mac_takip.json"
+GECMIS_DOSYASI = "gecmis_kuponlar.json"
 
 def telegram_api(metod, params=None):
     try:
@@ -20,6 +21,31 @@ def telegram_api(metod, params=None):
 def herkese_gonder(mesaj):
     telegram_api("sendMessage", {"chat_id": TELEGRAM_CHAT_ID, "text": mesaj})
     telegram_api("sendMessage", {"chat_id": OZEL_CHAT_ID, "text": mesaj})
+
+def gecmis_arsiv_guncelle(mid, m, ev_gol, dep_gol, state):
+    try:
+        arsiv = {}
+        if os.path.exists(GECMIS_DOSYASI):
+            with open(GECMIS_DOSYASI, "r", encoding="utf-8") as f:
+                arsiv = json.load(f)
+        key = f"{mid}_{m.get('tercih', '')}"
+        skor_str = f"{ev_gol}-{dep_gol} (MS)" if state == "post" else f"{ev_gol}-{dep_gol}"
+        if key in arsiv:
+            arsiv[key]["skor"] = skor_str
+        else:
+            arsiv[key] = {
+                "tarih": datetime.now(TR_TZ).strftime("%d.%m.%Y %H:%M"),
+                "id": mid,
+                "lig": m.get("lig", ""),
+                "ev": m.get("ev", ""),
+                "dep": m.get("dep", ""),
+                "tercih": m.get("tercih", ""),
+                "skor": skor_str
+            }
+        with open(GECMIS_DOSYASI, "w", encoding="utf-8") as f:
+            json.dump(arsiv, f, ensure_ascii=False, indent=2)
+    except Exception:
+        pass
 
 def komutlari_isle(veri):
     son_update_id = veri.get("son_update_id", 0)
@@ -102,6 +128,7 @@ def kontrol_et():
                         if eski != yeni:
                             degisti = True
                             m = kupon[mid]
+                            gecmis_arsiv_guncelle(mid, m, ev_gol, dep_gol, state)
                             if eski and (ev_gol > eski[0] or dep_gol > eski[1]):
                                 herkese_gonder(f"BULUT GOL! [{m['lig']}] {m['ev']} {ev_gol}-{dep_gol} {m['dep']} ({detay}) | Tercih: {m['tercih']}")
                             if (not eski or eski[2] != "post") and state == "post":
