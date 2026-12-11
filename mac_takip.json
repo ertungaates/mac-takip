@@ -1,5 +1,21 @@
 {
-  "takipteki_kupon": {},
+  "takipteki_kupon": {
+    "401888364": {
+      "id": "401888364",
+      "lig": "2026-27-TURKISH-SUPER-LIG",
+      "durum": "CANLI (13')",
+      "state": "in",
+      "ev": "Çorum FK",
+      "skor": "0 - 0",
+      "dep": "Amed SFK",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "3.05 / 3.54 / 2.09",
+      "tercih": "1.5 UST (Canli)",
+      "tercih_orani": 1.48,
+      "saat_sirala": "11.12 20:00"
+    }
+  },
   "son_skorlar": {
     "401888235": [
       1,
