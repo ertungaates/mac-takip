@@ -3,7 +3,7 @@
     "401876371": {
       "id": "401876371",
       "lig": "2026-27-LIGUE-1",
-      "durum": "CANLI (47')",
+      "durum": "CANLI (HT)",
       "state": "in",
       "ev": "Nice",
       "skor": "0 - 1",
@@ -19,7 +19,7 @@
     "401885027": {
       "id": "401885027",
       "lig": "2026-27-GERMAN-2-BUNDESLIGA",
-      "durum": "CANLI (59')",
+      "durum": "CANLI (56')",
       "state": "in",
       "ev": "D Dresden",
       "skor": "2 - 0",
@@ -51,7 +51,7 @@
     "401878921": {
       "id": "401878921",
       "lig": "REGULAR-SEASON",
-      "durum": "CANLI (47')",
+      "durum": "CANLI (HT)",
       "state": "in",
       "ev": "Waasland-Beveren",
       "skor": "1 - 0",
@@ -67,7 +67,7 @@
     "401882775": {
       "id": "401882775",
       "lig": "2026-27-LALIGA",
-      "durum": "CANLI (45'+1')",
+      "durum": "CANLI (44')",
       "state": "in",
       "ev": "Betis",
       "skor": "0 - 1",
@@ -83,7 +83,7 @@
     "401874821": {
       "id": "401874821",
       "lig": "2026-27-ITALIAN-SERIE-A",
-      "durum": "CANLI (46')",
+      "durum": "CANLI (HT)",
       "state": "in",
       "ev": "Como",
       "skor": "0 - 1",
@@ -131,7 +131,7 @@
     "401875515": {
       "id": "401875515",
       "lig": "REGULAR-SEASON",
-      "durum": "CANLI (HT)",
+      "durum": "CANLI (44')",
       "state": "in",
       "ev": "PEC Zwolle",
       "skor": "0 - 2",
@@ -1147,9 +1147,9 @@
       "pre"
     ],
     "401939214": [
-      3,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401930902": [
       0,
@@ -1329,12 +1329,12 @@
     "401931776": [
       0,
       1,
-      "post"
+      "in"
     ],
     "401876670": [
       1,
       2,
-      "post"
+      "in"
     ],
     "401882436": [
       2,
