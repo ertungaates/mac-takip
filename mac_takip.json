@@ -3,7 +3,7 @@
     "401876371": {
       "id": "401876371",
       "lig": "2026-27-LIGUE-1",
-      "durum": "CANLI (46')",
+      "durum": "CANLI (HT)",
       "state": "in",
       "ev": "Nice",
       "skor": "0 - 1",
@@ -19,7 +19,7 @@
     "401885027": {
       "id": "401885027",
       "lig": "2026-27-GERMAN-2-BUNDESLIGA",
-      "durum": "CANLI (57')",
+      "durum": "CANLI (56')",
       "state": "in",
       "ev": "D Dresden",
       "skor": "2 - 0",
@@ -131,7 +131,7 @@
     "401875515": {
       "id": "401875515",
       "lig": "REGULAR-SEASON",
-      "durum": "CANLI (45')",
+      "durum": "CANLI (44')",
       "state": "in",
       "ev": "PEC Zwolle",
       "skor": "0 - 2",
