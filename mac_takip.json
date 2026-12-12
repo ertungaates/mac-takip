@@ -1,5 +1,21 @@
 {
-  "takipteki_kupon": {},
+  "takipteki_kupon": {
+    "401876371": {
+      "id": "401876371",
+      "lig": "2026-27-LIGUE-1",
+      "durum": "CANLI (1')",
+      "state": "in",
+      "ev": "Nice",
+      "skor": "0 - 0",
+      "dep": "Lens",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "2.23 / 3.36 / 2.93",
+      "tercih": "1.5 UST (Canli)",
+      "tercih_orani": 1.48,
+      "saat_sirala": "12.12 22:45"
+    }
+  },
   "son_skorlar": {
     "401888235": [
       1,
