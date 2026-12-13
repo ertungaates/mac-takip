@@ -2,8 +2,8 @@
   "takipteki_kupon": {
     "401888223": {
       "id": "401888223",
-      "lig": "Super Lig",
-      "durum": "CANLI (11')",
+      "lig": "2026-27-TURKISH-SUPER-LIG",
+      "durum": "CANLI (13')",
       "state": "in",
       "ev": "Fenerbahce",
       "skor": "0 - 1",
@@ -1671,7 +1671,7 @@
     "401876369": [
       0,
       0,
-      "pre"
+      "in"
     ],
     "401899499": [
       0,
