@@ -100,18 +100,19 @@ async function macCek(){
     const r = await fetch("canli_maclar.json?t=" + Date.now());
     if(!r.ok) throw new Error();
     const liste = await r.json();
+    const temizle = (t) => String(t||"").toUpperCase().replace(/Ü/g,'U').replace(/İ/g,'I').replace(/Ş/g,'S').replace(/Ö/g,'O').replace(/Ç/g,'C').replace(/Ğ/g,'G');
     let tum = liste.map(m => ({
       id: String(m.id),
-      lig: (m.lig || '') + (m.kanal ? ' | ' + m.kanal : ''),
+      lig: (m.lig || '') + (m.kanal ? ' | 📺 ' + m.kanal : ''),
       ev: m.ev, dep: m.dep, skor: m.skor, durum: m.durum,
-      st: m.durum.includes('CANLI') ? 'in' : (m.durum.includes('BITTI') ? 'post' : 'pre')
+      st: temizle(m.durum).includes('CANLI') ? 'in' : (temizle(m.durum).includes('BITTI') ? 'post' : 'pre')
     }));
-    const sozluk = {"tur.1":"SUPER LIG","uefa.champions":"SAMPIYONLAR","eng.1":"PREMIER","esp.1":"LA LIGA","ita.1":"SERIE A","ger.1":"BUNDESLIGA","fra.1":"LIGUE 1"};
+    const sozluk = {"tur.1":["SUPER LIG","TURKIYE"],"uefa.champions":["SAMPIYONLAR","CHAMPIONS"],"eng.1":["PREMIER","INGILTERE"],"esp.1":["LA LIGA","ISPANYA"],"ita.1":["SERIE A","ITALYA"],"ger.1":["BUNDESLIGA","ALMANYA"],"fra.1":["LIGUE 1","FRANSA"]};
     if(secim === 'CANLI'){
       macVeri = tum.filter(m => m.st === 'in');
     } else if(sozluk[secim]){
-      const aranan = sozluk[secim];
-      macVeri = tum.filter(m => m.lig.toUpperCase().replace(/Ü/g,'U').replace(/İ/g,'I').replace(/Ş/g,'S').includes(aranan));
+      const kelimeler = sozluk[secim];
+      macVeri = tum.filter(m => kelimeler.some(k => temizle(m.lig).includes(k)));
     } else {
       macVeri = tum;
     }
