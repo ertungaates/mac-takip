@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
@@ -74,7 +74,7 @@
 <script>
 const TG_TOKEN = "8766704481:AAGBjBceaEyVE_nYOjP2HZuw9cf9EAXMo-k";
 const TG_CHAT = "-1005855045561";
-const PROXY = ["ht","tps://api.all","origins.win/raw?url="].join("");
+const PROXY = "https://corsproxy.io?";
 
 let macVeri = [], seciliMaclar = new Set();
 let kriptoVeri = [], seciliCoinler = new Set(["BTCUSDT","ETHUSDT","SOLUSDT"]);
@@ -121,7 +121,7 @@ async function macCek(){
   const lig = document.getElementById('mac-lig').value;
   document.getElementById('mac-liste').innerHTML = "Maclar yukleniyor...";
   try{
-    const espnUrl = ["ht","tps://https://espn.com",lig,"/scoreboard"].join("");
+    const espnUrl = "https://espn.com" + lig + "/scoreboard";
     const r = await fetch(espnUrl);
     const j = await r.json();
     macVeri = (j.events || []).map(ev=>{
@@ -159,7 +159,7 @@ async function portfoyCek(){
   const tekil = [...new Set(["GC=F","SI=F","TRY=X","BTC-USD",...portfoyListesi.map(x=>x.s).filter(x=>!x.startsWith("GRAM_"))])];
   await Promise.all(tekil.map(async sym=>{
     try{
-      const yhUrl = ["ht","tps://query1.finance.ya","https://hoo.com",encodeURIComponent(sym),"?interval=1d&range=2d"].join("");
+      const yhUrl = "https://yahoo.com" + encodeURIComponent(sym) + "?interval=1d&range=2d";
       const r = await fetch(PROXY + encodeURIComponent(yhUrl));
       const j = await r.json();
       const meta = j.chart.result[0].meta;
@@ -210,7 +210,7 @@ function portfoyPaylas(p){
 
 async function kriptoCek(){
   try{
-    const bnUrl = ["ht","tps://api.bin","https://ance.com"].join("");
+    const bnUrl = "https://binance.com";
     const r = await fetch(bnUrl); const j = await r.json();
     kriptoVeri = j.filter(x=>x.symbol.endsWith("USDT") && parseFloat(x.quoteVolume)>15000000).sort((a,b)=>parseFloat(b.quoteVolume)-parseFloat(a.quoteVolume)).slice(0,60);
     kriptoCiz();
