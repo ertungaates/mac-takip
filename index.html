@@ -103,7 +103,7 @@ async function macCek(){
   const secim = document.getElementById('mac-lig')?.value || 'pc';
   box.innerHTML = "<div class='card'>Maclar yukleniyor...</div>";
   try{
-    const r = await fetch("canli_maclar.json?t=" + Date.now());
+    const r = await fetch("canli_maclar.json?t=" + Date.now(), {cache: "no-store"});
     if(!r.ok) throw new Error();
     const liste = await r.json();
     let tum = liste.map((m, idx) => {
