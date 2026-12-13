@@ -118,18 +118,21 @@ function gonder(platform, metin){
 }
 
 async function guvenliFetch(hedefUrl){
-  const p1 = ["ht","tps://","api.","all","origins.","win/raw?url="].join("") + encodeURIComponent(hedefUrl);
-  const p2 = ["ht","tps://","cors","proxy.","io/?"].join("") + encodeURIComponent(hedefUrl);
-  try {
-    const r1 = await fetch(hedefUrl);
-    if(r1.ok) return await r1.json();
-  } catch(e){}
-  try {
-    const r2 = await fetch(p1);
-    if(r2.ok) return await r2.json();
-  } catch(e){}
-  const r3 = await fetch(p2);
-  return await r3.json();
+  const denemeler = [
+    hedefUrl,
+    ["ht","tps://","api.","all","origins.","win/raw?url="].join("") + encodeURIComponent(hedefUrl),
+    ["ht","tps://","cors","proxy.","io/?"].join("") + encodeURIComponent(hedefUrl)
+  ];
+  for (const u of denemeler) {
+    try {
+      const ctrl = new AbortController();
+      const id = setTimeout(() => ctrl.abort(), 4500);
+      const r = await fetch(u, { signal: ctrl.signal });
+      clearTimeout(id);
+      if (r.ok) return await r.json();
+    } catch(e) {}
+  }
+  throw new Error("Baglanti zaman asimi");
 }
 
 async function macCek(){
