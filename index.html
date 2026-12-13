@@ -101,36 +101,46 @@ function gonder(p, metin){ if(!metin) return alert("Once secim yapin."); const t
 async function macCek(){
   const box = document.getElementById('mac-liste');
   const secim = document.getElementById('mac-lig')?.value || 'pc';
-  box.innerHTML = "<div class='card'>Maclar yukleniyor...</div>";
-  try{
-    const r = await fetch("canli_maclar.json?t=" + Date.now(), {cache: "no-store"});
-    if(!r.ok) throw new Error();
-    const liste = await r.json();
-    let tum = liste.map((m, idx) => {
-      const gercekLig = String(m.id || "");
-      const gercekDurum = String(m.lig || "");
-      const evSahibi = String(m.ev || "");
-      const deplasman = String(m.durum || m.dep || "");
-      const skor = String(m.skor || "-");
-      const oranlar = String(m.kanal || "");
-      const uDurum = gercekDurum.toUpperCase();
-      const canli = uDurum.includes("CANLI") || uDurum.includes("'") || uDurum.includes("IY") || uDurum.includes("DEVRE");
-      const bitti = uDurum.includes("BITTI") || uDurum.includes("MS");
-      return {
-        id: "m_" + idx,
-        lig: gercekLig + (oranlar ? " | Oran: " + oranlar : ""),
-        ev: evSahibi, dep: deplasman, skor: skor, durum: gercekDurum,
-        st: canli ? 'in' : (bitti ? 'post' : 'pre')
-      };
-    });
-    const sozluk = {"tur.1":["TURKISH","SUPER-LIG","SUPER LIG"],"uefa.champions":["CHAMPIONS","SAMPIYONLAR"],"eng.1":["ENGLISH","PREMIER"],"esp.1":["SPANISH","LIGA"],"ita.1":["ITALIAN","SERIE-A","SERIE A"],"ger.1":["GERMAN","BUNDESLIGA"],"fra.1":["FRENCH","LIGUE-1","LIGUE 1"]};
-    if (secim === 'CANLI') macVeri = tum.filter(m => m.st === 'in');
-    else if (sozluk[secim]) macVeri = tum.filter(m => sozluk[secim].some(k => m.lig.toUpperCase().includes(k)));
-    else macVeri = tum;
+  box.innerHTML = "<div class='card'>Canli skorlar getiriliyor...</div>";
+  const base = ["ht","tps://","si","te.","api.","es","pn.","com/apis/site/v2/sports/soccer/"].join("");
+  const kanallar = {"tur.1":"beIN SPORTS","uefa.champions":"TRT / tabii","eng.1":"beIN SPORTS","esp.1":"S Sport+","ita.1":"S Sport+","ger.1":"S Sport+","fra.1":"beIN SPORTS"};
+  const ligAdlari = {"tur.1":"TURKIYE SUPER LIG","uefa.champions":"SAMPIYONLAR LIGI","eng.1":"PREMIER LIG","esp.1":"LA LIGA","ita.1":"SERIE A","ger.1":"BUNDESLIGA","fra.1":"LIGUE 1"};
+  const hedefler = (secim === 'pc' || secim === 'CANLI') ? ['tur.1','uefa.champions','eng.1','esp.1','ita.1','ger.1','fra.1'] : [secim];
+  let tum = [];
+  await Promise.all(hedefler.map(async l => {
+    try {
+      const r = await fetch(base + l + "/scoreboard");
+      const j = await r.json();
+      (j.events || []).forEach(ev => {
+        const c = ev.competitions[0];
+        const st = c.status.type.state;
+        if (secim === 'CANLI' && st !== 'in') return;
+        const dt = new Date(ev.date).toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'});
+        const durum = st==='in' ? `CANLI (${c.status.type.shortDetail})` : (st==='post' ? 'BITTI' : `TR ${dt}`);
+        tum.push({
+          id: ev.id,
+          lig: `${ligAdlari[l] || l.toUpperCase()} | 📺 ${kanallar[l] || ''}`,
+          ev: c.competitors[0].team.shortDisplayName,
+          dep: c.competitors[1].team.shortDisplayName,
+          skor: st==='pre' ? 'v' : `${c.competitors[0].score} - ${c.competitors[1].score}`,
+          durum: durum,
+          st: st
+        });
+      });
+    } catch(e){}
+  }));
+  if (tum.length > 0) {
+    macVeri = tum;
     macCiz();
-  }catch(e){ box.innerHTML = "<div class='card'>PC'deki Canli Mac programinin yenilemesi bekleniyor...</div>"; }
+  } else {
+    try {
+      const r2 = await fetch("canli_maclar.json?t=" + Date.now(), {cache: "no-store"});
+      const liste = await r2.json();
+      macVeri = liste.map((m, i) => ({ id: "m_"+i, lig: String(m.id||""), ev: String(m.ev||""), dep: String(m.durum||m.dep||""), skor: String(m.skor||"-"), durum: String(m.lig||""), st: "pre" }));
+      macCiz();
+    } catch(e) { box.innerHTML = "<div class='card'>Su an mac bulunamadi.</div>"; }
+  }
 }
-
 function macCiz(){
   document.getElementById('mac-liste').innerHTML = macVeri.map(m=>`<div class="card ${seciliMaclar.has(m.id)?'selected-card':''}" onclick="seciliMaclar.has('${m.id}')?seciliMaclar.delete('${m.id}'):seciliMaclar.add('${m.id}');macCiz()"><div class="row"><span style="font-size:12px;color:#94a3b8">${m.lig}</span><span class="badge ${m.st==='in'?'live':(m.st==='post'?'post':'pre')}">${m.durum}</span></div><div class="row" style="margin-top:6px;font-size:15px;font-weight:700"><span>${m.ev} vs ${m.dep}</span><span style="color:#38bdf8">${m.skor}</span></div></div>`).join('') || "<div class='card'>Bu kategoride su an mac bulunamadi.</div>";
 }
