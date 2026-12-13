@@ -101,12 +101,21 @@ async function macCek(){
     if(!r.ok) throw new Error();
     const liste = await r.json();
     const temizle = (t) => String(t||"").toUpperCase().replace(/Ü/g,'U').replace(/İ/g,'I').replace(/Ş/g,'S').replace(/Ö/g,'O').replace(/Ç/g,'C').replace(/Ğ/g,'G');
-    let tum = liste.map(m => ({
-      id: String(m.id),
-      lig: (m.lig || '') + (m.kanal ? ' | 📺 ' + m.kanal : ''),
-      ev: m.ev, dep: m.dep, skor: m.skor, durum: m.durum,
-      st: temizle(m.durum).includes('CANLI') ? 'in' : (temizle(m.durum).includes('BITTI') ? 'post' : 'pre')
-    }));
+    const canliMi = (durum) => {
+      const d = temizle(durum);
+      if (d.includes('BITTI') || d.includes('ERTELENDI') || d.includes('IPTAL') || d.startsWith('TR ')) return false;
+      return d.includes('CANLI') || d.includes("'") || d.includes('IY') || d.includes('DEVRE') || d.includes('1Y') || d.includes('2Y');
+    };
+    let tum = liste.map(m => {
+      const canli = canliMi(m.durum);
+      const bitti = temizle(m.durum).includes('BITTI');
+      return {
+        id: String(m.id),
+        lig: (m.lig || '') + (m.kanal ? ' | 📺 ' + m.kanal : ''),
+        ev: m.ev, dep: m.dep, skor: m.skor, durum: m.durum,
+        st: canli ? 'in' : (bitti ? 'post' : 'pre')
+      };
+    });
     const sozluk = {"tur.1":["SUPER LIG","TURKIYE"],"uefa.champions":["SAMPIYONLAR","CHAMPIONS"],"eng.1":["PREMIER","INGILTERE"],"esp.1":["LA LIGA","ISPANYA"],"ita.1":["SERIE A","ITALYA"],"ger.1":["BUNDESLIGA","ALMANYA"],"fra.1":["LIGUE 1","FRANSA"]};
     if(secim === 'CANLI'){
       macVeri = tum.filter(m => m.st === 'in');
