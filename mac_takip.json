@@ -1,38 +1,5 @@
 {
-  "takipteki_kupon": {
-    "401874761": {
-      "id": "401874761",
-      "lig": "2026-27-ITALIAN-SERIE-A",
-      "durum": "CANLI (5')",
-      "state": "in",
-      "ev": "Parma",
-      "skor": "0 - 0",
-      "dep": "Fiorentina",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "3.37 / 2.22 / 2.95",
-      "tercih": "1.5 UST (Canli)",
-      "tercih_orani": 1.48,
-      "saat_sirala": "13.12 20:00",
-      "kanal": "S Sport / S Sport+"
-    },
-    "401896713": {
-      "id": "401896713",
-      "lig": "REGULAR-SEASON",
-      "durum": "CANLI (4')",
-      "state": "in",
-      "ev": "AEK Athens",
-      "skor": "0 - 0",
-      "dep": "Volos",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "1.55 / 3.46 / 6.57",
-      "tercih": "1.5 UST (Canli)",
-      "tercih_orani": 1.48,
-      "saat_sirala": "13.12 20:00",
-      "kanal": "Web / Yurtdisi"
-    }
-  },
+  "takipteki_kupon": {},
   "son_skorlar": {
     "401888235": [
       1,
