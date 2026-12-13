@@ -120,7 +120,7 @@ async function macCek(){
     let tum = [];
     await Promise.all(ligler.map(async l => {
       try {
-        const r = await fetch(ESPN_BASE + l + "/scoreboard");
+        const bugun = new Date().toISOString().slice(0,10).replace(/-/g,""); const r = await fetch(ESPN_BASE + l + "/scoreboard?dates=" + bugun);
         const j = await r.json();
         (j.events || []).forEach(ev => {
           const c = ev.competitions[0];
