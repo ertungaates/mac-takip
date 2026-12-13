@@ -136,8 +136,25 @@ function macCiz(){
 }
 
 function macPaylas(p){ const sec = macVeri.filter(m=>seciliMaclar.has(m.id)); if(!sec.length) return alert("Mac secin."); let s = ["🏆 *CANLI MAC BULTENI*","━━━━━━━━━━━━━━━━━━━━━━",""]; sec.forEach((m,i)=>{ s.push(`${i+1}. *${m.lig}* | ${m.durum}`); s.push(`⚽ ${m.ev} vs ${m.dep} (${m.skor})\n`); }); gonder(p, s.join("\n")); }
-async function piyasaVeKriptoCek(){ try{ const r = await fetch(BN_API); const j = await r.json(); j.forEach(x => { fiyatlar[x.symbol] = { f: parseFloat(x.lastPrice), deg: parseFloat(x.priceChangePercent) }; }); if(fiyatlar["USDTTRY"] && fiyatlar["PAXGUSDT"]) fiyatlar["GRAM_ALTIN"] = { f: (fiyatlar["PAXGUSDT"].f / 31.1034768) * fiyatlar["USDTTRY"].f, deg: fiyatlar["PAXGUSDT"].deg };
-    try { const gr = await fetch(["ht","tps://","api.","gold-api.","com/price/XAG"].join("")); const gj = await gr.json(); if(gj && gj.price){ fiyatlar["XAG_USD"] = { f: parseFloat(gj.price), deg: 0 }; if(fiyatlar["USDTTRY"]) fiyatlar["GRAM_GUMUS"] = { f: (parseFloat(gj.price) / 31.1034768) * fiyatlar["USDTTRY"].f, deg: 0 }; } } catch(e){} kriptoVeri = j.filter(x=>x.symbol.endsWith("USDT") && parseFloat(x.quoteVolume)>15000000).sort((a,b)=>parseFloat(b.quoteVolume)-parseFloat(a.quoteVolume)).slice(0,60); try{const gr=await fetch(["ht","tps://","api.","gold-api.","com/price/XAG"].join(""));const gj=await gr.json();if(gj&&gj.price){fiyatlar["XAG_USD"]={f:parseFloat(gj.price),deg:0};if(fiyatlar["USDTTRY"])fiyatlar["GRAM_GUMUS"]={f:(parseFloat(gj.price)/31.1034768)*fiyatlar["USDTTRY"].f,deg:0};}}catch(e){} portfoyCiz(); kriptoCiz(); }catch(e){} }
+async function piyasaVeKriptoCek(){
+  try{
+    const r = await fetch(BN_API); const j = await r.json();
+    j.forEach(x => { fiyatlar[x.symbol] = { f: parseFloat(x.lastPrice), deg: parseFloat(x.priceChangePercent) }; });
+    kriptoVeri = j.filter(x=>x.symbol.endsWith("USDT") && parseFloat(x.quoteVolume)>15000000).sort((a,b)=>parseFloat(b.quoteVolume)-parseFloat(a.quoteVolume)).slice(0,60);
+    kriptoCiz();
+  }catch(e){}
+  try{
+    const pr = await fetch("canli_portfoy.json?t=" + Date.now());
+    if(pr.ok){
+      const pliste = await pr.json();
+      if(pliste && pliste.length > 0){
+        portfoyListesi = pliste.map(x => ({s:x.s, ad:x.ad, b:x.b, adet:x.adet || 0}));
+        pliste.forEach(x => { fiyatlar[x.s] = {f: x.f, deg: x.deg}; });
+      }
+    }
+  }catch(e){}
+  portfoyCiz();
+}
 function portfoyCiz(){ let topTL = 0; const usd = fiyatlar["USDTTRY"]?.f || 0; document.getElementById('portfoy-liste').innerHTML = portfoyListesi.map((item,idx)=>{ const d = fiyatlar[item.s]; const fStr = d ? `${d.f.toLocaleString("tr-TR",{maximumFractionDigits:2})} ${item.b}` : (Object.keys(fiyatlar).length > 0 ? "Sembol Bulunamadi" : (Object.keys(fiyatlar).length > 0 ? "Bulunamadi (-1 ile Sil)" : "Bulunamadi (-1 ile Sil)")); const degStr = d ? `${d.deg>=0?'+':''}${d.deg.toFixed(2)}%` : "-"; let degerStr = ""; if(d && item.adet > 0){ const tutar = d.f * item.adet; topTL += item.b === "TRY" ? tutar : tutar * usd; degerStr = `<div style="font-size:12px;color:#38bdf8;margin-top:4px">Miktar: ${item.adet} | Deger: ${tutar.toLocaleString('tr-TR',{maximumFractionDigits:2})} ${item.b}</div>`; } return `<div class="card" onclick="miktarDuzenle(${idx})"><div class="row"><div><b>${item.ad}</b> <span style="color:#94a3b8;font-size:12px">(${item.s})</span></div><div style="text-align:right"><div style="font-weight:700">${fStr}</div><div class="${d && d.deg>=0?'up':'down'}" style="font-size:12px">${degStr}</div></div></div>${degerStr}</div>`; }).join(''); document.getElementById('portfoy-toplam').innerText = `💰 Toplam Portfoy Degeri: ${topTL.toLocaleString('tr-TR',{maximumFractionDigits:2})} TL`; }
 function miktarDuzenle(idx){ const item = portfoyListesi[idx]; const val = prompt(`${item.ad} miktar (Listeden silmek icin -1 yazin):`, item.adet || 0); if(val === "-1"){ portfoyListesi.splice(idx,1); localStorage.setItem("p_list", JSON.stringify(portfoyListesi)); portfoyCiz(); return; } if(val !== null){ item.adet = parseFloat(val.replace(",",".")) || 0; localStorage.setItem("p_list", JSON.stringify(portfoyListesi)); portfoyCiz(); } }
 function sembolEkle(){ let s = document.getElementById('yeni-sembol').value.trim().toUpperCase(); if(!s) return; if(!s.endsWith("USDT") && !s.endsWith("TRY")) s += "USDT"; portfoyListesi.push({s:s, ad:s, b:s.endsWith("TRY")?"TRY":"USD", adet:0}); localStorage.setItem("p_list", JSON.stringify(portfoyListesi)); document.getElementById('yeni-sembol').value = ""; piyasaVeKriptoCek(); }
