@@ -1,22 +1,5 @@
 {
-  "takipteki_kupon": {
-    "401884707": {
-      "id": "401884707",
-      "lig": "2026-27-GERMAN-BUNDESLIGA",
-      "durum": "CANLI (HT)",
-      "state": "in",
-      "ev": "Hoffenheim",
-      "skor": "1 - 1",
-      "dep": "Bayern",
-      "ev_gol": 1,
-      "dep_gol": 1,
-      "oranlar": "3.33 / 3.69 / 1.94",
-      "tercih": "2.5 UST (Canli)",
-      "tercih_orani": 1.55,
-      "saat_sirala": "13.12 19:30",
-      "kanal": "S Sport+"
-    }
-  },
+  "takipteki_kupon": {},
   "son_skorlar": {
     "401888235": [
       1,
