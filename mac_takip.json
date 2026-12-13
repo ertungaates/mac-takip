@@ -1,5 +1,54 @@
 {
-  "takipteki_kupon": {},
+  "takipteki_kupon": {
+    "401879208": {
+      "id": "401879208",
+      "lig": "2026-27-ENGLISH-PREMIER-LEAGUE",
+      "durum": "CANLI (22')",
+      "state": "in",
+      "ev": "Coventry",
+      "skor": "0 - 2",
+      "dep": "Aston Villa",
+      "ev_gol": 0,
+      "dep_gol": 2,
+      "oranlar": "2.76 / 3.02 / 2.54",
+      "tercih": "KG VAR (Canli)",
+      "tercih_orani": 1.65,
+      "saat_sirala": "13.12 19:30",
+      "kanal": "beIN SPORTS"
+    },
+    "401882774": {
+      "id": "401882774",
+      "lig": "2026-27-LALIGA",
+      "durum": "CANLI (77')",
+      "state": "in",
+      "ev": "Deportivo",
+      "skor": "1 - 0",
+      "dep": "Athletic",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "oranlar": "2.7 / 3.27 / 2.43",
+      "tercih": "1.5 UST (Canli)",
+      "tercih_orani": 1.65,
+      "saat_sirala": "13.12 18:15",
+      "kanal": "S Sport / S Sport+"
+    },
+    "401884707": {
+      "id": "401884707",
+      "lig": "2026-27-GERMAN-BUNDESLIGA",
+      "durum": "CANLI (22')",
+      "state": "in",
+      "ev": "Hoffenheim",
+      "skor": "1 - 0",
+      "dep": "Bayern",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "oranlar": "3.33 / 3.69 / 1.94",
+      "tercih": "KG VAR (Canli)",
+      "tercih_orani": 1.65,
+      "saat_sirala": "13.12 19:30",
+      "kanal": "beIN / Tivibu"
+    }
+  },
   "son_skorlar": {
     "401888235": [
       1,
