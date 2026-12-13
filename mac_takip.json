@@ -1,5 +1,70 @@
 {
-  "takipteki_kupon": {},
+  "takipteki_kupon": {
+    "401876368": {
+      "id": "401876368",
+      "lig": "2026-27-LIGUE-1",
+      "durum": "TR 13.12 22:45",
+      "state": "pre",
+      "ev": "Lyon",
+      "skor": "v",
+      "dep": "Marseille",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "2.33 / 3.98 / 2.46",
+      "tercih": "MS 1",
+      "tercih_orani": 2.33,
+      "saat_sirala": "13.12 22:45",
+      "kanal": "beIN SPORTS"
+    },
+    "401879207": {
+      "id": "401879207",
+      "lig": "2026-27-ENGLISH-PREMIER-LEAGUE",
+      "durum": "TR 13.12 22:00",
+      "state": "pre",
+      "ev": "C Palace",
+      "skor": "v",
+      "dep": "Man Utd",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "3.28 / 2.16 / 3.13",
+      "tercih": "X2 Cifte Sans",
+      "tercih_orani": 1.28,
+      "saat_sirala": "13.12 22:00",
+      "kanal": "beIN SPORTS"
+    },
+    "401875028": {
+      "id": "401875028",
+      "lig": "2026-27-ITALIAN-SERIE-A",
+      "durum": "TR 13.12 22:45",
+      "state": "pre",
+      "ev": "Napoli",
+      "skor": "v",
+      "dep": "Milan",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "3.02 / 4.06 / 1.96",
+      "tercih": "X2 Cifte Sans",
+      "tercih_orani": 1.32,
+      "saat_sirala": "13.12 22:45",
+      "kanal": "S Sport / S Sport+"
+    },
+    "401884702": {
+      "id": "401884702",
+      "lig": "2026-27-GERMAN-BUNDESLIGA",
+      "durum": "TR 13.12 21:30",
+      "state": "pre",
+      "ev": "Bremen",
+      "skor": "v",
+      "dep": "Leverkusen",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "2.6 / 4.02 / 2.2",
+      "tercih": "X2 Cifte Sans",
+      "tercih_orani": 1.42,
+      "saat_sirala": "13.12 21:30",
+      "kanal": "S Sport+"
+    }
+  },
   "son_skorlar": {
     "401888235": [
       1,
@@ -1638,7 +1703,7 @@
     ],
     "401843514": [
       0,
-      1,
+      2,
       "in"
     ],
     "401843511": [
@@ -1699,7 +1764,7 @@
     "401878916": [
       0,
       0,
-      "pre"
+      "in"
     ],
     "401883092": [
       0,
