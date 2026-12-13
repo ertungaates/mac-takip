@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
@@ -35,7 +35,7 @@
   <div id="p-mac" class="page active">
     <div class="toolbar">
       <select id="mac-lig" onchange="macCek()">
-        <option value="pc">PC Canli Bulten (Tum Dunya)</option>
+        <option value="pc">Tum Ligler (Canli & Bulten)</option>
         <option value="CANLI">🔴 Sadece Canli Maclar</option>
         <option value="tur.1">🇹🇷 Turkiye Super Lig</option>
         <option value="uefa.champions">🇪🇺 Sampiyonlar Ligi</option>
@@ -53,7 +53,7 @@
   </div>
   <div id="p-portfoy" class="page">
     <div class="toolbar">
-      <input id="yeni-sembol" placeholder="Kod (SARKY.IS, TSLA)" style="width:165px"><button class="btn btn-green" onclick="sembolEkle()">+ Ekle</button>
+      <input id="yeni-sembol" placeholder="Kod (BTC, ETH, SOL)" style="width:165px"><button class="btn btn-green" onclick="sembolEkle()">+ Ekle</button>
       <button class="btn btn-tg" onclick="portfoyPaylas('tg')">Telegram</button><button class="btn btn-green" onclick="portfoyPaylas('wa')">WhatsApp</button>
     </div>
     <div id="portfoy-toplam" class="card" style="font-weight:700;color:#4ade80;margin-bottom:10px">Toplam Portfoy: Hesaplaniyor...</div>
@@ -93,7 +93,7 @@ function gonder(p, metin){ if(!metin) return alert("Once secim yapin."); const t
 async function macCek(){
   const box = document.getElementById('mac-liste');
   const secim = document.getElementById('mac-lig')?.value || 'pc';
-  box.innerHTML = "<div class='card'>Canli skorlar indiriliyor (v26)...</div>";
+  box.innerHTML = "<div class='card'>Canli skorlar indiriliyor...</div>";
   const kanallar = {"tur.1":"beIN SPORTS","uefa.champions":"TRT / tabii","eng.1":"beIN SPORTS","esp.1":"S Sport+","ita.1":"S Sport+","ger.1":"S Sport+","fra.1":"beIN SPORTS"};
   const adlar = {"tur.1":"TURKIYE SUPER LIG","uefa.champions":"SAMPIYONLAR LIGI","eng.1":"PREMIER LIG","esp.1":"LA LIGA","ita.1":"SERIE A","ger.1":"BUNDESLIGA","fra.1":"LIGUE 1"};
   const hedefler = (secim === 'pc' || secim === 'CANLI') ? ['tur.1','uefa.champions','eng.1','esp.1','ita.1','ger.1','fra.1'] : [secim];
@@ -132,4 +132,6 @@ function kuponUret(){ const tur = document.getElementById('sans-tur').value; con
 function sansPaylas(p){ gonder(p, sonKuponMetni); }
 function yenileHepsi(){ macCek(); piyasaVeKriptoCek(); }
 yenileHepsi();
-</script></body></html>
+</script>
+</body>
+</html>
