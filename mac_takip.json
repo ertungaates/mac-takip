@@ -1,38 +1,5 @@
 {
-  "takipteki_kupon": {
-    "401888223": {
-      "id": "401888223",
-      "lig": "2026-27-TURKISH-SUPER-LIG",
-      "durum": "CANLI (28')",
-      "state": "in",
-      "ev": "Fenerbahce",
-      "skor": "0 - 1",
-      "dep": "Trabzonspor",
-      "ev_gol": 0,
-      "dep_gol": 1,
-      "oranlar": "2.66 / 4.41 / 2.07",
-      "tercih": "KG VAR (Canli)",
-      "tercih_orani": 1.65,
-      "saat_sirala": "13.12 19:00",
-      "kanal": "beIN SPORTS"
-    },
-    "401875519": {
-      "id": "401875519",
-      "lig": "REGULAR-SEASON",
-      "durum": "CANLI (45')",
-      "state": "in",
-      "ev": "AZ Alkmaar",
-      "skor": "0 - 1",
-      "dep": "NEC",
-      "ev_gol": 0,
-      "dep_gol": 1,
-      "oranlar": "1.98 / 3.43 / 3.45",
-      "tercih": "KG VAR (Canli)",
-      "tercih_orani": 1.65,
-      "saat_sirala": "13.12 18:45",
-      "kanal": "Web / Yurtdisi"
-    }
-  },
+  "takipteki_kupon": {},
   "son_skorlar": {
     "401888235": [
       1,
