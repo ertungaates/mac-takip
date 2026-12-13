@@ -84,90 +84,47 @@
 const TG_TOKEN = "8766704481:AAGBjBceaEyVE_nYOjP2HZuw9cf9EAXMo-k";
 const TG_CHAT = "-1005855045561";
 const BN_API = ["ht","tps://","data-api.","bin","ance.","vision/api/v3/ticker/24hr"].join("");
-let macVeri = [], seciliMaclar = new Set(), kriptoVeri = [], seciliCoinler = new Set(["BTCUSDT","ETHUSDT","SOLUSDT"]), sonKuponMetni = "", fiyatlar = {};
-let portfoyListesi = (JSON.parse(localStorage.getItem("p_list") || 'null') || [
-  {s:"GRAM_ALTIN",ad:"Gram Altin (TL)",b:"TRY",adet:0},{s:"GRAM_GUMUS",ad:"Gram Gumus (TL)",b:"TRY",adet:0},{s:"XAG_USD",ad:"Ons Gumus ($)",b:"USD",adet:0},
-  {s:"PAXGUSDT",ad:"Ons Altin ($)",b:"USD",adet:0},
-  {s:"USDTTRY",ad:"Dolar / TL",b:"TRY",adet:0},
-  {s:"BTCUSDT",ad:"Bitcoin ($)",b:"USD",adet:0},
-  {s:"ETHUSDT",ad:"Ethereum ($)",b:"USD",adet:0},
-  {s:"SOLUSDT",ad:"Solana ($)",b:"USD",adet:0}
-]).filter(x => x && x.s !== "AGUSDT");
-localStorage.setItem("p_list", JSON.stringify(portfoyListesi));
+const ESPN = ["ht","tps://","si","te.","api.","es","pn.","com/apis/site/v2/sports/soccer/"].join("");
+let macVeri = [], seciliMaclar = new Set(), kriptoVeri = [], seciliCoinler = new Set(["BTCUSDT","ETHUSDT","SOLUSDT"]), sonKuponMetni = "", fiyatlar = {}, portfoyListesi = [];
 
 function sekme(id, btn, baslik){ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active')); document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active')); document.getElementById('p-'+id).classList.add('active'); btn.classList.add('active'); document.getElementById('baslik').innerText = baslik; }
-function gonder(p, metin){ if(!metin) return alert("Once secim yapin."); const tam = metin + "\n\nYATIRIM TAVSIYESI DEGILDIR"; if(p==='tg'){ fetch(["ht","tps://","api.","tele","gram.","org/bot",TG_TOKEN,"/sendMessage"].join(""),{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({chat_id:TG_CHAT,text:tam})}).then(()=>alert("Gonderildi!")); } else { window.location.href = ["ht","tps://","api.","whats","app.","com/send?text="].join("") + encodeURIComponent(tam); } }
+function gonder(p, metin){ if(!metin) return alert("Once secim yapin."); const tam = metin + "\n\nYATIRIM TAVSIYESI DEGILDIR"; if(p==='tg'){ fetch(["ht","tps://","api.","tele","gram.","org/bot",TG_TOKEN,"/sendMessage"].join(""),{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({chat_id:TG_CHAT,text:tam})}).then(()=>alert("Telegram'a gonderildi!")); } else { if(navigator.share) navigator.share({text:tam}).catch(()=>{}); else window.location.href = "whatsapp://send?text=" + encodeURIComponent(tam); } }
 
 async function macCek(){
   const box = document.getElementById('mac-liste');
   const secim = document.getElementById('mac-lig')?.value || 'pc';
   box.innerHTML = "<div class='card'>Canli skorlar getiriliyor...</div>";
-  const base = ["ht","tps://","si","te.","api.","es","pn.","com/apis/site/v2/sports/soccer/"].join("");
   const kanallar = {"tur.1":"beIN SPORTS","uefa.champions":"TRT / tabii","eng.1":"beIN SPORTS","esp.1":"S Sport+","ita.1":"S Sport+","ger.1":"S Sport+","fra.1":"beIN SPORTS"};
-  const ligAdlari = {"tur.1":"TURKIYE SUPER LIG","uefa.champions":"SAMPIYONLAR LIGI","eng.1":"PREMIER LIG","esp.1":"LA LIGA","ita.1":"SERIE A","ger.1":"BUNDESLIGA","fra.1":"LIGUE 1"};
+  const adlar = {"tur.1":"TURKIYE SUPER LIG","uefa.champions":"SAMPIYONLAR LIGI","eng.1":"PREMIER LIG","esp.1":"LA LIGA","ita.1":"SERIE A","ger.1":"BUNDESLIGA","fra.1":"LIGUE 1"};
   const hedefler = (secim === 'pc' || secim === 'CANLI') ? ['tur.1','uefa.champions','eng.1','esp.1','ita.1','ger.1','fra.1'] : [secim];
   let tum = [];
   await Promise.all(hedefler.map(async l => {
     try {
-      const r = await fetch(base + l + "/scoreboard");
+      const r = await fetch(ESPN + l + "/scoreboard");
       const j = await r.json();
       (j.events || []).forEach(ev => {
-        const c = ev.competitions[0];
-        const st = c.status.type.state;
+        const c = ev.competitions[0], st = c.status.type.state;
         if (secim === 'CANLI' && st !== 'in') return;
         const dt = new Date(ev.date).toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'});
-        const durum = st==='in' ? `CANLI (${c.status.type.shortDetail})` : (st==='post' ? 'BITTI' : `TR ${dt}`);
-        tum.push({
-          id: ev.id,
-          lig: `${ligAdlari[l] || l.toUpperCase()} | 📺 ${kanallar[l] || ''}`,
-          ev: c.competitors[0].team.shortDisplayName,
-          dep: c.competitors[1].team.shortDisplayName,
-          skor: st==='pre' ? 'v' : `${c.competitors[0].score} - ${c.competitors[1].score}`,
-          durum: durum,
-          st: st
-        });
+        tum.push({ id: ev.id, lig: `${adlar[l]||l.toUpperCase()} | 📺 ${kanallar[l]||''}`, ev: c.competitors[0].team.shortDisplayName, dep: c.competitors[1].team.shortDisplayName, skor: st==='pre'?'v':`${c.competitors[0].score} - ${c.competitors[1].score}`, durum: st==='in'?`CANLI (${c.status.type.shortDetail})`:(st==='post'?'BITTI':`TR ${dt}`), st: st });
       });
     } catch(e){}
   }));
-  if (tum.length > 0) {
-    macVeri = tum;
-    macCiz();
-  } else {
-    try {
-      const r2 = await fetch("canli_maclar.json?t=" + Date.now(), {cache: "no-store"});
-      const liste = await r2.json();
-      macVeri = liste.map((m, i) => ({ id: "m_"+i, lig: String(m.id||""), ev: String(m.ev||""), dep: String(m.durum||m.dep||""), skor: String(m.skor||"-"), durum: String(m.lig||""), st: "pre" }));
-      macCiz();
-    } catch(e) { box.innerHTML = "<div class='card'>Su an mac bulunamadi.</div>"; }
-  }
-}
-function macCiz(){
-  document.getElementById('mac-liste').innerHTML = macVeri.map(m=>`<div class="card ${seciliMaclar.has(m.id)?'selected-card':''}" onclick="seciliMaclar.has('${m.id}')?seciliMaclar.delete('${m.id}'):seciliMaclar.add('${m.id}');macCiz()"><div class="row"><span style="font-size:12px;color:#94a3b8">${m.lig}</span><span class="badge ${m.st==='in'?'live':(m.st==='post'?'post':'pre')}">${m.durum}</span></div><div class="row" style="margin-top:6px;font-size:15px;font-weight:700"><span>${m.ev} vs ${m.dep}</span><span style="color:#38bdf8">${m.skor}</span></div></div>`).join('') || "<div class='card'>Bu kategoride su an mac bulunamadi.</div>";
+  macVeri = tum; macCiz();
 }
 
+function macCiz(){ document.getElementById('mac-liste').innerHTML = macVeri.map(m=>`<div class="card ${seciliMaclar.has(m.id)?'selected-card':''}" onclick="seciliMaclar.has('${m.id}')?seciliMaclar.delete('${m.id}'):seciliMaclar.add('${m.id}');macCiz()"><div class="row"><span style="font-size:12px;color:#94a3b8">${m.lig}</span><span class="badge ${m.st==='in'?'live':(m.st==='post'?'post':'pre')}">${m.durum}</span></div><div class="row" style="margin-top:6px;font-size:15px;font-weight:700"><span>${m.ev} vs ${m.dep}</span><span style="color:#38bdf8">${m.skor}</span></div></div>`).join('') || "<div class='card'>Bu kategoride mac bulunamadi.</div>"; }
 function macPaylas(p){ const sec = macVeri.filter(m=>seciliMaclar.has(m.id)); if(!sec.length) return alert("Mac secin."); let s = ["🏆 *CANLI MAC BULTENI*","━━━━━━━━━━━━━━━━━━━━━━",""]; sec.forEach((m,i)=>{ s.push(`${i+1}. *${m.lig}* | ${m.durum}`); s.push(`⚽ ${m.ev} vs ${m.dep} (${m.skor})\n`); }); gonder(p, s.join("\n")); }
+
 async function piyasaVeKriptoCek(){
-  try{
-    const r = await fetch(BN_API); const j = await r.json();
-    j.forEach(x => { fiyatlar[x.symbol] = { f: parseFloat(x.lastPrice), deg: parseFloat(x.priceChangePercent) }; });
-    kriptoVeri = j.filter(x=>x.symbol.endsWith("USDT") && parseFloat(x.quoteVolume)>15000000).sort((a,b)=>parseFloat(b.quoteVolume)-parseFloat(a.quoteVolume)).slice(0,60);
-    kriptoCiz();
-  }catch(e){}
-  try{
-    const pr = await fetch("canli_portfoy.json?t=" + Date.now());
-    if(pr.ok){
-      const pliste = await pr.json();
-      if(pliste && pliste.length > 0){
-        portfoyListesi = pliste.map(x => ({s:x.s, ad:x.ad, b:x.b, adet:x.adet || 0}));
-        pliste.forEach(x => { fiyatlar[x.s] = {f: x.f, deg: x.deg}; });
-      }
-    }
-  }catch(e){}
+  try{ const r = await fetch(BN_API); const j = await r.json(); j.forEach(x => { fiyatlar[x.symbol] = { f: parseFloat(x.lastPrice), deg: parseFloat(x.priceChangePercent) }; }); kriptoVeri = j.filter(x=>x.symbol.endsWith("USDT") && parseFloat(x.quoteVolume)>15000000).sort((a,b)=>parseFloat(b.quoteVolume)-parseFloat(a.quoteVolume)).slice(0,60); kriptoCiz(); }catch(e){}
+  try{ const pr = await fetch("canli_portfoy.json?t=" + Date.now(), {cache: "no-store"}); if(pr.ok){ const pl = await pr.json(); if(pl.length){ portfoyListesi = pl.map(x=>({s:x.s,ad:x.ad,b:x.b,adet:x.adet||0})); pl.forEach(x=>{fiyatlar[x.s]={f:x.f,deg:x.deg};}); } } }catch(e){}
   portfoyCiz();
 }
-function portfoyCiz(){ let topTL = 0; const usd = fiyatlar["USDTTRY"]?.f || 0; document.getElementById('portfoy-liste').innerHTML = portfoyListesi.map((item,idx)=>{ const d = fiyatlar[item.s]; const fStr = d ? `${d.f.toLocaleString("tr-TR",{maximumFractionDigits:2})} ${item.b}` : (Object.keys(fiyatlar).length > 0 ? "Sembol Bulunamadi" : (Object.keys(fiyatlar).length > 0 ? "Bulunamadi (-1 ile Sil)" : "Bulunamadi (-1 ile Sil)")); const degStr = d ? `${d.deg>=0?'+':''}${d.deg.toFixed(2)}%` : "-"; let degerStr = ""; if(d && item.adet > 0){ const tutar = d.f * item.adet; topTL += item.b === "TRY" ? tutar : tutar * usd; degerStr = `<div style="font-size:12px;color:#38bdf8;margin-top:4px">Miktar: ${item.adet} | Deger: ${tutar.toLocaleString('tr-TR',{maximumFractionDigits:2})} ${item.b}</div>`; } return `<div class="card" onclick="miktarDuzenle(${idx})"><div class="row"><div><b>${item.ad}</b> <span style="color:#94a3b8;font-size:12px">(${item.s})</span></div><div style="text-align:right"><div style="font-weight:700">${fStr}</div><div class="${d && d.deg>=0?'up':'down'}" style="font-size:12px">${degStr}</div></div></div>${degerStr}</div>`; }).join(''); document.getElementById('portfoy-toplam').innerText = `💰 Toplam Portfoy Degeri: ${topTL.toLocaleString('tr-TR',{maximumFractionDigits:2})} TL`; }
-function miktarDuzenle(idx){ const item = portfoyListesi[idx]; const val = prompt(`${item.ad} miktar (Listeden silmek icin -1 yazin):`, item.adet || 0); if(val === "-1"){ portfoyListesi.splice(idx,1); localStorage.setItem("p_list", JSON.stringify(portfoyListesi)); portfoyCiz(); return; } if(val !== null){ item.adet = parseFloat(val.replace(",",".")) || 0; localStorage.setItem("p_list", JSON.stringify(portfoyListesi)); portfoyCiz(); } }
-function sembolEkle(){ let s = document.getElementById('yeni-sembol').value.trim().toUpperCase(); if(!s) return; if(!s.endsWith("USDT") && !s.endsWith("TRY")) s += "USDT"; portfoyListesi.push({s:s, ad:s, b:s.endsWith("TRY")?"TRY":"USD", adet:0}); localStorage.setItem("p_list", JSON.stringify(portfoyListesi)); document.getElementById('yeni-sembol').value = ""; piyasaVeKriptoCek(); }
+
+function portfoyCiz(){ let topTL = 0; const usd = fiyatlar["TRY=X"]?.f || fiyatlar["USDTTRY"]?.f || 0; document.getElementById('portfoy-liste').innerHTML = portfoyListesi.map((item,idx)=>{ const d = fiyatlar[item.s]; const fStr = d ? `${d.f.toLocaleString('tr-TR',{maximumFractionDigits:2})} ${item.b}` : "Bulunamadi (-1 ile Sil)"; const degStr = d ? `${d.deg>=0?'+':''}${d.deg.toFixed(2)}%` : "-"; let degerStr = ""; if(d && item.adet > 0){ const tutar = d.f * item.adet; topTL += item.b === "TRY" ? tutar : tutar * usd; degerStr = `<div style="font-size:12px;color:#38bdf8;margin-top:4px">Miktar: ${item.adet} | Deger: ${tutar.toLocaleString('tr-TR',{maximumFractionDigits:2})} ${item.b}</div>`; } return `<div class="card" onclick="miktarDuzenle(${idx})"><div class="row"><div><b>${item.ad}</b> <span style="color:#94a3b8;font-size:12px">(${item.s})</span></div><div style="text-align:right"><div style="font-weight:700">${fStr}</div><div class="${d && d.deg>=0?'up':'down'}" style="font-size:12px">${degStr}</div></div></div>${degerStr}</div>`; }).join(''); document.getElementById('portfoy-toplam').innerText = `💰 Toplam Portfoy Degeri: ${topTL.toLocaleString('tr-TR',{maximumFractionDigits:2})} TL`; }
+function miktarDuzenle(idx){ const item = portfoyListesi[idx]; const val = prompt(`${item.ad} miktar (-1 ile sil):`, item.adet || 0); if(val === "-1"){ portfoyListesi.splice(idx,1); portfoyCiz(); return; } if(val !== null){ item.adet = parseFloat(val.replace(",",".")) || 0; portfoyCiz(); } }
+function sembolEkle(){ let s = document.getElementById('yeni-sembol').value.trim().toUpperCase(); if(!s) return; if(!s.endsWith("USDT") && !s.endsWith("TRY")) s += "USDT"; portfoyListesi.push({s:s, ad:s, b:s.endsWith("TRY")?"TRY":"USD", adet:0}); document.getElementById('yeni-sembol').value = ""; piyasaVeKriptoCek(); }
 function portfoyPaylas(p){ let s = ["📈 *PORTFOY OZETI*","━━━━━━━━━━━━━━━━━━━━━━",""]; portfoyListesi.forEach(v=>{ const d = fiyatlar[v.s]; if(d) s.push(`• *${v.ad}:* ${d.f.toLocaleString('tr-TR',{maximumFractionDigits:2})} ${v.b}`); }); gonder(p, s.join("\n")); }
 function kriptoCiz(){ const ara = document.getElementById('kripto-ara').value.toUpperCase(); document.getElementById('kripto-liste').innerHTML = kriptoVeri.filter(c=>c.symbol.includes(ara)).map(c=>{ const deg = parseFloat(c.priceChangePercent); return `<div class="card ${seciliCoinler.has(c.symbol)?'selected-card':''}" onclick="seciliCoinler.has('${c.symbol}')?seciliCoinler.delete('${c.symbol}'):seciliCoinler.add('${c.symbol}');kriptoCiz()"><div class="row"><b>${c.symbol.replace('USDT','/USDT')}</b><div><b>$${parseFloat(c.lastPrice)}</b> <span class="${deg>=0?'up':'down'}">(${deg.toFixed(2)}%)</span></div></div></div>`; }).join(''); }
 function kriptoPaylas(p){ const sec = kriptoVeri.filter(c=>seciliCoinler.has(c.symbol)); if(!sec.length) return alert("Coin secin."); let s = ["🪙 *KRIPTO OZETI*","━━━━━━━━━━━━━━━━━━━━━━",""]; sec.forEach(c=>s.push(`• *${c.symbol.replace('USDT','')}:* $${parseFloat(c.lastPrice)}`)); gonder(p, s.join("\n")); }
