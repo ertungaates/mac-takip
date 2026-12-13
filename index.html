@@ -116,33 +116,17 @@ async function macCek(){
   const lig = document.getElementById('mac-lig').value;
   document.getElementById('mac-liste').innerHTML = "Maclar yukleniyor...";
   try{
-    const simdi = new Date();
-    const dun = new Date(simdi.getTime() - 86400000).toISOString().slice(0,10).replace(/-/g,"");
-    const yarin = new Date(simdi.getTime() + 86400000).toISOString().slice(0,10).replace(/-/g,"");
-    const aralik = dun + "-" + yarin;
-    const base = ["ht","tps://","si","te.","api.","es","pn.","com/apis/site/v2/sports/soccer/"].join("");
-    const ligler = lig === 'all' ? ['all'] : [lig];
-    let tum = [];
-    await Promise.all(ligler.map(async l => {
-      try {
-        const r = await fetch(base + l + "/scoreboard?dates=" + aralik);
-        const j = await r.json();
-        (j.events || []).forEach(ev => {
-          const c = ev.competitions[0];
-          const st = c.status.type.state;
-          const dt = new Date(ev.date).toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'});
-          tum.push({
-            id: ev.id, lig: (ev.season?.slug || l).toUpperCase(),
-            ev: c.competitors[0].team.shortDisplayName, dep: c.competitors[1].team.shortDisplayName,
-            skor: st==='pre' ? 'v' : `${c.competitors[0].score} - ${c.competitors[1].score}`,
-            durum: st==='in' ? `CANLI (${c.status.type.shortDetail})` : (st==='post' ? 'BITTI' : `TR ${dt}`), st: st
-          });
-        });
-      } catch(e){}
+    const r = await fetch("canli_maclar.json?t=" + Date.now());
+    const liste = await r.json();
+    macVeri = liste.filter(m => lig === 'all' || (m.lig_kodu || '').toLowerCase() === lig.toLowerCase()).map(m => ({
+      id: String(m.id),
+      lig: (m.lig || '') + (m.kanal ? ' | 📺 ' + m.kanal : ''),
+      ev: m.ev, dep: m.dep, skor: m.skor, durum: m.durum,
+      st: m.durum.includes('CANLI') ? 'in' : (m.durum.includes('BITTI') ? 'post' : 'pre')
     }));
-    macVeri = tum;
     macCiz();
-  }catch(e){ document.getElementById('mac-liste').innerHTML = "Hata: " + e.message; }
+  }catch(e){ document.getElementById('mac-liste').innerHTML = "Veri bekleniyor (PC programinin yenilemesini bekleyin)..."; }
+}
 }
 }
 
