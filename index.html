@@ -84,8 +84,7 @@
 const TG_TOKEN = "8766704481:AAGBjBceaEyVE_nYOjP2HZuw9cf9EAXMo-k";
 const TG_CHAT = "-1005855045561";
 const BN_API = ["ht","tps://","data-api.","bin","ance.","vision/api/v3/ticker/24hr"].join("");
-const ESPN = ["ht","tps://","si","te.","api.","es","pn.","com/apis/site/v2/sports/soccer/"].join("");
-const PROXY = ["ht","tps://","cors","proxy.","io/?"].join("");
+const ESPN_U = ["ht","tps://","si","te.","api.","es","pn.","com/apis/site/v2/sports/soccer/"].join("");
 let macVeri = [], seciliMaclar = new Set(), kriptoVeri = [], seciliCoinler = new Set(["BTCUSDT","ETHUSDT","SOLUSDT"]), sonKuponMetni = "", fiyatlar = {}, portfoyListesi = [];
 
 function sekme(id, btn, baslik){ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active')); document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active')); document.getElementById('p-'+id).classList.add('active'); btn.classList.add('active'); document.getElementById('baslik').innerText = baslik; }
@@ -94,16 +93,14 @@ function gonder(p, metin){ if(!metin) return alert("Once secim yapin."); const t
 async function macCek(){
   const box = document.getElementById('mac-liste');
   const secim = document.getElementById('mac-lig')?.value || 'pc';
-  box.innerHTML = "<div class='card'>Guncel maclar cekiliyor...</div>";
+  box.innerHTML = "<div class='card'>Canli skorlar indiriliyor (v26)...</div>";
   const kanallar = {"tur.1":"beIN SPORTS","uefa.champions":"TRT / tabii","eng.1":"beIN SPORTS","esp.1":"S Sport+","ita.1":"S Sport+","ger.1":"S Sport+","fra.1":"beIN SPORTS"};
   const adlar = {"tur.1":"TURKIYE SUPER LIG","uefa.champions":"SAMPIYONLAR LIGI","eng.1":"PREMIER LIG","esp.1":"LA LIGA","ita.1":"SERIE A","ger.1":"BUNDESLIGA","fra.1":"LIGUE 1"};
   const hedefler = (secim === 'pc' || secim === 'CANLI') ? ['tur.1','uefa.champions','eng.1','esp.1','ita.1','ger.1','fra.1'] : [secim];
   let tum = [];
   await Promise.all(hedefler.map(async l => {
     try {
-      const u = ESPN + l + "/scoreboard?t=" + Date.now();
-      let r = await fetch(u).catch(() => null);
-      if (!r || !r.ok) r = await fetch(PROXY + encodeURIComponent(u));
+      const r = await fetch(ESPN_U + l + "/scoreboard?t=" + Date.now());
       const j = await r.json();
       (j.events || []).forEach(ev => {
         const c = ev.competitions[0], st = c.status.type.state;
@@ -116,7 +113,7 @@ async function macCek(){
   macVeri = tum; macCiz();
 }
 
-function macCiz(){ document.getElementById('mac-liste').innerHTML = macVeri.map(m=>`<div class="card ${seciliMaclar.has(m.id)?'selected-card':''}" onclick="seciliMaclar.has('${m.id}')?seciliMaclar.delete('${m.id}'):seciliMaclar.add('${m.id}');macCiz()"><div class="row"><span style="font-size:12px;color:#94a3b8">${m.lig}</span><span class="badge ${m.st==='in'?'live':(m.st==='post'?'post':'pre')}">${m.durum}</span></div><div class="row" style="margin-top:6px;font-size:15px;font-weight:700"><span>${m.ev} vs ${m.dep}</span><span style="color:#38bdf8">${m.skor}</span></div></div>`).join('') || "<div class='card'>Su an bu kategoride mac bulunamadi.</div>"; }
+function macCiz(){ document.getElementById('mac-liste').innerHTML = macVeri.map(m=>`<div class="card ${seciliMaclar.has(m.id)?'selected-card':''}" onclick="seciliMaclar.has('${m.id}')?seciliMaclar.delete('${m.id}'):seciliMaclar.add('${m.id}');macCiz()"><div class="row"><span style="font-size:12px;color:#94a3b8">${m.lig}</span><span class="badge ${m.st==='in'?'live':(m.st==='post'?'post':'pre')}">${m.durum}</span></div><div class="row" style="margin-top:6px;font-size:15px;font-weight:700"><span>${m.ev} vs ${m.dep}</span><span style="color:#38bdf8">${m.skor}</span></div></div>`).join('') || "<div class='card'>Bu kategoride su an mac yok.</div>"; }
 function macPaylas(p){ const sec = macVeri.filter(m=>seciliMaclar.has(m.id)); if(!sec.length) return alert("Mac secin."); let s = ["🏆 *CANLI MAC BULTENI*","━━━━━━━━━━━━━━━━━━━━━━",""]; sec.forEach((m,i)=>{ s.push(`${i+1}. *${m.lig}* | ${m.durum}`); s.push(`⚽ ${m.ev} vs ${m.dep} (${m.skor})\n`); }); gonder(p, s.join("\n")); }
 
 async function piyasaVeKriptoCek(){
