@@ -117,26 +117,48 @@ function gonder(platform, metin){
   }
 }
 
+async function guvenliFetch(hedefUrl){
+  const p1 = ["ht","tps://","api.","all","origins.","win/raw?url="].join("") + encodeURIComponent(hedefUrl);
+  const p2 = ["ht","tps://","cors","proxy.","io/?"].join("") + encodeURIComponent(hedefUrl);
+  try {
+    const r1 = await fetch(hedefUrl);
+    if(r1.ok) return await r1.json();
+  } catch(e){}
+  try {
+    const r2 = await fetch(p1);
+    if(r2.ok) return await r2.json();
+  } catch(e){}
+  const r3 = await fetch(p2);
+  return await r3.json();
+}
+
 async function macCek(){
   const lig = document.getElementById('mac-lig').value;
   document.getElementById('mac-liste').innerHTML = "Maclar yukleniyor...";
   try{
-    const espnUrl = ["ht","tps://","si","te.","api.","es","pn.","com/apis/site/v2/sports/soccer/",lig,"/scoreboard"].join("");
-    const r = await fetch(espnUrl);
-    const j = await r.json();
-    macVeri = (j.events || []).map(ev=>{
-      const c = ev.competitions[0];
-      const st = c.status.type.state;
-      const dt = new Date(ev.date).toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'});
-      return {
-        id: ev.id, lig: (ev.season?.slug || lig).toUpperCase(),
-        ev: c.competitors[0].team.shortDisplayName, dep: c.competitors[1].team.shortDisplayName,
-        skor: st==='pre' ? 'v' : `${c.competitors[0].score} - ${c.competitors[1].score}`,
-        durum: st==='in' ? `CANLI (${c.status.type.shortDetail})` : (st==='post' ? 'BITTI' : `TR ${dt}`), st: st
-      };
-    });
+    const ligler = lig === 'all' ? ['tur.1','uefa.champions','eng.1','esp.1','ita.1','ger.1','fra.1','ned.1','por.1'] : [lig];
+    let tumMaclar = [];
+    await Promise.all(ligler.map(async l => {
+      try {
+        const u = ["ht","tps://","si","te.","api.","es","pn.","com/apis/site/v2/sports/soccer/",l,"/scoreboard"].join("");
+        const j = await guvenliFetch(u);
+        (j.events || []).forEach(ev => {
+          const c = ev.competitions[0];
+          const st = c.status.type.state;
+          const dt = new Date(ev.date).toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'});
+          tumMaclar.push({
+            id: ev.id, lig: l.toUpperCase(),
+            ev: c.competitors[0].team.shortDisplayName, dep: c.competitors[1].team.shortDisplayName,
+            skor: st==='pre' ? 'v' : `${c.competitors[0].score} - ${c.competitors[1].score}`,
+            durum: st==='in' ? `CANLI (${c.status.type.shortDetail})` : (st==='post' ? 'BITTI' : `TR ${dt}`), st: st
+          });
+        });
+      } catch(err){}
+    }));
+    macVeri = tumMaclar;
     macCiz();
-  }catch(e){ document.getElementById('mac-liste').innerHTML = "Veri alinamadi."; }
+  }catch(e){ document.getElementById('mac-liste').innerHTML = "Hata: " + e.message; }
+}
 }
 
 function macCiz(){
@@ -211,7 +233,7 @@ function portfoyPaylas(p){
 async function kriptoCek(){
   try{
     const bnUrl = ["ht","tps://","api.","bin","ance.","com/api/v3/ticker/24hr"].join("");
-    const r = await fetch(bnUrl); const j = await r.json();
+    const j = await guvenliFetch(bnUrl);
     kriptoVeri = j.filter(x=>x.symbol.endsWith("USDT") && parseFloat(x.quoteVolume)>15000000).sort((a,b)=>parseFloat(b.quoteVolume)-parseFloat(a.quoteVolume)).slice(0,60);
     kriptoCiz();
   }catch(e){}
