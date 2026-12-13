@@ -1,22 +1,5 @@
 {
-  "takipteki_kupon": {
-    "401888228": {
-      "id": "401888228",
-      "lig": "2026-27-TURKISH-SUPER-LIG",
-      "durum": "TR 14.12 20:00",
-      "state": "pre",
-      "ev": "Gaziantep",
-      "skor": "v",
-      "dep": "Besiktas",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "4.86 / 3.2 / 1.76",
-      "tercih": "X2 Cifte Sans",
-      "tercih_orani": 1.14,
-      "saat_sirala": "14.12 20:00",
-      "kanal": "beIN SPORTS"
-    }
-  },
+  "takipteki_kupon": {},
   "son_skorlar": {
     "401888235": [
       1,
