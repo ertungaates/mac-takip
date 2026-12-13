@@ -84,7 +84,6 @@
 const TG_TOKEN = "8766704481:AAGBjBceaEyVE_nYOjP2HZuw9cf9EAXMo-k";
 const TG_CHAT = "-1005855045561";
 const BN_API = ["ht","tps://","data-api.","bin","ance.","vision/api/v3/ticker/24hr"].join("");
-const ESPN = ["ht","tps://","si","te.","api.","es","pn.","com/apis/site/v2/sports/soccer/"].join("");
 let macVeri = [], seciliMaclar = new Set(), kriptoVeri = [], seciliCoinler = new Set(["BTCUSDT","ETHUSDT","SOLUSDT"]), sonKuponMetni = "", fiyatlar = {}, portfoyListesi = [];
 
 function sekme(id, btn, baslik){ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active')); document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active')); document.getElementById('p-'+id).classList.add('active'); btn.classList.add('active'); document.getElementById('baslik').innerText = baslik; }
@@ -93,7 +92,7 @@ function gonder(p, metin){ if(!metin) return alert("Once secim yapin."); const t
 async function macCek(){
   const box = document.getElementById('mac-liste');
   const secim = document.getElementById('mac-lig')?.value || 'pc';
-  box.innerHTML = "<div class='card'>Canli skorlar getiriliyor...</div>";
+  box.innerHTML = "<div class='card'>Canli skorlar getiriliyor (v23)...</div>";
   try {
     const bugun = new Date().toISOString().slice(0,10);
     const sdb = ["ht","tps://","www.","the","sports","db.","com/api/v1/json/3/eventsday.php?d=",bugun,"&s=Soccer"].join("");
@@ -107,25 +106,18 @@ async function macCek(){
       const skor = (ev.intHomeScore !== null && ev.intAwayScore !== null) ? `${ev.intHomeScore} - ${ev.intAwayScore}` : "v";
       const saat = (ev.strTime || "00:00").slice(0,5);
       const durum = bitmis ? "BITTI" : (canli ? `CANLI (${ev.strProgress || ev.strStatus})` : `UTC ${saat}`);
-      return {
-        id: ev.idEvent,
-        lig: `${ev.strLeague} | 📺 ${kanallar[ev.strLeague] || 'Spor Kanali'}`,
-        ev: ev.strHomeTeam,
-        dep: ev.strAwayTeam,
-        skor: skor,
-        durum: durum,
-        st: canli ? 'in' : (bitmis ? 'post' : 'pre')
-      };
+      return { id: ev.idEvent, lig: `${ev.strLeague} | 📺 ${kanallar[ev.strLeague] || 'Spor'}`, ev: ev.strHomeTeam, dep: ev.strAwayTeam, skor: skor, durum: durum, st: canli ? 'in' : (bitmis ? 'post' : 'pre') };
     });
     if (secim === 'CANLI') macVeri = tum.filter(m => m.st === 'in');
     else if (sozluk[secim]) macVeri = tum.filter(m => m.lig.includes(sozluk[secim]));
     else macVeri = tum;
     macCiz();
   } catch(e) {
-    box.innerHTML = "<div class='card'>Baglanti hatasi: " + e.message + "</div>";
+    box.innerHTML = "<div class='card'>Hata: " + e.message + "</div>";
   }
 }
-function macCiz(){ document.getElementById('mac-liste').innerHTML = macVeri.map(m=>`<div class="card ${seciliMaclar.has(m.id)?'selected-card':''}" onclick="seciliMaclar.has('${m.id}')?seciliMaclar.delete('${m.id}'):seciliMaclar.add('${m.id}');macCiz()"><div class="row"><span style="font-size:12px;color:#94a3b8">${m.lig}</span><span class="badge ${m.st==='in'?'live':(m.st==='post'?'post':'pre')}">${m.durum}</span></div><div class="row" style="margin-top:6px;font-size:15px;font-weight:700"><span>${m.ev} vs ${m.dep}</span><span style="color:#38bdf8">${m.skor}</span></div></div>`).join('') || "<div class='card'>Bu kategoride mac bulunamadi.</div>"; }
+
+function macCiz(){ document.getElementById('mac-liste').innerHTML = macVeri.map(m=>`<div class="card ${seciliMaclar.has(m.id)?'selected-card':''}" onclick="seciliMaclar.has('${m.id}')?seciliMaclar.delete('${m.id}'):seciliMaclar.add('${m.id}');macCiz()"><div class="row"><span style="font-size:12px;color:#94a3b8">${m.lig}</span><span class="badge ${m.st==='in'?'live':(m.st==='post'?'post':'pre')}">${m.durum}</span></div><div class="row" style="margin-top:6px;font-size:15px;font-weight:700"><span>${m.ev} vs ${m.dep}</span><span style="color:#38bdf8">${m.skor}</span></div></div>`).join('') || "<div class='card'>Bu kategoride su an mac yok.</div>"; }
 function macPaylas(p){ const sec = macVeri.filter(m=>seciliMaclar.has(m.id)); if(!sec.length) return alert("Mac secin."); let s = ["🏆 *CANLI MAC BULTENI*","━━━━━━━━━━━━━━━━━━━━━━",""]; sec.forEach((m,i)=>{ s.push(`${i+1}. *${m.lig}* | ${m.durum}`); s.push(`⚽ ${m.ev} vs ${m.dep} (${m.skor})\n`); }); gonder(p, s.join("\n")); }
 
 async function piyasaVeKriptoCek(){
