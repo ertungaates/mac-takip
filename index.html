@@ -98,7 +98,7 @@ async function macCek(){
   let tum = [];
   await Promise.all(hedefler.map(async l => {
     try {
-      const r = await fetch(ESPN_U + l + "/scoreboard?t=" + Date.now()); const j = await r.json();
+      const r = await fetch(ESPN_U + l + "/scoreboard?dates=" + new Date().toISOString().slice(0,10).replace(/-/g,"") + "&t=" + Date.now()); const j = await r.json();
       (j.events || []).forEach(ev => {
         const c = ev.competitions[0], st = c.status.type.state;
         if (secim === 'CANLI' && st !== 'in') return;
