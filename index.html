@@ -1,0 +1,256 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0f172a">
+<title>4'ü 1 Arada Kontrol Paneli</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  body{background:#0f172a;color:#f8fafc;padding-bottom:75px}
+  header{background:#1e293b;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #334155;position:sticky;top:0;z-index:10}
+  header h1{font-size:17px;color:#38bdf8}
+  .btn{border:none;border-radius:8px;padding:9px 13px;font-weight:600;font-size:13px;cursor:pointer;color:#fff;display:inline-flex;align-items:center;gap:5px}
+  .btn-blue{background:#2563eb}.btn-green{background:#16a34a}.btn-tg{background:#0284c7}.btn-amber{background:#f59e0b;color:#0f172a}.btn-red{background:#dc2626}
+  .container{padding:12px;max-width:1100px;margin:auto}
+  .page{display:none}.page.active{display:block}
+  .card{background:#1e293b;border-radius:12px;padding:12px;margin-bottom:10px;border:1px solid #334155}
+  .row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+  .badge{padding:3px 8px;border-radius:6px;font-size:11px;font-weight:700}
+  .live{background:#14532d;color:#4ade80}.pre{background:#1e3a8a;color:#93c5fd}.post{background:#334155;color:#cbd5e1}
+  .up{color:#4ade80;font-weight:700}.down{color:#f87171;font-weight:700}
+  .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  input,select{background:#0f172a;color:#fff;border:1px solid #334155;padding:9px 11px;border-radius:8px;font-size:14px}
+  nav{position:fixed;bottom:0;left:0;right:0;background:#1e293b;border-top:1px solid #334155;display:flex;justify-content:space-around;padding:8px 0;z-index:20}
+  nav button{background:none;border:none;color:#94a3b8;font-size:12px;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;padding:4px 12px}
+  nav button.active{color:#38bdf8}
+  nav button span{font-size:20px}
+  .selected-card{border:2px solid #38bdf8;background:#172554}
+</style>
+</head>
+<body>
+<header><h1 id="baslik">Canli Mac Bulteni</h1><button class="btn btn-blue" onclick="yenileHepsi()">Yenile</button></header>
+<div class="container">
+  <div id="p-mac" class="page active">
+    <div class="toolbar">
+      <select id="mac-lig" onchange="macCek()">
+        <option value="all">Tum Dunya (Canli & Bulten)</option><option value="tur.1">Turkiye Super Lig</option><option value="uefa.champions">Sampiyonlar Ligi</option>
+        <option value="eng.1">Premier Lig</option><option value="esp.1">La Liga</option><option value="ita.1">Serie A</option><option value="ger.1">Bundesliga</option><option value="fra.1">Ligue 1</option>
+      </select>
+      <button class="btn btn-tg" onclick="macPaylas('tg')">Telegram</button><button class="btn btn-green" onclick="macPaylas('wa')">WhatsApp</button><button class="btn btn-red" onclick="seciliMaclar.clear();macCiz()">Temizle</button>
+    </div>
+    <div id="mac-liste">Yukleniyor...</div>
+  </div>
+  <div id="p-portfoy" class="page">
+    <div class="toolbar">
+      <input id="yeni-sembol" placeholder="Kod (SARKY.IS, TSLA)" style="width:165px"><button class="btn btn-green" onclick="sembolEkle()">+ Ekle</button>
+      <button class="btn btn-tg" onclick="portfoyPaylas('tg')">Telegram</button><button class="btn btn-green" onclick="portfoyPaylas('wa')">WhatsApp</button>
+    </div>
+    <div id="portfoy-toplam" class="card" style="font-weight:700;color:#4ade80;margin-bottom:10px">Toplam Portfoy: Hesaplaniyor...</div>
+    <div id="portfoy-liste">Yukleniyor...</div>
+  </div>
+  <div id="p-kripto" class="page">
+    <div class="toolbar">
+      <input id="kripto-ara" placeholder="Coin ara (BTC, ETH, SOL)..." oninput="kriptoCiz()">
+      <button class="btn btn-tg" onclick="kriptoPaylas('tg')">Telegram</button><button class="btn btn-green" onclick="kriptoPaylas('wa')">WhatsApp</button>
+    </div>
+    <div id="kripto-liste">Yukleniyor...</div>
+  </div>
+  <div id="p-sans" class="page">
+    <div class="toolbar">
+      <select id="sans-tur"><option value="sayisal">Cilgin Sayisal (6/90)</option><option value="super">Super Loto (6/60)</option><option value="sanstopu">Sans Topu (5/34+1)</option><option value="onnumara">On Numara (10/80)</option></select>
+      <button class="btn btn-amber" onclick="kuponUret()">Kupon Uret (4 Kolon)</button><button class="btn btn-tg" onclick="sansPaylas('tg')">Telegram</button><button class="btn btn-green" onclick="sansPaylas('wa')">WhatsApp</button>
+    </div>
+    <div id="sans-liste" class="card">Kupon uretmek icin butona basin.</div>
+  </div>
+</div>
+<nav>
+  <button class="active" onclick="sekme('mac',this,'Canli Mac Bulteni')"><span>⚽</span>Maclar</button>
+  <button onclick="sekme('portfoy',this,'Portfoy & Emtia')"><span>📈</span>Portfoy</button>
+  <button onclick="sekme('kripto',this,'Kripto Tarama')"><span>🪙</span>Kripto</button>
+  <button onclick="sekme('sans',this,'Sans Oyunlari')"><span>🎱</span>Sans</button>
+</nav>
+<script>
+const TG_TOKEN = "8766704481:AAGBjBceaEyVE_nYOjP2HZuw9cf9EAXMo-k";
+const TG_CHAT = "-1005855045561";
+const PROXY = ["ht","tps://api.all","origins.win/raw?url="].join("");
+
+let macVeri = [], seciliMaclar = new Set();
+let kriptoVeri = [], seciliCoinler = new Set(["BTCUSDT","ETHUSDT","SOLUSDT"]);
+let sonKuponMetni = "";
+
+let portfoyListesi = JSON.parse(localStorage.getItem("p_list") || 'null') || [
+  {s:"GRAM_ALTIN",ad:"Gram Altin (TL)",b:"TRY",adet:0},
+  {s:"GRAM_GUMUS",ad:"Gram Gumus (TL)",b:"TRY",adet:0},
+  {s:"GC=F",ad:"Ons Altin ($)",b:"USD",adet:0},
+  {s:"SI=F",ad:"Ons Gumus ($)",b:"USD",adet:0},
+  {s:"TRY=X",ad:"Dolar / TL",b:"TRY",adet:0},
+  {s:"BTC-USD",ad:"Bitcoin ($)",b:"USD",adet:0},
+  {s:"XU100.IS",ad:"BIST 100",b:"TRY",adet:0},
+  {s:"SARKY.IS",ad:"Sarkuysan",b:"TRY",adet:0},
+  {s:"THYAO.IS",ad:"THY",b:"TRY",adet:0},
+  {s:"ASELS.IS",ad:"Aselsan",b:"TRY",adet:0},
+  {s:"NVDA",ad:"NVIDIA",b:"USD",adet:0},
+  {s:"SLV",ad:"Silver Trust (SLV)",b:"USD",adet:0}
+];
+let fiyatlar = {};
+
+function sekme(id, btn, baslik){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+  document.getElementById('p-'+id).classList.add('active');
+  btn.classList.add('active');
+  document.getElementById('baslik').innerText = baslik;
+}
+
+function gonder(platform, metin){
+  if(!metin) return alert("Once secim yapin.");
+  const tam = metin + "\n\nYATIRIM TAVSIYESI DEGILDIR";
+  if(platform === 'tg'){
+    const tgUrl = ["ht","tps://api.tele","gram.org/bot",TG_TOKEN,"/sendMessage"].join("");
+    fetch(tgUrl,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({chat_id:TG_CHAT,text:tam})})
+      .then(()=>alert("Telegram'a gonderildi!")).catch(()=>alert("Gonderim hatasi."));
+  } else {
+    const waUrl = ["ht","tps://web.whats","https://app.com"].join("") + encodeURIComponent(tam);
+    window.open(waUrl, "_blank");
+  }
+}
+
+async function macCek(){
+  const lig = document.getElementById('mac-lig').value;
+  document.getElementById('mac-liste').innerHTML = "Maclar yukleniyor...";
+  try{
+    const espnUrl = ["ht","tps://https://espn.com",lig,"/scoreboard"].join("");
+    const r = await fetch(espnUrl);
+    const j = await r.json();
+    macVeri = (j.events || []).map(ev=>{
+      const c = ev.competitions[0];
+      const st = c.status.type.state;
+      const dt = new Date(ev.date).toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'});
+      return {
+        id: ev.id, lig: (ev.season?.slug || lig).toUpperCase(),
+        ev: c.competitors[0].team.shortDisplayName, dep: c.competitors[1].team.shortDisplayName,
+        skor: st==='pre' ? 'v' : `${c.competitors[0].score} - ${c.competitors[1].score}`,
+        durum: st==='in' ? `CANLI (${c.status.type.shortDetail})` : (st==='post' ? 'BITTI' : `TR ${dt}`), st: st
+      };
+    });
+    macCiz();
+  }catch(e){ document.getElementById('mac-liste').innerHTML = "Veri alinamadi."; }
+}
+
+function macCiz(){
+  document.getElementById('mac-liste').innerHTML = macVeri.map(m=>`
+    <div class="card ${seciliMaclar.has(m.id)?'selected-card':''}" onclick="seciliMaclar.has('${m.id}')?seciliMaclar.delete('${m.id}'):seciliMaclar.add('${m.id}');macCiz()">
+      <div class="row"><span style="font-size:12px;color:#94a3b8">${m.lig}</span><span class="badge ${m.st==='in'?'live':(m.st==='post'?'post':'pre')}">${m.durum}</span></div>
+      <div class="row" style="margin-top:6px;font-size:15px;font-weight:700"><span>${m.ev} 🆚 ${m.dep}</span><span style="color:#38bdf8">${m.skor}</span></div>
+    </div>`).join('') || "Mac bulunamadi.";
+}
+
+function macPaylas(p){
+  const sec = macVeri.filter(m=>seciliMaclar.has(m.id));
+  if(!sec.length) return alert("Mac secin.");
+  const no = ["1️⃣","2️⃣","3️⃣","4️⃣","5️⃣","6️⃣","7️⃣","8️⃣","9️⃣","🔟"];
+  let s = ["🏆 *CANLI MAC BULTENI (TR)*","━━━━━━━━━━━━━━━━━━━━━━",""];
+  sec.forEach((m,i)=>{ s.push(`${no[i]||(i+1)+'.'} *${m.lig}* | 🕒 ${m.durum}`); s.push(`⚽ ${m.ev} 🆚 ${m.dep} (${m.skor})\n`); });
+  gonder(p, s.join("\n"));
+}
+async function portfoyCek(){
+  const tekil = [...new Set(["GC=F","SI=F","TRY=X","BTC-USD",...portfoyListesi.map(x=>x.s).filter(x=>!x.startsWith("GRAM_"))])];
+  await Promise.all(tekil.map(async sym=>{
+    try{
+      const yhUrl = ["ht","tps://query1.finance.ya","https://hoo.com",encodeURIComponent(sym),"?interval=1d&range=2d"].join("");
+      const r = await fetch(PROXY + encodeURIComponent(yhUrl));
+      const j = await r.json();
+      const meta = j.chart.result[0].meta;
+      const f = meta.regularMarketPrice, prev = meta.chartPreviousClose || f;
+      fiyatlar[sym] = {f: f, deg: ((f - prev)/prev)*100};
+    }catch(e){}
+  }));
+  if(fiyatlar["TRY=X"] && fiyatlar["GC=F"]) fiyatlar["GRAM_ALTIN"] = {f: (fiyatlar["GC=F"].f / 31.1034768) * fiyatlar["TRY=X"].f, deg: fiyatlar["GC=F"].deg};
+  if(fiyatlar["TRY=X"] && fiyatlar["SI=F"]) fiyatlar["GRAM_GUMUS"] = {f: (fiyatlar["SI=F"].f / 31.1034768) * fiyatlar["TRY=X"].f, deg: fiyatlar["SI=F"].deg};
+  portfoyCiz();
+}
+
+function portfoyCiz(){
+  let topTL = 0; const usd = fiyatlar["TRY=X"]?.f || 0;
+  document.getElementById('portfoy-liste').innerHTML = portfoyListesi.map((item,idx)=>{
+    const d = fiyatlar[item.s];
+    const fStr = d ? `${d.f.toLocaleString('tr-TR',{maximumFractionDigits:2})} ${item.b}` : "Yukleniyor...";
+    const degStr = d ? `${d.deg>=0?'+':''}${d.deg.toFixed(2)}%` : "-";
+    let degerStr = "";
+    if(d && item.adet > 0){
+      const tutar = d.f * item.adet; topTL += item.b === "TRY" ? tutar : tutar * usd;
+      degerStr = `<div style="font-size:12px;color:#38bdf8;margin-top:4px">Miktar: ${item.adet} | Deger: ${tutar.toLocaleString('tr-TR',{maximumFractionDigits:2})} ${item.b}</div>`;
+    }
+    return `<div class="card" onclick="miktarDuzenle(${idx})"><div class="row"><div><b>${item.ad}</b> <span style="color:#94a3b8;font-size:12px">(${item.s})</span></div><div style="text-align:right"><div style="font-weight:700">${fStr}</div><div class="${d && d.deg>=0?'up':'down'}" style="font-size:12px">${degStr}</div></div></div>${degerStr}</div>`;
+  }).join('');
+  document.getElementById('portfoy-toplam').innerText = `💰 Toplam Portfoy Degeri: ${topTL.toLocaleString('tr-TR',{maximumFractionDigits:2})} TL`;
+}
+
+function miktarDuzenle(idx){
+  const item = portfoyListesi[idx];
+  const val = prompt(`${item.ad} icin elinizdeki miktari girin (0 = temizle):`, item.adet || 0);
+  if(val !== null){ item.adet = parseFloat(val.replace(",",".")) || 0; localStorage.setItem("p_list", JSON.stringify(portfoyListesi)); portfoyCiz(); }
+}
+
+function sembolEkle(){
+  let s = document.getElementById('yeni-sembol').value.trim().toUpperCase();
+  if(!s) return;
+  if(!s.includes(".") && !s.includes("-") && !s.includes("=") && s.length >= 4) s += ".IS";
+  portfoyListesi.push({s:s, ad:s, b:s.endsWith(".IS")?"TRY":"USD", adet:0});
+  localStorage.setItem("p_list", JSON.stringify(portfoyListesi)); document.getElementById('yeni-sembol').value = ""; portfoyCek();
+}
+
+function portfoyPaylas(p){
+  let s = ["📈 *PORTFOY & PIYASA OZETI*","━━━━━━━━━━━━━━━━━━━━━━",""];
+  portfoyListesi.forEach(v=>{ const d = fiyatlar[v.s]; if(d) s.push(`• *${v.ad}:* ${d.f.toLocaleString('tr-TR',{maximumFractionDigits:2})} ${v.b} (${d.deg>=0?'+':''}${d.deg.toFixed(2)}%)`); });
+  gonder(p, s.join("\n"));
+}
+
+async function kriptoCek(){
+  try{
+    const bnUrl = ["ht","tps://api.bin","https://ance.com"].join("");
+    const r = await fetch(bnUrl); const j = await r.json();
+    kriptoVeri = j.filter(x=>x.symbol.endsWith("USDT") && parseFloat(x.quoteVolume)>15000000).sort((a,b)=>parseFloat(b.quoteVolume)-parseFloat(a.quoteVolume)).slice(0,60);
+    kriptoCiz();
+  }catch(e){}
+}
+
+function kriptoCiz(){
+  const ara = document.getElementById('kripto-ara').value.toUpperCase();
+  document.getElementById('kripto-liste').innerHTML = kriptoVeri.filter(c=>c.symbol.includes(ara)).map(c=>{
+    const deg = parseFloat(c.priceChangePercent);
+    return `<div class="card ${seciliCoinler.has(c.symbol)?'selected-card':''}" onclick="seciliCoinler.has('${c.symbol}')?seciliCoinler.delete('${c.symbol}'):seciliCoinler.add('${c.symbol}');kriptoCiz()"><div class="row"><b>${c.symbol.replace('USDT','/USDT')}</b><div><b>$${parseFloat(c.lastPrice)}</b> <span class="${deg>=0?'up':'down'}">(${deg>=0?'+':''}${deg.toFixed(2)}%)</span></div></div></div>`;
+  }).join('');
+}
+
+function kriptoPaylas(p){
+  const sec = kriptoVeri.filter(c=>seciliCoinler.has(c.symbol));
+  if(!sec.length) return alert("Coin secin.");
+  let s = ["🪙 *KRIPTO PIYASA OZETI*","━━━━━━━━━━━━━━━━━━━━━━",""];
+  sec.forEach(c=>s.push(`• *${c.symbol.replace('USDT','')}:* $${parseFloat(c.lastPrice)} (${parseFloat(c.priceChangePercent).toFixed(2)}%)`));
+  gonder(p, s.join("\n"));
+}
+
+function kuponUret(){
+  const tur = document.getElementById('sans-tur').value;
+  const max = tur==='sayisal'?90:(tur==='super'?60:(tur==='onnumara'?80:34));
+  const adet = tur==='onnumara'?10:(tur==='sanstopu'?5:6);
+  let satirlar = [`🎱 *SANS OYUNLARI KUPONU (${tur.toUpperCase()})*`,"━━━━━━━━━━━━━━━━━━━━━━",""];
+  for(let k=1;k<=4;k++){
+    let set = new Set(); while(set.size < adet) set.add(Math.floor(Math.random()*max)+1);
+    let dizi = [...set].sort((a,b)=>a-b).map(n=>String(n).padStart(2,'0')).join(" - ");
+    if(tur==='sanstopu') dizi += ` + [${String(Math.floor(Math.random()*14)+1).padStart(2,'0')}]`;
+    satirlar.push(`*${k}. Kolon:* ${dizi}`);
+  }
+  sonKuponMetni = satirlar.join("\n");
+  document.getElementById('sans-liste').innerHTML = sonKuponMetni.replace(/\n/g,"<br>").replace(/\*/g,"");
+}
+
+function sansPaylas(p){ gonder(p, sonKuponMetni); }
+function yenileHepsi(){ macCek(); portfoyCek(); kriptoCek(); }
+yenileHepsi();
+</script>
+</body>
+</html>
