@@ -1,22 +1,5 @@
 {
-  "takipteki_kupon": {
-    "401874783": {
-      "id": "401874783",
-      "lig": "2026-27-ITALIAN-SERIE-A",
-      "durum": "TR 14.12 22:45",
-      "state": "pre",
-      "ev": "Juventus",
-      "skor": "v",
-      "dep": "Monza",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "1.93 / 3.2 / 3.92",
-      "tercih": "MS 1",
-      "tercih_orani": 1.93,
-      "saat_sirala": "14.12 22:45",
-      "kanal": "S Sport / S Sport+"
-    }
-  },
+  "takipteki_kupon": {},
   "son_skorlar": {
     "401888235": [
       1,
