@@ -1,5 +1,22 @@
 {
-  "takipteki_kupon": {},
+  "takipteki_kupon": {
+    "401938086": {
+      "id": "401938086",
+      "lig": "ROUND-OF-32",
+      "durum": "TR 15.12 21:00",
+      "state": "pre",
+      "ev": "Europa",
+      "skor": "v",
+      "dep": "Málaga",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "2.37 / 3.49 / 2.65",
+      "tercih": "MS 1",
+      "tercih_orani": 2.37,
+      "saat_sirala": "15.12 21:00",
+      "kanal": "TRT / tabii"
+    }
+  },
   "son_skorlar": {
     "401888235": [
       1,
