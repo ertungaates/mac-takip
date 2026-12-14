@@ -531,12 +531,75 @@
                                     "lig":  "Avrupa Ligi"
                                 },
     "401876062_MS 1":  {
-                           "tarih":  "15.12.2026 00:15",
+                           "tarih":  "15.12.2026 01:49",
                            "tercih":  "MS 1",
                            "id":  "401876062",
                            "dep":  "FC Eindhoven",
                            "skor":  "4 - 0 (MS)",
                            "ev":  "FC Volendam",
                            "lig":  "2026-27-KEUKEN-KAMPIOEN-DIVISIE"
-                       }
+                       },
+    "401876665_0.5 UST (Canli)":  {
+                                      "tarih":  "15.12.2026 01:49",
+                                      "tercih":  "0.5 UST (Canli)",
+                                      "id":  "401876665",
+                                      "dep":  "Montpellier",
+                                      "skor":  "0 - 0 (MS)",
+                                      "ev":  "Sochaux",
+                                      "lig":  "2026-27-LIGUE-2"
+                                  },
+    "401885368_EV 1.5 UST (Canli)":  {
+                                         "tarih":  "15.12.2026 01:49",
+                                         "tercih":  "EV 1.5 UST (Canli)",
+                                         "id":  "401885368",
+                                         "dep":  "Braga",
+                                         "skor":  "3 - 2 (MS)",
+                                         "ev":  "Benfica",
+                                         "lig":  "2026-27-PORTUGUESE-PRIMEIRA-LIGA"
+                                     },
+    "401875828_KORNER 13.5 UST (Canli)":  {
+                                              "tarih":  "15.12.2026 01:49",
+                                              "tercih":  "KORNER 13.5 UST (Canli)",
+                                              "id":  "401875828",
+                                              "dep":  "Helmond Spor",
+                                              "skor":  "2 - 3 (MS)",
+                                              "ev":  "Emmen",
+                                              "lig":  "2026-27-KEUKEN-KAMPIOEN-DIVISIE"
+                                          },
+    "401874783_1.5 UST (Canli)":  {
+                                      "tarih":  "15.12.2026 01:49",
+                                      "tercih":  "1.5 UST (Canli)",
+                                      "id":  "401874783",
+                                      "dep":  "Monza",
+                                      "skor":  "1 - 2 (MS)",
+                                      "ev":  "Juventus",
+                                      "lig":  "2026-27-ITALIAN-SERIE-A"
+                                  },
+    "401882289_KORNER 11.5 UST (Canli)":  {
+                                              "tarih":  "15.12.2026 01:49",
+                                              "tercih":  "KORNER 11.5 UST (Canli)",
+                                              "id":  "401882289",
+                                              "dep":  "FC Andorra",
+                                              "skor":  "1 - 2 (MS)",
+                                              "ev":  "Eldense",
+                                              "lig":  "REGULAR-SEASON"
+                                          },
+    "401879205_2.5 UST (Canli)":  {
+                                      "tarih":  "15.12.2026 01:49",
+                                      "tercih":  "2.5 UST (Canli)",
+                                      "id":  "401879205",
+                                      "dep":  "Spurs",
+                                      "skor":  "2 - 0 (MS)",
+                                      "ev":  "Hull",
+                                      "lig":  "2026-27-ENGLISH-PREMIER-LEAGUE"
+                                  },
+    "401882772_EV 1.5 UST (Canli)":  {
+                                         "tarih":  "15.12.2026 01:49",
+                                         "tercih":  "EV 1.5 UST (Canli)",
+                                         "id":  "401882772",
+                                         "dep":  "Celta Vigo",
+                                         "skor":  "1 - 1 (MS)",
+                                         "ev":  "Espanyol",
+                                         "lig":  "2026-27-LALIGA"
+                                     }
 }
