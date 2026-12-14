@@ -15,6 +15,22 @@
       "tercih_orani": 1.65,
       "saat_sirala": "14.12 20:00",
       "kanal": "beIN SPORTS"
+    },
+    "401875828": {
+      "id": "401875828",
+      "lig": "2026-27-KEUKEN-KAMPIOEN-DIVISIE",
+      "durum": "TR 14.12 22:00",
+      "state": "pre",
+      "ev": "Emmen",
+      "skor": "v",
+      "dep": "Helmond Spor",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "2.05 / 3.13 / 3.57",
+      "tercih": "MS 1",
+      "tercih_orani": 2.05,
+      "saat_sirala": "14.12 22:00",
+      "kanal": "Web / Yurtdisi"
     }
   },
   "son_skorlar": {
