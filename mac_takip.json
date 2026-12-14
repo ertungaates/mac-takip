@@ -1,5 +1,22 @@
 {
-  "takipteki_kupon": {},
+  "takipteki_kupon": {
+    "401900854": {
+      "id": "401900854",
+      "lig": "2026-27-SAUDI-PRO-LEAGUE",
+      "durum": "TR 15.12 20:30",
+      "state": "pre",
+      "ev": "Al Ahli",
+      "skor": "v",
+      "dep": "Al Ettifaq",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.99 / 3.92 / 3.04",
+      "tercih": "MS 1",
+      "tercih_orani": 1.99,
+      "saat_sirala": "15.12 20:30",
+      "kanal": "TV8,5 / Exxen"
+    }
+  },
   "son_skorlar": {
     "401888235": [
       1,
