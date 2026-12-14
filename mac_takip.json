@@ -15,6 +15,22 @@
       "tercih_orani": 2.24,
       "saat_sirala": "14.12 22:00",
       "kanal": "Web / Yurtdisi"
+    },
+    "401879205": {
+      "id": "401879205",
+      "lig": "2026-27-ENGLISH-PREMIER-LEAGUE",
+      "durum": "TR 14.12 23:00",
+      "state": "pre",
+      "ev": "Hull",
+      "skor": "v",
+      "dep": "Spurs",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "2.33 / 3.43 / 2.74",
+      "tercih": "MS 1",
+      "tercih_orani": 2.33,
+      "saat_sirala": "14.12 23:00",
+      "kanal": "beIN SPORTS"
     }
   },
   "son_skorlar": {
