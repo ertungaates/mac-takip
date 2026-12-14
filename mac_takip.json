@@ -1,5 +1,22 @@
 {
-  "takipteki_kupon": {},
+  "takipteki_kupon": {
+    "401876062": {
+      "id": "401876062",
+      "lig": "2026-27-KEUKEN-KAMPIOEN-DIVISIE",
+      "durum": "TR 14.12 22:00",
+      "state": "pre",
+      "ev": "FC Volendam",
+      "skor": "v",
+      "dep": "FC Eindhoven",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "2.24 / 3.08 / 3.17",
+      "tercih": "MS 1",
+      "tercih_orani": 2.24,
+      "saat_sirala": "14.12 22:00",
+      "kanal": "Web / Yurtdisi"
+    }
+  },
   "son_skorlar": {
     "401888235": [
       1,
