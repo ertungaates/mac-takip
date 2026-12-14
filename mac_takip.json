@@ -1,38 +1,5 @@
 {
-  "takipteki_kupon": {
-    "401888228": {
-      "id": "401888228",
-      "lig": "2026-27-TURKISH-SUPER-LIG",
-      "durum": "CANLI (82')",
-      "state": "in",
-      "ev": "Gaziantep",
-      "skor": "0 - 2",
-      "dep": "Besiktas",
-      "ev_gol": 0,
-      "dep_gol": 2,
-      "oranlar": "4.86 / 3.2 / 1.76",
-      "tercih": "2.5 UST (Canli)",
-      "tercih_orani": 1.65,
-      "saat_sirala": "14.12 20:00",
-      "kanal": "beIN SPORTS"
-    },
-    "401875828": {
-      "id": "401875828",
-      "lig": "2026-27-KEUKEN-KAMPIOEN-DIVISIE",
-      "durum": "TR 14.12 22:00",
-      "state": "pre",
-      "ev": "Emmen",
-      "skor": "v",
-      "dep": "Helmond Spor",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "2.05 / 3.13 / 3.57",
-      "tercih": "MS 1",
-      "tercih_orani": 2.05,
-      "saat_sirala": "14.12 22:00",
-      "kanal": "Web / Yurtdisi"
-    }
-  },
+  "takipteki_kupon": {},
   "son_skorlar": {
     "401888235": [
       1,
