@@ -1,22 +1,5 @@
 {
-  "takipteki_kupon": {
-    "401901988": {
-      "id": "401901988",
-      "lig": "2026-27-SOUTH-AFRICAN-PREMIERSHIP",
-      "durum": "TR 15.12 20:30",
-      "state": "pre",
-      "ev": "Durban",
-      "skor": "v",
-      "dep": "Marumo",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "2.5 / 2.38 / 3.74",
-      "tercih": "MS 1",
-      "tercih_orani": 2.5,
-      "saat_sirala": "15.12 20:30",
-      "kanal": "Web / Yurtdisi"
-    }
-  },
+  "takipteki_kupon": {},
   "son_skorlar": {
     "401888235": [
       1,
