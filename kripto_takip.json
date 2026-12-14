@@ -1,12 +1,12 @@
 {
   "takipteki_coinler": {
-    "FARTCOINUSDT": {
+    "ETHUSDT": {
       "yon": "LONG (GUCLU)",
-      "giris": 0.0572,
-      "tp1": 0.058049,
-      "tp2": 0.058899,
-      "tp3": 0.059918,
-      "stop": 0.056648,
+      "giris": 1448.0,
+      "tp1": 1461.8,
+      "tp2": 1475.6,
+      "tp3": 1492.1,
+      "stop": 1439.0,
       "vurulanlar": [],
       "tamamlandi": false
     }
