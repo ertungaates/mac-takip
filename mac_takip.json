@@ -1,5 +1,22 @@
 {
-  "takipteki_kupon": {},
+  "takipteki_kupon": {
+    "401875032": {
+      "id": "401875032",
+      "lig": "2026-27-ITALIAN-SERIE-A",
+      "durum": "CANLI (HT)",
+      "state": "in",
+      "ev": "Atalanta",
+      "skor": "1 - 0",
+      "dep": "Genoa",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "oranlar": "2.33 / 3.14 / 2.95",
+      "tercih": "KG VAR (Canli)",
+      "tercih_orani": 1.65,
+      "saat_sirala": "14.12 20:30",
+      "kanal": "S Sport / S Sport+"
+    }
+  },
   "son_skorlar": {
     "401888235": [
       1,
