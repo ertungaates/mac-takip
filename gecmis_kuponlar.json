@@ -529,5 +529,14 @@
                                     "skor":  "3-0 (MS)",
                                     "ev":  "Milan",
                                     "lig":  "Avrupa Ligi"
-                                }
+                                },
+    "401876062_MS 1":  {
+                           "tarih":  "15.12.2026 00:15",
+                           "tercih":  "MS 1",
+                           "id":  "401876062",
+                           "dep":  "FC Eindhoven",
+                           "skor":  "4 - 0 (MS)",
+                           "ev":  "FC Volendam",
+                           "lig":  "2026-27-KEUKEN-KAMPIOEN-DIVISIE"
+                       }
 }
