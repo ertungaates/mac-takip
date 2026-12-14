@@ -1,54 +1,5 @@
 {
-  "takipteki_kupon": {
-    "401882289": {
-      "id": "401882289",
-      "lig": "REGULAR-SEASON",
-      "durum": "CANLI (45'+1')",
-      "state": "in",
-      "ev": "Eldense",
-      "skor": "1 - 1",
-      "dep": "FC Andorra",
-      "ev_gol": 1,
-      "dep_gol": 1,
-      "oranlar": "None / 3.2 / None",
-      "tercih": "KORNER 9.5 UST (Canli)",
-      "tercih_orani": "1.55",
-      "saat_sirala": "14.12 22:30",
-      "kanal": "Web / Yurtdisi"
-    },
-    "401876062": {
-      "id": "401876062",
-      "lig": "2026-27-KEUKEN-KAMPIOEN-DIVISIE",
-      "durum": "CANLI (59')",
-      "state": "in",
-      "ev": "FC Volendam",
-      "skor": "3 - 0",
-      "dep": "FC Eindhoven",
-      "ev_gol": 3,
-      "dep_gol": 0,
-      "oranlar": "None / 4.4 / None",
-      "tercih": "KART 17.5 UST (Canli)",
-      "tercih_orani": "1.60",
-      "saat_sirala": "14.12 22:00",
-      "kanal": "Web / Yurtdisi"
-    },
-    "401875828": {
-      "id": "401875828",
-      "lig": "2026-27-KEUKEN-KAMPIOEN-DIVISIE",
-      "durum": "CANLI (58')",
-      "state": "in",
-      "ev": "Emmen",
-      "skor": "1 - 2",
-      "dep": "Helmond Spor",
-      "ev_gol": 1,
-      "dep_gol": 2,
-      "oranlar": "None / 4.4 / None",
-      "tercih": "KORNER 12.5 UST (Canli)",
-      "tercih_orani": "1.55",
-      "saat_sirala": "14.12 22:00",
-      "kanal": "Web / Yurtdisi"
-    }
-  },
+  "takipteki_kupon": {},
   "son_skorlar": {
     "401888235": [
       1,
