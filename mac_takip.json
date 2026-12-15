@@ -1,5 +1,22 @@
 {
-  "takipteki_kupon": {},
+  "takipteki_kupon": {
+    "401892157": {
+      "id": "401892157",
+      "lig": "REGULAR-SEASON",
+      "durum": "CANLI (8')",
+      "state": "in",
+      "ev": "Adelaide Utd",
+      "skor": "0 - 0",
+      "dep": "Brisbane",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "6.20 / 4.00 / 1.48",
+      "tercih": "MS X (Canli)",
+      "tercih_orani": "1.45",
+      "saat_sirala": "15.12 11:30",
+      "kanal": "Web / Yurtdisi"
+    }
+  },
   "son_skorlar": {
     "401888235": [
       1,
