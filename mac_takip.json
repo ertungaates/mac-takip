@@ -3,16 +3,16 @@
     "401892157": {
       "id": "401892157",
       "lig": "REGULAR-SEASON",
-      "durum": "CANLI (8')",
-      "state": "in",
+      "durum": "BITTI",
+      "state": "post",
       "ev": "Adelaide Utd",
-      "skor": "0 - 0",
+      "skor": "0 - 1",
       "dep": "Brisbane",
       "ev_gol": 0,
-      "dep_gol": 0,
+      "dep_gol": 1,
       "oranlar": "6.20 / 4.00 / 1.48",
-      "tercih": "MS X (Canli)",
-      "tercih_orani": "1.45",
+      "tercih": "MS 2",
+      "tercih_orani": "1.48",
       "saat_sirala": "15.12 11:30",
       "kanal": "Web / Yurtdisi"
     }
