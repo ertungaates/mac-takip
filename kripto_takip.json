@@ -10,6 +10,17 @@
       "stop": 3.4684,
       "vurulanlar": [],
       "tamamlandi": false
+    },
+    "PIEVERSEUSDT": {
+      "yon": "LONG (CROSS)",
+      "giris": 4.0968,
+      "tp1": 4.3111,
+      "tp2": 4.5255,
+      "tp3": 4.7398,
+      "tp4": 4.9542,
+      "stop": 3.8825,
+      "vurulanlar": [],
+      "tamamlandi": false
     }
   }
 }
