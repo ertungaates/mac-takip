@@ -1,12 +1,12 @@
 {
   "takipteki_coinler": {
     "DOGEUSDT": {
-      "yon": "LONG (CROSS)",
-      "giris": 0.04749,
-      "tp1": 0.047544,
-      "tp2": 0.047598,
-      "tp3": 0.047652,
-      "stop": 0.047436,
+      "yon": "LONG (AKTIF)",
+      "giris": 0.04759,
+      "tp1": 0.047709,
+      "tp2": 0.047828,
+      "tp3": 0.047971,
+      "stop": 0.047513,
       "vurulanlar": [],
       "tamamlandi": false
     }
