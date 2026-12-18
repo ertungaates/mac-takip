@@ -159,6 +159,38 @@
       "tercih_orani": "1.58",
       "saat_sirala": "15.12 22:45",
       "kanal": "Web / Yurtdisi"
+    },
+    "401888363": {
+      "id": "401888363",
+      "lig": "2026-27-TURKISH-SUPER-LIG",
+      "durum": "CANLI (80')",
+      "state": "in",
+      "ev": "Amed SFK",
+      "skor": "3 - 0",
+      "dep": "Goztepe",
+      "ev_gol": 3,
+      "dep_gol": 0,
+      "oranlar": "1.78 / 3.50 / 4.40",
+      "tercih": "MS 1 (Canli)",
+      "tercih_orani": "1.25",
+      "saat_sirala": "18.12 20:00",
+      "kanal": "beIN SPORTS"
+    },
+    "401888219": {
+      "id": "401888219",
+      "lig": "2026-27-TURKISH-SUPER-LIG",
+      "durum": "CANLI (79')",
+      "state": "in",
+      "ev": "Kasimpasa",
+      "skor": "0 - 0",
+      "dep": "Fenerbahce",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "2.35 / 3.20 / 2.95",
+      "tercih": "KORNER 13.5 UST (Canli)",
+      "tercih_orani": "1.55",
+      "saat_sirala": "18.12 20:00",
+      "kanal": "beIN SPORTS"
     }
   },
   "son_skorlar": {
