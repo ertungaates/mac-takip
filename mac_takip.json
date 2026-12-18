@@ -1,54 +1,5 @@
 {
-  "takipteki_kupon": {
-    "401885012": {
-      "id": "401885012",
-      "lig": "2026-27-GERMAN-2-BUNDESLIGA",
-      "durum": "CANLI (47')",
-      "state": "in",
-      "ev": "Cottbus",
-      "skor": "0 - 0",
-      "dep": "Holstein Kiel",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "2.35 / 3.20 / 2.95",
-      "tercih": "0.5 UST (Canli)",
-      "tercih_orani": "1.35",
-      "saat_sirala": "18.12 20:30",
-      "kanal": "S Sport+"
-    },
-    "401888219": {
-      "id": "401888219",
-      "lig": "2026-27-TURKISH-SUPER-LIG",
-      "durum": "CANLI (79')",
-      "state": "in",
-      "ev": "Kasimpasa",
-      "skor": "0 - 0",
-      "dep": "Fenerbahce",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "2.35 / 3.20 / 2.95",
-      "tercih": "KORNER 13.5 UST (Canli)",
-      "tercih_orani": "1.55",
-      "saat_sirala": "18.12 20:00",
-      "kanal": "beIN SPORTS"
-    },
-    "401888363": {
-      "id": "401888363",
-      "lig": "2026-27-TURKISH-SUPER-LIG",
-      "durum": "CANLI (80')",
-      "state": "in",
-      "ev": "Amed SFK",
-      "skor": "3 - 0",
-      "dep": "Goztepe",
-      "ev_gol": 3,
-      "dep_gol": 0,
-      "oranlar": "1.78 / 3.50 / 4.40",
-      "tercih": "MS 1 (Canli)",
-      "tercih_orani": "1.25",
-      "saat_sirala": "18.12 20:00",
-      "kanal": "beIN SPORTS"
-    }
-  },
+  "takipteki_kupon": {},
   "son_skorlar": {
     "401888235": [
       1,
