@@ -1,5 +1,171 @@
 {
   "tarih": "19.12.2026 22:35",
   "bildirildi": false,
-  "maclar": []
+  "maclar": [
+    {
+      "no": 1,
+      "ev": "Konyaspor",
+      "dep": "Eyupspor",
+      "tercihler": [
+        "1",
+        "0"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 2,
+      "ev": "Istanbul BB",
+      "dep": "Erzurum",
+      "tercihler": [
+        "1",
+        "0"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 3,
+      "ev": "Galatasaray",
+      "dep": "Alanyaspor",
+      "tercihler": [
+        "1",
+        "0"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 4,
+      "ev": "Brentford",
+      "dep": "Newcastle",
+      "tercihler": [
+        "0",
+        "2"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 5,
+      "ev": "Bournemouth",
+      "dep": "Coventry",
+      "tercihler": [
+        "1",
+        "0"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 6,
+      "ev": "Leeds",
+      "dep": "Fulham",
+      "tercihler": [
+        "0",
+        "2"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 7,
+      "ev": "Man City",
+      "dep": "Hull",
+      "tercihler": [
+        "1",
+        "0"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 8,
+      "ev": "Liverpool",
+      "dep": "Spurs",
+      "tercihler": [
+        "1",
+        "0"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 9,
+      "ev": "Leverkusen",
+      "dep": "Frankfurt",
+      "tercihler": [
+        "1",
+        "0"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 10,
+      "ev": "Augsburg",
+      "dep": "Paderborn",
+      "tercihler": [
+        "1",
+        "0"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 11,
+      "ev": "Mainz",
+      "dep": "Cologne",
+      "tercihler": [
+        "1",
+        "0"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 12,
+      "ev": "Elversberg",
+      "dep": "Hamburg",
+      "tercihler": [
+        "1",
+        "0"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 13,
+      "ev": "RB Leipzig",
+      "dep": "Dortmund",
+      "tercihler": [
+        "0",
+        "2"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 14,
+      "ev": "Sassuolo",
+      "dep": "Parma",
+      "tercihler": [
+        "1",
+        "0"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 15,
+      "ev": "Milan",
+      "dep": "Como",
+      "tercihler": [
+        "1",
+        "0"
+      ],
+      "skor": "-",
+      "bitti": false
+    }
+  ]
 }
