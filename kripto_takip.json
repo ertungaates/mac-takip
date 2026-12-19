@@ -1,24 +1,13 @@
 {
   "takipteki_coinler": {
-    "BTWUSDT": {
-      "yon": "LONG (CROSS)",
-      "giris": 3.6014,
-      "tp1": 3.7344,
-      "tp2": 3.8674,
-      "tp3": 4.0004,
-      "tp4": 4.1334,
-      "stop": 3.4684,
-      "vurulanlar": [],
-      "tamamlandi": false
-    },
-    "PIEVERSEUSDT": {
-      "yon": "LONG (CROSS)",
-      "giris": 4.0968,
-      "tp1": 4.3111,
-      "tp2": 4.5255,
-      "tp3": 4.7398,
-      "tp4": 4.9542,
-      "stop": 3.8825,
+    "EDENUSDT": {
+      "yon": "SHORT (CROSS)",
+      "giris": 0.07757,
+      "tp1": 0.024467,
+      "tp2": -0.028637,
+      "tp3": -0.08174,
+      "tp4": -0.13484,
+      "stop": 0.13067,
       "vurulanlar": [],
       "tamamlandi": false
     }
