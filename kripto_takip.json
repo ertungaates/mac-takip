@@ -32,6 +32,17 @@
       "stop": 0.072005,
       "vurulanlar": [],
       "tamamlandi": false
+    },
+    "ENAUSDT": {
+      "yon": "SHORT",
+      "giris": 0.12916,
+      "tp1": 0.1281,
+      "tp2": 0.12704,
+      "tp3": 0.12576,
+      "tp4": 0.12438,
+      "stop": 0.12985,
+      "vurulanlar": [],
+      "tamamlandi": false
     }
   }
 }
