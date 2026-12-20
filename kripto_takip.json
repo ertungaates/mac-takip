@@ -1,13 +1,13 @@
 {
   "takipteki_coinler": {
-    "EDENUSDT": {
-      "yon": "SHORT (CROSS)",
-      "giris": 0.07757,
-      "tp1": 0.024467,
-      "tp2": -0.028637,
-      "tp3": -0.08174,
-      "tp4": -0.13484,
-      "stop": 0.13067,
+    "NEARUSDT": {
+      "yon": "SHORT",
+      "giris": 2.392,
+      "tp1": 2.3829,
+      "tp2": 2.3737,
+      "tp3": 2.3627,
+      "tp4": 2.3508,
+      "stop": 2.3979,
       "vurulanlar": [],
       "tamamlandi": false
     }
