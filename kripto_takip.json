@@ -43,6 +43,17 @@
       "stop": 4.1667e-06,
       "vurulanlar": [],
       "tamamlandi": false
+    },
+    "OGNUSDT": {
+      "yon": "SHORT (GUCLU)",
+      "giris": 0.01716,
+      "tp1": 0.016912,
+      "tp2": 0.016665,
+      "tp3": 0.016368,
+      "tp4": 0.016046,
+      "stop": 0.017321,
+      "vurulanlar": [],
+      "tamamlandi": false
     }
   }
 }
