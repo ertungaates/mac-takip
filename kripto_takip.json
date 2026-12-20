@@ -65,6 +65,17 @@
       "stop": 3.279e-06,
       "vurulanlar": [],
       "tamamlandi": false
+    },
+    "XCNUSDT": {
+      "yon": "LONG (GUCLU)",
+      "giris": 0.002564,
+      "tp1": 0.0026846,
+      "tp2": 0.0028052,
+      "tp3": 0.0029499,
+      "tp4": 0.0031067,
+      "stop": 0.0024856,
+      "vurulanlar": [],
+      "tamamlandi": false
     }
   }
 }
