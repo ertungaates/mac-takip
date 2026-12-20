@@ -51,8 +51,8 @@
     "401932155": {
       "id": "401932155",
       "lig": "GROUP-STAGE",
-      "durum": "CANLI (58')",
-      "state": "in",
+      "durum": "BITTI",
+      "state": "post",
       "ev": "Wiliete",
       "skor": "1 - 0",
       "dep": "FC Nouadhibo",
@@ -227,8 +227,8 @@
     "401888215": {
       "id": "401888215",
       "lig": "2026-27-TURKISH-SUPER-LIG",
-      "durum": "CANLI (56')",
-      "state": "in",
+      "durum": "BITTI",
+      "state": "post",
       "ev": "Besiktas",
       "skor": "3 - 0",
       "dep": "Caykur Rizespor",
