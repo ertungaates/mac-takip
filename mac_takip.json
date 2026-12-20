@@ -83,8 +83,8 @@
     "401937578": {
       "id": "401937578",
       "lig": "ROUND-OF-64",
-      "durum": "CANLI (42')",
-      "state": "in",
+      "durum": "BITTI",
+      "state": "post",
       "ev": "FC Fleury 91",
       "skor": "1 - 2",
       "dep": "Concarneau",
@@ -275,8 +275,8 @@
     "401937574": {
       "id": "401937574",
       "lig": "ROUND-OF-64",
-      "durum": "CANLI (42')",
-      "state": "in",
+      "durum": "BITTI",
+      "state": "post",
       "ev": "US Marseille",
       "skor": "1 - 0",
       "dep": "Bourg-Peronnas",
