@@ -291,8 +291,8 @@
     "401899480": {
       "id": "401899480",
       "lig": "REGULAR-SEASON",
-      "durum": "CANLI (HT)",
-      "state": "in",
+      "durum": "BITTI",
+      "state": "post",
       "ev": "Palermo",
       "skor": "5 - 0",
       "dep": "Virtus Entella",
