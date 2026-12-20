@@ -10,6 +10,17 @@
       "stop": 2.3979,
       "vurulanlar": [],
       "tamamlandi": false
+    },
+    "DOGEUSDT": {
+      "yon": "LONG (GUCLU)",
+      "giris": 0.04971,
+      "tp1": 0.049846,
+      "tp2": 0.049982,
+      "tp3": 0.050145,
+      "tp4": 0.050321,
+      "stop": 0.049622,
+      "vurulanlar": [],
+      "tamamlandi": false
     }
   }
 }
