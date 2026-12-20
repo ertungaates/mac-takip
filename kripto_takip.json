@@ -21,6 +21,17 @@
       "stop": 0.049622,
       "vurulanlar": [],
       "tamamlandi": false
+    },
+    "EDENUSDT": {
+      "yon": "LONG (GUCLU)",
+      "giris": 0.0725,
+      "tp1": 0.073261,
+      "tp2": 0.074022,
+      "tp3": 0.074936,
+      "tp4": 0.075926,
+      "stop": 0.072005,
+      "vurulanlar": [],
+      "tamamlandi": false
     }
   }
 }
