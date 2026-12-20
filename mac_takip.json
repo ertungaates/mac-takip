@@ -115,8 +115,8 @@
     "401937570": {
       "id": "401937570",
       "lig": "ROUND-OF-64",
-      "durum": "CANLI (43')",
-      "state": "in",
+      "durum": "BITTI",
+      "state": "post",
       "ev": "Bressuire",
       "skor": "2 - 3",
       "dep": "Anglet Genets",
@@ -163,8 +163,8 @@
     "401884694": {
       "id": "401884694",
       "lig": "2026-27-GERMAN-BUNDESLIGA",
-      "durum": "CANLI (45')",
-      "state": "in",
+      "durum": "BITTI",
+      "state": "post",
       "ev": "Union Berlin",
       "skor": "1 - 5",
       "dep": "Hoffenheim",
