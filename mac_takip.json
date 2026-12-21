@@ -20,9 +20,9 @@
       "id": "401900903",
       "lig": "2026-27-SAUDI-PRO-LEAGUE",
       "durum": "TR 21.12 20:00",
-      "state": "in",
+      "state": "pre",
       "ev": "Al Ittihad",
-      "skor": "0 - 0",
+      "skor": "v",
       "dep": "Al Shabab",
       "ev_gol": 0,
       "dep_gol": 0,
@@ -52,9 +52,9 @@
       "id": "401888220",
       "lig": "2026-27-TURKISH-SUPER-LIG",
       "durum": "TR 21.12 20:00",
-      "state": "in",
+      "state": "pre",
       "ev": "Trabzonspor",
-      "skor": "0 - 0",
+      "skor": "v",
       "dep": "Kocaelispor",
       "ev_gol": 0,
       "dep_gol": 0,
@@ -84,9 +84,9 @@
       "id": "401933657",
       "lig": "FINALS",
       "durum": "TR 21.12 20:00",
-      "state": "in",
+      "state": "pre",
       "ev": "Hamarkameratene",
-      "skor": "0 - 0",
+      "skor": "v",
       "dep": "Kongsvinger",
       "ev_gol": 0,
       "dep_gol": 0,
@@ -4173,17 +4173,17 @@
     "401900903": [
       0,
       0,
-      "pre"
+      "in"
     ],
     "401888220": [
       0,
       0,
-      "pre"
+      "in"
     ],
     "401933657": [
       0,
       0,
-      "pre"
+      "in"
     ],
     "401885360": [
       0,
