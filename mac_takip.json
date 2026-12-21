@@ -36,9 +36,9 @@
       "id": "401883300",
       "lig": "REGULAR-SEASON",
       "durum": "TR 21.12 22:30",
-      "state": "in",
+      "state": "pre",
       "ev": "Celta Fortuna",
-      "skor": "0 - 0",
+      "skor": "v",
       "dep": "Eldense",
       "ev_gol": 0,
       "dep_gol": 0,
@@ -4129,7 +4129,7 @@
     "401883300": [
       0,
       0,
-      "pre"
+      "in"
     ],
     "401879202": [
       0,
