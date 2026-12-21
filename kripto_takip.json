@@ -1,79 +1,13 @@
 {
   "takipteki_coinler": {
-    "BTCUSDT": {
-      "yon": "SHORT",
-      "giris": 46626.0,
-      "tp1": 45842.0,
-      "tp2": 45058.0,
-      "tp3": 44118.0,
-      "tp4": 43099.0,
-      "stop": 47135.0,
-      "vurulanlar": [],
-      "tamamlandi": false
-    },
-    "DOGEUSDT": {
-      "yon": "SHORT",
-      "giris": 0.0497,
-      "tp1": 0.04891,
-      "tp2": 0.04812,
-      "tp3": 0.047172,
-      "tp4": 0.046145,
-      "stop": 0.050214,
-      "vurulanlar": [],
-      "tamamlandi": false
-    },
-    "FLOKIUSDT": {
-      "yon": "SHORT (GUCLU)",
-      "giris": 1.6184e-05,
-      "tp1": 1.5801e-05,
-      "tp2": 1.5417e-05,
-      "tp3": 1.4957e-05,
-      "tp4": 1.4459e-05,
-      "stop": 1.6433e-05,
-      "vurulanlar": [],
-      "tamamlandi": false
-    },
-    "PEPEUSDT": {
-      "yon": "SHORT (GUCLU)",
-      "giris": 4.116e-06,
-      "tp1": 4.038e-06,
-      "tp2": 3.9601e-06,
-      "tp3": 3.8665e-06,
-      "tp4": 3.7652e-06,
-      "stop": 4.1667e-06,
-      "vurulanlar": [],
-      "tamamlandi": false
-    },
-    "OGNUSDT": {
-      "yon": "SHORT (GUCLU)",
-      "giris": 0.01716,
-      "tp1": 0.016912,
-      "tp2": 0.016665,
-      "tp3": 0.016368,
-      "tp4": 0.016046,
-      "stop": 0.017321,
-      "vurulanlar": [],
-      "tamamlandi": false
-    },
-    "SHIBUSDT": {
-      "yon": "SHORT",
-      "giris": 3.251e-06,
-      "tp1": 3.208e-06,
-      "tp2": 3.165e-06,
-      "tp3": 3.1134e-06,
-      "tp4": 3.0574e-06,
-      "stop": 3.279e-06,
-      "vurulanlar": [],
-      "tamamlandi": false
-    },
-    "XCNUSDT": {
+    "AAVEUSDT": {
       "yon": "LONG (GUCLU)",
-      "giris": 0.002564,
-      "tp1": 0.0026846,
-      "tp2": 0.0028052,
-      "tp3": 0.0029499,
-      "tp4": 0.0031067,
-      "stop": 0.0024856,
+      "giris": 92.65,
+      "tp1": 93.466,
+      "tp2": 94.281,
+      "tp3": 95.26,
+      "tp4": 96.321,
+      "stop": 92.12,
       "vurulanlar": [],
       "tamamlandi": false
     }
