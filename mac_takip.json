@@ -1,310 +1,5 @@
 {
-  "takipteki_kupon": {
-    "401932097": {
-      "id": "401932097",
-      "lig": "GROUP-STAGE",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "Réal Bamako",
-      "skor": "1 - 3",
-      "dep": "Black Bulls",
-      "ev_gol": 1,
-      "dep_gol": 3,
-      "oranlar": "6.20 / 4.00 / 1.48",
-      "tercih": "MS 2",
-      "tercih_orani": "1.48",
-      "saat_sirala": "20.12 19:00",
-      "kanal": "Web / Yurtdisi"
-    },
-    "401889136": {
-      "id": "401889136",
-      "lig": "REGULAR-SEASON",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "Carlisle",
-      "skor": "3 - 2",
-      "dep": "Aldershot",
-      "ev_gol": 3,
-      "dep_gol": 2,
-      "oranlar": "1.78 / 3.50 / 4.40",
-      "tercih": "MS 1",
-      "tercih_orani": "1.78",
-      "saat_sirala": "20.12 19:00",
-      "kanal": "Web / Yurtdisi"
-    },
-    "401882125": {
-      "id": "401882125",
-      "lig": "2026-27-VROUWEN-EREDIVISIE (Kadin)",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "Heerenveen",
-      "skor": "2 - 3",
-      "dep": "De Graafschap",
-      "ev_gol": 2,
-      "dep_gol": 3,
-      "oranlar": "6.20 / 4.00 / 1.48",
-      "tercih": "MS 2",
-      "tercih_orani": "1.48",
-      "saat_sirala": "20.12 18:45",
-      "kanal": "TV8,5 / Exxen"
-    },
-    "401932155": {
-      "id": "401932155",
-      "lig": "GROUP-STAGE",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "Wiliete",
-      "skor": "1 - 0",
-      "dep": "FC Nouadhibo",
-      "ev_gol": 1,
-      "dep_gol": 0,
-      "oranlar": "1.45 / 4.10 / 6.50",
-      "tercih": "MS 1",
-      "tercih_orani": "1.45",
-      "saat_sirala": "20.12 19:00",
-      "kanal": "Web / Yurtdisi"
-    },
-    "401932151": {
-      "id": "401932151",
-      "lig": "GROUP-STAGE",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "Colombe",
-      "skor": "0 - 1",
-      "dep": "O Pirates",
-      "ev_gol": 0,
-      "dep_gol": 1,
-      "oranlar": "6.20 / 4.00 / 1.48",
-      "tercih": "MS 2",
-      "tercih_orani": "1.48",
-      "saat_sirala": "20.12 19:00",
-      "kanal": "Web / Yurtdisi"
-    },
-    "401937578": {
-      "id": "401937578",
-      "lig": "ROUND-OF-64",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "FC Fleury 91",
-      "skor": "1 - 2",
-      "dep": "Concarneau",
-      "ev_gol": 1,
-      "dep_gol": 2,
-      "oranlar": "2.35 / 3.20 / 2.95",
-      "tercih": "MS 2",
-      "tercih_orani": "2.95",
-      "saat_sirala": "20.12 19:30",
-      "kanal": "Web / Yurtdisi"
-    },
-    "401875045": {
-      "id": "401875045",
-      "lig": "2026-27-ITALIAN-SERIE-A",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "Genoa",
-      "skor": "0 - 2",
-      "dep": "Udinese",
-      "ev_gol": 0,
-      "dep_gol": 2,
-      "oranlar": "1.78 / 3.50 / 4.40",
-      "tercih": "MS 2",
-      "tercih_orani": "4.40",
-      "saat_sirala": "20.12 20:00",
-      "kanal": "S Sport / S Sport+"
-    },
-    "401937570": {
-      "id": "401937570",
-      "lig": "ROUND-OF-64",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "Bressuire",
-      "skor": "2 - 3",
-      "dep": "Anglet Genets",
-      "ev_gol": 2,
-      "dep_gol": 3,
-      "oranlar": "2.35 / 3.20 / 2.95",
-      "tercih": "MS 2",
-      "tercih_orani": "2.95",
-      "saat_sirala": "20.12 19:30",
-      "kanal": "Web / Yurtdisi"
-    },
-    "401879204": {
-      "id": "401879204",
-      "lig": "2026-27-ENGLISH-PREMIER-LEAGUE",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "Arsenal",
-      "skor": "3 - 2",
-      "dep": "Man Utd",
-      "ev_gol": 3,
-      "dep_gol": 2,
-      "oranlar": "1.45 / 4.10 / 6.50",
-      "tercih": "MS 1",
-      "tercih_orani": "1.45",
-      "saat_sirala": "20.12 19:30",
-      "kanal": "beIN SPORTS"
-    },
-    "401882126": {
-      "id": "401882126",
-      "lig": "2026-27-VROUWEN-EREDIVISIE (Kadin)",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "Ajax",
-      "skor": "5 - 0",
-      "dep": "FC Utrecht",
-      "ev_gol": 5,
-      "dep_gol": 0,
-      "oranlar": "1.45 / 4.10 / 6.50",
-      "tercih": "MS 1",
-      "tercih_orani": "1.45",
-      "saat_sirala": "20.12 18:45",
-      "kanal": "TV8,5 / Exxen"
-    },
-    "401884694": {
-      "id": "401884694",
-      "lig": "2026-27-GERMAN-BUNDESLIGA",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "Union Berlin",
-      "skor": "1 - 5",
-      "dep": "Hoffenheim",
-      "ev_gol": 1,
-      "dep_gol": 5,
-      "oranlar": "6.20 / 4.00 / 1.48",
-      "tercih": "MS 2",
-      "tercih_orani": "1.48",
-      "saat_sirala": "20.12 19:30",
-      "kanal": "S Sport+"
-    },
-    "401937573": {
-      "id": "401937573",
-      "lig": "ROUND-OF-64",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "Riviera",
-      "skor": "0 - 6",
-      "dep": "Monaco",
-      "ev_gol": 0,
-      "dep_gol": 6,
-      "oranlar": "2.35 / 3.20 / 2.95",
-      "tercih": "MS 2",
-      "tercih_orani": "2.95",
-      "saat_sirala": "20.12 19:30",
-      "kanal": "Web / Yurtdisi"
-    },
-    "401937583": {
-      "id": "401937583",
-      "lig": "ROUND-OF-64",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "Saint-Omer",
-      "skor": "1 - 3",
-      "dep": "Racing Besan",
-      "ev_gol": 1,
-      "dep_gol": 3,
-      "oranlar": "2.35 / 3.20 / 2.95",
-      "tercih": "MS 2",
-      "tercih_orani": "2.95",
-      "saat_sirala": "20.12 19:30",
-      "kanal": "Web / Yurtdisi"
-    },
-    "401875507": {
-      "id": "401875507",
-      "lig": "REGULAR-SEASON",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "Go Ahead Eagles",
-      "skor": "0 - 0",
-      "dep": "Ajax",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "6.20 / 4.00 / 1.48",
-      "tercih": "MS X",
-      "tercih_orani": "4.00",
-      "saat_sirala": "20.12 18:45",
-      "kanal": "Web / Yurtdisi"
-    },
-    "401888215": {
-      "id": "401888215",
-      "lig": "2026-27-TURKISH-SUPER-LIG",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "Besiktas",
-      "skor": "3 - 0",
-      "dep": "Caykur Rizespor",
-      "ev_gol": 3,
-      "dep_gol": 0,
-      "oranlar": "1.45 / 4.10 / 6.50",
-      "tercih": "MS 1",
-      "tercih_orani": "1.45",
-      "saat_sirala": "20.12 19:00",
-      "kanal": "beIN SPORTS"
-    },
-    "401932099": {
-      "id": "401932099",
-      "lig": "GROUP-STAGE",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "Al Ahly",
-      "skor": "3 - 1",
-      "dep": "Raja",
-      "ev_gol": 3,
-      "dep_gol": 1,
-      "oranlar": "1.45 / 4.10 / 6.50",
-      "tercih": "MS 1",
-      "tercih_orani": "1.45",
-      "saat_sirala": "20.12 19:00",
-      "kanal": "Web / Yurtdisi"
-    },
-    "401896802": {
-      "id": "401896802",
-      "lig": "REGULAR-SEASON",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "OFI Crete",
-      "skor": "1 - 0",
-      "dep": "Kalamata",
-      "ev_gol": 1,
-      "dep_gol": 0,
-      "oranlar": "1.78 / 3.50 / 4.40",
-      "tercih": "MS 1",
-      "tercih_orani": "1.78",
-      "saat_sirala": "20.12 19:30",
-      "kanal": "Web / Yurtdisi"
-    },
-    "401937574": {
-      "id": "401937574",
-      "lig": "ROUND-OF-64",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "US Marseille",
-      "skor": "1 - 0",
-      "dep": "Bourg-Peronnas",
-      "ev_gol": 1,
-      "dep_gol": 0,
-      "oranlar": "2.35 / 3.20 / 2.95",
-      "tercih": "MS 1",
-      "tercih_orani": "2.35",
-      "saat_sirala": "20.12 19:30",
-      "kanal": "Web / Yurtdisi"
-    },
-    "401899480": {
-      "id": "401899480",
-      "lig": "REGULAR-SEASON",
-      "durum": "BITTI",
-      "state": "post",
-      "ev": "Palermo",
-      "skor": "5 - 0",
-      "dep": "Virtus Entella",
-      "ev_gol": 5,
-      "dep_gol": 0,
-      "oranlar": "1.45 / 4.10 / 6.50",
-      "tercih": "MS 1",
-      "tercih_orani": "1.45",
-      "saat_sirala": "20.12 19:15",
-      "kanal": "Web / Yurtdisi"
-    }
-  },
+  "takipteki_kupon": {},
   "son_skorlar": {
     "401888235": [
       1,
@@ -3607,9 +3302,9 @@
       "in"
     ],
     "401936727": [
-      1,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401885690": [
       0,
@@ -3848,428 +3543,428 @@
     ],
     "401913216": [
       0,
-      1,
-      "post"
+      0,
+      "pre"
     ],
     "401892118": [
-      1,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401888362": [
-      2,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401930666": [
-      3,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401936916": [
       0,
-      1,
-      "post"
+      0,
+      "pre"
     ],
     "401936919": [
-      1,
-      4,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401875506": [
-      3,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401882128": [
-      1,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401882124": [
-      1,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401874836": [
-      1,
-      3,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401925383": [
-      1,
-      2,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401902843": [
       0,
-      3,
-      "post"
+      0,
+      "pre"
     ],
     "401902839": [
-      5,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401936918": [
-      1,
-      4,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401878308": [
       0,
-      3,
-      "post"
+      0,
+      "pre"
     ],
     "401889138": [
-      2,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401878910": [
       0,
-      2,
-      "post"
+      0,
+      "pre"
     ],
     "401885018": [
-      3,
-      2,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401885017": [
-      3,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401885016": [
-      2,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401936481": [
-      3,
-      3,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401882759": [
-      3,
-      2,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401888214": [
-      1,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401882287": [
-      1,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401881215": [
       0,
-      1,
-      "post"
+      0,
+      "pre"
     ],
     "401930665": [
-      2,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401875509": [
-      1,
-      4,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401875504": [
-      1,
-      2,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401901979": [
-      2,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401901984": [
       0,
       0,
-      "post"
+      "pre"
     ],
     "401901978": [
       0,
-      1,
-      "post"
+      0,
+      "pre"
     ],
     "401937566": [
       0,
-      5,
-      "post"
+      0,
+      "pre"
     ],
     "401937584": [
-      2,
-      2,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401937599": [
-      2,
-      3,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401937568": [
       0,
-      6,
-      "post"
+      0,
+      "pre"
     ],
     "401937596": [
-      1,
-      3,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401878739": [
-      4,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401879198": [
-      2,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401878738": [
-      2,
-      2,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401874785": [
-      1,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401875118": [
-      1,
-      2,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401902840": [
-      1,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401902838": [
-      1,
-      2,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401899486": [
-      1,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401889137": [
-      1,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401925382": [
       0,
       0,
-      "post"
+      "pre"
     ],
     "401884697": [
-      2,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401902842": [
       0,
-      1,
-      "post"
+      0,
+      "pre"
     ],
     "401878304": [
-      4,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401878909": [
-      5,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401896704": [
-      4,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401882764": [
       0,
-      2,
-      "post"
+      0,
+      "pre"
     ],
     "401883080": [
       0,
       0,
-      "post"
+      "pre"
     ],
     "401885361": [
-      1,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401896801": [
-      3,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401875507": [
       0,
       0,
-      "post"
+      "pre"
     ],
     "401882126": [
-      5,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401882125": [
-      2,
-      3,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401888215": [
-      3,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401889136": [
-      3,
-      2,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401932151": [
       0,
-      1,
-      "post"
+      0,
+      "pre"
     ],
     "401932155": [
-      1,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401932099": [
-      3,
-      1,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401932097": [
-      1,
-      3,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401899480": [
-      5,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401879204": [
-      3,
-      2,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401884694": [
-      1,
-      5,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401937570": [
-      2,
-      3,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401937578": [
-      1,
-      2,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401937583": [
-      1,
-      3,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401937573": [
       0,
-      6,
-      "post"
+      0,
+      "pre"
     ],
     "401937574": [
-      1,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401896802": [
-      1,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401875045": [
       0,
-      2,
-      "post"
+      0,
+      "pre"
     ],
     "401882766": [
-      2,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401882761": [
-      1,
       0,
-      "in"
+      0,
+      "pre"
     ],
     "401878908": [
-      2,
-      2,
-      "post"
+      0,
+      0,
+      "pre"
     ],
     "401883085": [
-      1,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401883081": [
-      3,
       0,
-      "post"
+      0,
+      "pre"
     ],
     "401896707": [
       0,
       0,
-      "post"
+      "pre"
     ],
     "401885365": [
-      1,
-      1,
-      "in"
+      0,
+      0,
+      "pre"
     ],
     "401878907": [
-      2,
       0,
-      "in"
+      0,
+      "pre"
     ],
     "401884693": [
-      1,
       0,
-      "in"
+      0,
+      "pre"
     ],
     "401875505": [
       0,
       0,
-      "in"
+      "pre"
     ],
     "401936729": [
       0,
-      3,
-      "in"
+      0,
+      "pre"
     ],
     "401941990": [
       0,
@@ -4279,7 +3974,7 @@
     "401932115": [
       0,
       0,
-      "in"
+      "pre"
     ],
     "401874777": [
       0,
@@ -4317,11 +4012,6 @@
       "pre"
     ],
     "401945610": [
-      0,
-      0,
-      "pre"
-    ],
-    "401942453": [
       0,
       0,
       "pre"
@@ -4386,8 +4076,63 @@
       0,
       "pre"
     ],
-    "401901981": [
-      1,
+    "401925379": [
+      0,
+      0,
+      "pre"
+    ],
+    "401945609": [
+      0,
+      0,
+      "pre"
+    ],
+    "401925378": [
+      0,
+      0,
+      "pre"
+    ],
+    "401885363": [
+      0,
+      0,
+      "pre"
+    ],
+    "401936562": [
+      0,
+      0,
+      "pre"
+    ],
+    "401936573": [
+      0,
+      0,
+      "pre"
+    ],
+    "401936575": [
+      0,
+      0,
+      "pre"
+    ],
+    "401936555": [
+      0,
+      0,
+      "pre"
+    ],
+    "401880833": [
+      0,
+      0,
+      "pre"
+    ],
+    "401928184": [
+      0,
+      0,
+      "pre"
+    ],
+    "401885358": [
+      0,
+      0,
+      "pre"
+    ],
+    "401901980": [
+      0,
       0,
       "post"
     ]
