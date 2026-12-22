@@ -1,6 +1,6 @@
 {
   "program": "2026/2027 Sezonu - 1. Oyun Programı",
-  "tarih": "22.12.2026 20:00",
+  "tarih": "22.12.2026 20:06",
   "bildirildi": false,
   "maclar": [
     {
@@ -8,8 +8,7 @@
       "ev": "Galatasaray",
       "dep": "Arca Çorum FK",
       "tercihler": [
-        "0",
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -19,7 +18,7 @@
       "ev": "Kasımpaşa",
       "dep": "Trabzonspor",
       "tercihler": [
-        "1"
+        "2"
       ],
       "skor": "-",
       "bitti": false
@@ -29,8 +28,7 @@
       "ev": "Tümosan Konyaspor",
       "dep": "Çaykur Rizespor",
       "tercihler": [
-        "0",
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -40,7 +38,7 @@
       "ev": "Gaziantep FK",
       "dep": "Corendon Alanyaspor",
       "tercihler": [
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -50,7 +48,7 @@
       "ev": "Gençlerbirliği",
       "dep": "Fenerbahçe",
       "tercihler": [
-        "0"
+        "2"
       ],
       "skor": "-",
       "bitti": false
@@ -60,7 +58,7 @@
       "ev": "İstanbul Başakşehir",
       "dep": "Kocaelispor",
       "tercihler": [
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -70,8 +68,7 @@
       "ev": "Amed Sportif Faaliyetler",
       "dep": "Erzurumspor FK",
       "tercihler": [
-        "0",
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -81,8 +78,7 @@
       "ev": "Beşiktaş",
       "dep": "Eyüpspor",
       "tercihler": [
-        "0",
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -92,8 +88,7 @@
       "ev": "Samsunspor",
       "dep": "Göztepe",
       "tercihler": [
-        "0",
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -103,7 +98,7 @@
       "ev": "Arsenal",
       "dep": "Manchester City",
       "tercihler": [
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -113,7 +108,7 @@
       "ev": "Lens",
       "dep": "Paris St Germain",
       "tercihler": [
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -123,8 +118,7 @@
       "ev": "Sevilla",
       "dep": "Rayo Vallecano",
       "tercihler": [
-        "1",
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -134,7 +128,7 @@
       "ev": "Racing Santander",
       "dep": "Villarreal",
       "tercihler": [
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -144,7 +138,7 @@
       "ev": "Espanyol",
       "dep": "Levante",
       "tercihler": [
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
