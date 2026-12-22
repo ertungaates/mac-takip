@@ -8,8 +8,7 @@
       "ev": "Galatasaray",
       "dep": "Arca Çorum FK",
       "tercihler": [
-        "1",
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -19,7 +18,6 @@
       "ev": "Kasımpaşa",
       "dep": "Trabzonspor",
       "tercihler": [
-        "0",
         "2"
       ],
       "skor": "-",
@@ -30,8 +28,8 @@
       "ev": "Tümosan Konyaspor",
       "dep": "Çaykur Rizespor",
       "tercihler": [
-        "1",
-        "0"
+        "0",
+        "2"
       ],
       "skor": "-",
       "bitti": false
@@ -41,8 +39,7 @@
       "ev": "Gaziantep FK",
       "dep": "Corendon Alanyaspor",
       "tercihler": [
-        "1",
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -52,8 +49,8 @@
       "ev": "Gençlerbirliği",
       "dep": "Fenerbahçe",
       "tercihler": [
-        "0",
-        "2"
+        "1",
+        "0"
       ],
       "skor": "-",
       "bitti": false
@@ -63,8 +60,8 @@
       "ev": "İstanbul Başakşehir",
       "dep": "Kocaelispor",
       "tercihler": [
-        "1",
-        "0"
+        "0",
+        "2"
       ],
       "skor": "-",
       "bitti": false
@@ -74,7 +71,6 @@
       "ev": "Amed Sportif Faaliyetler",
       "dep": "Erzurumspor FK",
       "tercihler": [
-        "1",
         "0"
       ],
       "skor": "-",
@@ -85,8 +81,7 @@
       "ev": "Beşiktaş",
       "dep": "Eyüpspor",
       "tercihler": [
-        "1",
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -96,8 +91,7 @@
       "ev": "Samsunspor",
       "dep": "Göztepe",
       "tercihler": [
-        "1",
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -107,9 +101,7 @@
       "ev": "Arsenal",
       "dep": "Manchester City",
       "tercihler": [
-        "1",
-        "0",
-        "2"
+        "0"
       ],
       "skor": "-",
       "bitti": false
@@ -130,7 +122,6 @@
       "ev": "Sevilla",
       "dep": "Rayo Vallecano",
       "tercihler": [
-        "1",
         "0"
       ],
       "skor": "-",
@@ -141,8 +132,7 @@
       "ev": "Racing Santander",
       "dep": "Villarreal",
       "tercihler": [
-        "1",
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -163,8 +153,7 @@
       "ev": "Celta Vigo",
       "dep": "Osasuna",
       "tercihler": [
-        "1",
-        "0"
+        "2"
       ],
       "skor": "-",
       "bitti": false
