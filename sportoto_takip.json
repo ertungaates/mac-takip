@@ -1,6 +1,6 @@
 {
   "program": "2026/2027 Sezonu - 1. Oyun Programı",
-  "tarih": "22.12.2026 19:53",
+  "tarih": "22.12.2026 19:54",
   "bildirildi": false,
   "maclar": [
     {
@@ -28,8 +28,7 @@
       "ev": "Tümosan Konyaspor",
       "dep": "Çaykur Rizespor",
       "tercihler": [
-        "0",
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -49,8 +48,7 @@
       "ev": "Gençlerbirliği",
       "dep": "Fenerbahçe",
       "tercihler": [
-        "1",
-        "0"
+        "2"
       ],
       "skor": "-",
       "bitti": false
@@ -60,8 +58,7 @@
       "ev": "İstanbul Başakşehir",
       "dep": "Kocaelispor",
       "tercihler": [
-        "0",
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -71,7 +68,7 @@
       "ev": "Amed Sportif Faaliyetler",
       "dep": "Erzurumspor FK",
       "tercihler": [
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -101,7 +98,7 @@
       "ev": "Arsenal",
       "dep": "Manchester City",
       "tercihler": [
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -111,8 +108,7 @@
       "ev": "Lens",
       "dep": "Paris St Germain",
       "tercihler": [
-        "1",
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -122,7 +118,7 @@
       "ev": "Sevilla",
       "dep": "Rayo Vallecano",
       "tercihler": [
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -142,8 +138,7 @@
       "ev": "Espanyol",
       "dep": "Levante",
       "tercihler": [
-        "1",
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -153,7 +148,7 @@
       "ev": "Celta Vigo",
       "dep": "Osasuna",
       "tercihler": [
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
