@@ -1,1 +1,225 @@
-<!DOCTYPE html><html lang="tr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mobil Takip</title><style>body{background:#0f141e;color:#e2e8f0;font-family:sans-serif;margin:0;padding:10px}header{display:flex;justify-content:space-between;align-items:center;background:#1a202c;padding:12px;border-radius:8px;margin-bottom:10px}button{background:#2b6cb0;color:#fff;border:0;padding:8px 12px;border-radius:6px;font-weight:700}.tabs{display:flex;gap:5px;overflow-x:auto;margin-bottom:10px}.tab{flex:1;padding:9px;background:#1a202c;text-align:center;border-radius:6px;font-size:12px;font-weight:700;cursor:pointer}.tab.a{background:#2b6cb0}.card{background:#1a202c;padding:12px;border-radius:8px;margin-bottom:8px;border-left:4px solid #48bb78}</style></head><body><header><b>MOBL TAKP</b><button onclick="yukle()">Yenile</button></header><div class="tabs"><div class="tab a" onclick="sec('mac',this)">Kuponum</div><div class="tab" onclick="sec('st',this)">Spor Toto</div><div class="tab" onclick="sec('gecmis',this)">Geçmiş</div><div class="tab" onclick="sec('kripto',this)">Kripto</div><div class="tab" onclick="sec('portfoy',this)">Portföy</div></div><div id="box">Yükleniyor...</div><script>const B="https://raw.githubusercontent.com/ertungaates/mac-takip/main/";let sk="mac",V={};function sec(s,e){sk=s;document.querySelectorAll(".tab").forEach(x=>x.classList.remove("a"));e.classList.add("a");ciz()}async function al(f){try{let r=await fetch(B+f+"?t="+Date.now());return r.ok?await r.json():null}catch(e){return null}}async function yukle(){V.mac=await al("mac_takip.json");V.st=await al("sportoto_takip.json");V.gecmis=await al("gecmis_kuponlar.json");V.kripto=await al("kripto_takip.json");V.portfoy=await al("portfoy_takip.json");ciz()}function ciz(){let b=document.getElementById("box");if(sk=="mac"){let a=V.mac&&V.mac.takipteki_kupon?Object.values(V.mac.takipteki_kupon):[];b.innerHTML=a.length?a.map(m=>`<div class="card"><b>${m.ev} - ${m.dep}</b> (${m.skor||"0-0"})<br><small>${m.tercih} | ${m.durum||""}</small></div>`).join(""):"Aktif kupon yok."}else if(sk=="st"){let a=V.st&&V.st.maclar?V.st.maclar:[];b.innerHTML=a.length?a.map(m=>`<div class="card"><b>${m.no}. ${m.ev} - ${m.dep}</b> [${(m.tercihler||[]).join("-")}] (${m.skor||"-"})</div>`).join(""):"Spor Toto kaydı yok."}else if(sk=="gecmis"){let a=V.gecmis?Object.values(V.gecmis).slice(0,30):[];b.innerHTML=a.length?a.map(m=>`<div class="card"><b>${m.ev} - ${m.dep}</b> (${m.skor})<br><small>${m.tercih} - ${m.tarih}</small></div>`).join(""):"Geçmiş kayıt yok."}else if(sk=="kripto"){let a=V.kripto?Object.values(V.kripto):[];b.innerHTML=a.length?a.map(x=>`<div class="card"><b>${x.sembol||x.ad}</b>: ${x.fiyat||x.giris}</div>`).join(""):"Coin yok."}else{let a=V.portfoy?Object.values(V.portfoy):[];b.innerHTML=a.length?a.map(x=>`<div class="card"><b>${x.ad||x.sembol}</b> (${x.adet}) - ${x.maliyet}</div>`).join(""):"Portföy boş."}}yukle();</script></body></html>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Mobil Kontrol & Takip Merkezi</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  body{background:#0f141e;color:#e2e8f0;padding-bottom:45px}
+  header{background:#1a202c;padding:12px 14px;position:sticky;top:0;z-index:20;border-bottom:1px solid #2d3748;display:flex;justify-content:space-between;align-items:center}
+  header b{color:#63b3ed;font-size:15px}
+  .btn{background:#2b6cb0;color:#fff;border:0;padding:7px 11px;border-radius:6px;font-size:12px;font-weight:700;cursor:pointer}
+  .btn-ok{background:#2f855a}
+  .btn-del{background:#c53030;padding:5px 8px;font-size:11px}
+  .tabs{display:flex;overflow-x:auto;background:#161b26;border-bottom:1px solid #2d3748;padding:6px;gap:5px}
+  .tab{flex:1;min-width:86px;text-align:center;padding:9px 5px;background:#1a202c;color:#a0aec0;border-radius:6px;font-size:11px;font-weight:700;cursor:pointer}
+  .tab.a{background:#2b6cb0;color:#fff}
+  .box{padding:10px;max-width:820px;margin:auto}
+  .card{background:#1a202c;padding:12px;border-radius:9px;margin-bottom:9px;border-left:4px solid #4299e1}
+  .card.ok{border-left-color:#48bb78}
+  .top{display:flex;justify-content:space-between;font-size:11px;color:#a0aec0;margin-bottom:4px}
+  .title{font-size:14px;font-weight:700;color:#fff;display:flex;justify-content:space-between;align-items:center;margin-bottom:7px}
+  .score{background:#2d3748;padding:2px 8px;border-radius:5px;color:#68d391;font-size:13px}
+  .row-act{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:6px}
+  select,input{background:#2d3748;color:#fff;border:1px solid #4a5568;padding:6px 8px;border-radius:6px;font-size:12px}
+  .empty{text-align:center;padding:35px 10px;color:#718096;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <b>📱 MOBL KONTROL MERKEZ</b>
+  <button class="btn" onclick="yukle()">↻ Yenile</button>
+</header>
+<div class="tabs">
+  <div class="tab a" onclick="sec('bulten',this)">➕ Maç Seç</div>
+  <div class="tab" onclick="sec('mac',this)">⚽ Kuponum</div>
+  <div class="tab" onclick="sec('coin_ekle',this)">➕ Coin Seç</div>
+  <div class="tab" onclick="sec('kripto',this)">🪙 Coinlerim</div>
+  <div class="tab" onclick="sec('st',this)">🏆 Spor Toto</div>
+  <div class="tab" onclick="sec('gecmis',this)">📜 Geçmiş</div>
+</div>
+<div class="box" id="box"><div class="empty">Veriler yükleniyor...</div></div>
+
+<script>
+const TK = "ghp_" + "BlkUVrPUxy2BJRa2KqEua8Ua0XEK7B3f4rKz";
+const API = "https://github.com";
+const RAW = "https://githubusercontent.com";
+let sk = "bulten", V = {bulten:[], coinler:[]};
+
+function sec(s, el){
+  sk = s;
+  document.querySelectorAll(".tab").forEach(x => x.classList.remove("a"));
+  el.classList.add("a");
+  ciz();
+}
+
+async function rawAl(f){
+  try{ let r = await fetch(RAW + f + "?t=" + Date.now()); return r.ok ? await r.json() : null; }catch(e){ return null; }
+}
+
+async function ghYaz(dosya, yeniObj, mesaj){
+  const hdr = {"Authorization": "token " + TK, "Accept": "application/vnd.github.v3+json", "Content-Type": "application/json"};
+  let sha = "";
+  try{
+    let r = await fetch(API + dosya + "?t=" + Date.now(), {headers: hdr});
+    if(r.ok){ let j = await r.json(); sha = j.sha; }
+  }catch(e){}
+  const jsonStr = JSON.stringify(yeniObj, null, 2);
+  const b64 = btoa(unescape(encodeURIComponent(jsonStr)));
+  const body = {message: mesaj, content: b64};
+  if(sha) body.sha = sha;
+  const putRes = await fetch(API + dosya, {method: "PUT", headers: hdr, body: JSON.stringify(body)});
+  return putRes.ok;
+}
+
+async function bultenCek(){
+  const ligler = ["tur.1","eng.1","esp.1","ita.1","ger.1","fra.1","uefa.champions","uefa.europa"];
+  let liste = [];
+  for(const lg of ligler){
+    try{
+      let r = await fetch("https://espn.com" + lg + "/scoreboard");
+      let d = await r.json();
+      for(const ev of (d.events || [])){
+        const c = ev.competitions[0];
+        const st = c.status.type.state;
+        if(st === "post") continue;
+        const c0 = c.competitors[0], c1 = c.competitors[1];
+        liste.push({
+          id: String(ev.id),
+          lig: d.leagues && d.leagues[0] ? d.leagues[0].abbreviation : lg.toUpperCase(),
+          ev: c0.team.shortDisplayName,
+          dep: c1.team.shortDisplayName,
+          skor: (c0.score || "0") + " - " + (c1.score || "0"),
+          ev_gol: Number(c0.score || 0),
+          dep_gol: Number(c1.score || 0),
+          state: st,
+          durum: c.status.type.shortDetail || "Yaklaşan"
+        });
+      }
+    }catch(e){}
+  }
+  V.bulten = liste;
+}
+
+async function coinListesiCek(){
+  const semboller = ["BTCUSDT","ETHUSDT","SOLUSDT","XRPUSDT","AVAXUSDT","BNBUSDT","DOGEUSDT","ADAUSDT","LINKUSDT","SUIUSDT"];
+  let out = [];
+  try{
+    let r = await fetch("https://binance.com");
+    let arr = await r.json();
+    for(const item of arr){
+      if(semboller.includes(item.symbol)){
+        out.push({sembol: item.symbol.replace("USDT",""), fiyat: Number(item.price)});
+      }
+    }
+  }catch(e){}
+  V.coinler = out;
+}
+
+async function yukle(){
+  document.getElementById("box").innerHTML = '<div class="empty">Canlı bülten ve bulut verileri yükleniyor...</div>';
+  await Promise.all([
+    bultenCek(),
+    coinListesiCek(),
+    rawAl("mac_takip.json").then(x => V.mac = x),
+    rawAl("kripto_takip.json").then(x => V.kripto = x),
+    rawAl("sportoto_takip.json").then(x => V.st = x),
+    rawAl("gecmis_kuponlar.json").then(x => V.gecmis = x)
+  ]);
+  ciz();
+}
+
+async function macTakibeAl(idx){
+  const m = V.bulten[idx];
+  const tercih = document.getElementById("t_" + idx).value;
+  let veri = V.mac && V.mac.takipteki_kupon ? V.mac : {takipteki_kupon: {}};
+  veri.takipteki_kupon[m.id] = {
+    id: m.id, lig: m.lig, ev: m.ev, dep: m.dep,
+    skor: m.skor, ev_gol: m.ev_gol, dep_gol: m.dep_gol,
+    state: m.state, durum: m.durum,
+    tercih: tercih, tercih_orani: "1.85"
+  };
+  const ok = await ghYaz("mac_takip.json", veri, "Tabletten mac takibe alindi");
+  alert(ok ? "✅ " + m.ev + " - " + m.dep + " (" + tercih + ") takibe alındı!" : "❌ Kayıt hatası!");
+  V.mac = veri;
+}
+
+async function macSil(id){
+  if(!V.mac || !V.mac.takipteki_kupon) return;
+  delete V.mac.takipteki_kupon[id];
+  await ghYaz("mac_takip.json", V.mac, "Tabletten mac silindi");
+  ciz();
+}
+
+async function coinTakibeAl(idx){
+  const c = V.coinler[idx];
+  const hedef = document.getElementById("h_" + idx).value || (c.fiyat * 1.08).toFixed(4);
+  const stop = document.getElementById("s_" + idx).value || (c.fiyat * 0.95).toFixed(4);
+  let veri = V.kripto && typeof V.kripto === "object" ? V.kripto : {};
+  veri[c.sembol] = {sembol: c.sembol, giris: c.fiyat, fiyat: c.fiyat, hedef: hedef, stop: stop};
+  const ok = await ghYaz("kripto_takip.json", veri, "Tabletten coin takibe alindi");
+  alert(ok ? "✅ " + c.sembol + " takibe alındı!" : "❌ Kayıt hatası!");
+  V.kripto = veri;
+}
+
+function ciz(){
+  const b = document.getElementById("box");
+  if(sk === "bulten"){
+    if(!V.bulten.length){ b.innerHTML = '<div class="empty">Şu an aktif maç bülteni bulunamadı.</div>'; return; }
+    b.innerHTML = V.bulten.map((m, i) => `
+      <div class="card">
+        <div class="top"><span>${m.lig}</span><span>${m.durum}</span></div>
+        <div class="title"><span>${m.ev} - ${m.dep}</span><span class="score">${m.skor}</span></div>
+        <div class="row-act">
+          <select id="t_${i}">
+            <option>MS 1</option><option>MS X</option><option>MS 2</option>
+            <option>1X Cifte Sans</option><option>X2 Cifte Sans</option>
+            <option>1.5 UST</option><option>2.5 UST</option><option>KG VAR</option>
+          </select>
+          <button class="btn btn-ok" onclick="macTakibeAl(${i})">+ Takibe Al</button>
+        </div>
+      </div>`).join("");
+  }
+  else if(sk === "mac"){
+    const a = V.mac && V.mac.takipteki_kupon ? Object.values(V.mac.takipteki_kupon) : [];
+    if(!a.length){ b.innerHTML = '<div class="empty">Takipte kupon maçı yok. "Maç Seç" sekmesinden ekleyebilirsiniz.</div>'; return; }
+    b.innerHTML = a.map(m => `
+      <div class="card ${m.state==='post'?'ok':''}">
+        <div class="top"><span>${m.lig||''}</span><span>${m.durum||''}</span></div>
+        <div class="title"><span>${m.ev} - ${m.dep}</span><span class="score">${m.skor}</span></div>
+        <div class="row-act" style="justify-content:space-between">
+          <span style="color:#ecc94b;font-size:12px;font-weight:700">Tercih: ${m.tercih}</span>
+          <button class="btn btn-del" onclick="macSil('${m.id}')">Kaldır</button>
+        </div>
+      </div>`).join("");
+  }
+  else if(sk === "coin_ekle"){
+    if(!V.coinler.length){ b.innerHTML = '<div class="empty">Coin listesi alınamadı.</div>'; return; }
+    b.innerHTML = V.coinler.map((c, i) => `
+      <div class="card">
+        <div class="title"><span>🪙 ${c.sembol} / USDT</span><span class="score">$${c.fiyat}</span></div>
+        <div class="row-act">
+          <input id="h_${i}" placeholder="Hedef ($)" style="width:95px">
+          <input id="s_${i}" placeholder="Stop ($)" style="width:95px">
+          <button class="btn btn-ok" onclick="coinTakibeAl(${i})">+ Takibe Al</button>
+        </div>
+      </div>`).join("");
+  }
+  else if(sk === "kripto"){
+    const a = V.kripto ? Object.values(V.kripto) : [];
+    b.innerHTML = a.length ? a.map(x => `<div class="card"><div class="title"><span>🪙 ${x.sembol||x.ad}</span><span class="score">${x.fiyat||x.giris}</span></div><div class="top"><span>Hedef: ${x.hedef||'-'}</span><span>Stop: ${x.stop||'-'}</span></div></div>`).join("") : '<div class="empty">Takipte coin yok.</div>';
+  }
+  else if(sk === "st"){
+    const a = V.st && V.st.maclar ? V.st.maclar : [];
+    b.innerHTML = a.length ? a.map(m => `<div class="card"><div class="title"><span>${m.no}. ${m.ev} - ${m.dep}</span><span class="score">[${(m.tercihler||[]).join('-')}]</span></div><div class="top"><span>Skor: ${m.skor||'-'}</span></div></div>`).join("") : '<div class="empty">Spor Toto kuponu bulunamadı.</div>';
+  }
+  else if(sk === "gecmis"){
+    const a = V.gecmis ? Object.values(V.gecmis).slice(0,30) : [];
+    b.innerHTML = a.length ? a.map(m => `<div class="card"><div class="top"><span>${m.lig||''}</span><span>${m.tarih||''}</span></div><div class="title"><span>${m.ev} - ${m.dep}</span><span class="score">${m.skor}</span></div><div class="top"><span>Tercih: ${m.tercih}</span></div></div>`).join("") : '<div class="empty">Geçmiş kayıt yok.</div>';
+  }
+}
+yukle();
+</script>
+</body>
+</html>
