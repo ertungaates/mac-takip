@@ -1,5 +1,18 @@
 {
   "takipteki_kupon": {
+    "401878734": {
+      "id": "401878734",
+      "lig": "Premier League",
+      "ev": "Fulham",
+      "dep": "Brighton",
+      "skor": "0 - 0",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "state": "pre",
+      "durum": "26/12 18:00",
+      "tercih": "MS 1",
+      "tercih_orani": "1.85"
+    },
     "401878737": {
       "id": "401878737",
       "lig": "Premier League",
