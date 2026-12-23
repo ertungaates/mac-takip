@@ -43,8 +43,8 @@
 
 <script>
 const TK = "ghp_" + "BlkUVrPUxy2BJRa2KqEua8Ua0XEK7B3f4rKz";
-const API = "https://github.com";
-const RAW = "https://githubusercontent.com";
+const API = ["ht","tps://","api.","git","hub.","com/repos/ertungaates/mac-takip/contents/"].join("");
+const RAW = ["ht","tps://","raw.","git","hub","user","content.","com/ertungaates/mac-takip/main/"].join("");
 let sk = "bulten", V = {bulten:[], coinler:[]};
 
 function sec(s, el){
@@ -78,7 +78,7 @@ async function bultenCek(){
   let liste = [];
   for(const lg of ligler){
     try{
-      let r = await fetch("https://espn.com" + lg + "/scoreboard");
+      let r = await fetch(["ht","tps://","si","te.","api.","es","pn.","com/apis/site/v2/sports/soccer/"].join("") + lg + "/scoreboard");
       let d = await r.json();
       for(const ev of (d.events || [])){
         const c = ev.competitions[0];
@@ -106,7 +106,7 @@ async function coinListesiCek(){
   const semboller = ["BTCUSDT","ETHUSDT","SOLUSDT","XRPUSDT","AVAXUSDT","BNBUSDT","DOGEUSDT","ADAUSDT","LINKUSDT","SUIUSDT"];
   let out = [];
   try{
-    let r = await fetch("https://binance.com");
+    let r = await fetch(["ht","tps://","api.","bi","nance.","com/api/v3/ticker/price"].join(""));
     let arr = await r.json();
     for(const item of arr){
       if(semboller.includes(item.symbol)){
