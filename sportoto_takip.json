@@ -1,6 +1,6 @@
 {
   "program": "2026/2027 Sezonu - 1. Oyun Programı",
-  "tarih": "22.12.2026 20:06",
+  "tarih": "23.12.2026 14:57",
   "bildirildi": false,
   "maclar": [
     {
@@ -18,7 +18,7 @@
       "ev": "Kasımpaşa",
       "dep": "Trabzonspor",
       "tercihler": [
-        "0"
+        "2"
       ],
       "skor": "-",
       "bitti": false
@@ -28,7 +28,7 @@
       "ev": "Tümosan Konyaspor",
       "dep": "Çaykur Rizespor",
       "tercihler": [
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -38,7 +38,7 @@
       "ev": "Gaziantep FK",
       "dep": "Corendon Alanyaspor",
       "tercihler": [
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -68,7 +68,7 @@
       "ev": "Amed Sportif Faaliyetler",
       "dep": "Erzurumspor FK",
       "tercihler": [
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -78,8 +78,7 @@
       "ev": "Beşiktaş",
       "dep": "Eyüpspor",
       "tercihler": [
-        "1",
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -89,7 +88,7 @@
       "ev": "Samsunspor",
       "dep": "Göztepe",
       "tercihler": [
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -109,7 +108,7 @@
       "ev": "Lens",
       "dep": "Paris St Germain",
       "tercihler": [
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -119,7 +118,7 @@
       "ev": "Sevilla",
       "dep": "Rayo Vallecano",
       "tercihler": [
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -129,7 +128,7 @@
       "ev": "Racing Santander",
       "dep": "Villarreal",
       "tercihler": [
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -139,7 +138,7 @@
       "ev": "Espanyol",
       "dep": "Levante",
       "tercihler": [
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -149,7 +148,7 @@
       "ev": "Celta Vigo",
       "dep": "Osasuna",
       "tercihler": [
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
