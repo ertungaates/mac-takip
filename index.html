@@ -74,11 +74,14 @@ async function ghYaz(dosya, yeniObj, mesaj){
 }
 
 async function bultenCek(){
-  const ligler = ["tur.1","eng.1","esp.1","ita.1","ger.1","fra.1","uefa.champions","uefa.europa"];
+  const ligler = ["tur.1","eng.1","esp.1","ita.1","ger.1","fra.1","uefa.champions","uefa.europa","ned.1","por.1"];
+  const d1 = new Date().toISOString().slice(0,10).replace(/-/g,"");
+  const d2 = new Date(Date.now() + 86400000*2).toISOString().slice(0,10).replace(/-/g,"");
   let liste = [];
+  const base = ["ht","tps://","si","te.","api.","es","pn.","com/apis/site/v2/sports/soccer/"].join("");
   for(const lg of ligler){
     try{
-      let r = await fetch(["ht","tps://","si","te.","api.","es","pn.","com/apis/site/v2/sports/soccer/"].join("") + lg + "/scoreboard");
+      let r = await fetch(base + lg + "/scoreboard?dates=" + d1 + "-" + d2);
       let d = await r.json();
       for(const ev of (d.events || [])){
         const c = ev.competitions[0];
@@ -101,22 +104,19 @@ async function bultenCek(){
   }
   V.bulten = liste;
 }
-
 async function coinListesiCek(){
-  const semboller = ["BTCUSDT","ETHUSDT","SOLUSDT","XRPUSDT","AVAXUSDT","BNBUSDT","DOGEUSDT","ADAUSDT","LINKUSDT","SUIUSDT"];
   let out = [];
   try{
-    let r = await fetch(["ht","tps://","api.","bi","nance.","com/api/v3/ticker/price"].join(""));
-    let arr = await r.json();
-    for(const item of arr){
-      if(semboller.includes(item.symbol)){
-        out.push({sembol: item.symbol.replace("USDT",""), fiyat: Number(item.price)});
-      }
+    const cg = ["ht","tps://","api.","coin","gecko.","com/api/v3/simple/price?ids=bitcoin,ethereum,solana,ripple,avalanche-2,binancecoin,dogecoin,cardano,chainlink,sui&vs_currencies=usd"].join("");
+    let r = await fetch(cg);
+    let d = await r.json();
+    const map = [["BTC","bitcoin"],["ETH","ethereum"],["SOL","solana"],["XRP","ripple"],["AVAX","avalanche-2"],["BNB","binancecoin"],["DOGE","dogecoin"],["ADA","cardano"],["LINK","chainlink"],["SUI","sui"]];
+    for(const [sym, id] of map){
+      if(d[id] && d[id].usd) out.push({sembol: sym, fiyat: Number(d[id].usd)});
     }
   }catch(e){}
   V.coinler = out;
 }
-
 async function yukle(){
   document.getElementById("box").innerHTML = '<div class="empty">Canlı bülten ve bulut verileri yükleniyor...</div>';
   await Promise.all([
