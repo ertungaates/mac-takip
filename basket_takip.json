@@ -181,62 +181,6 @@
       "guven": "%76",
       "analiz": "Ic saha avantaji / Yuksek skor temposu",
       "state": "pre"
-    },
-    "401910185": {
-      "id": "401910185",
-      "lig": "NBA",
-      "durum": "24.12 06:00",
-      "ev": "Kings",
-      "skor": "0 - 0",
-      "dep": "Mavericks",
-      "iy": "-",
-      "tercih": "Toplam Sayi UST",
-      "oran": "1.75",
-      "guven": "%76",
-      "analiz": "Ic saha avantaji / Yuksek skor temposu",
-      "state": "pre"
-    },
-    "401910186": {
-      "id": "401910186",
-      "lig": "NBA",
-      "durum": "24.12 06:30",
-      "ev": "Clippers",
-      "skor": "0 - 0",
-      "dep": "Warriors",
-      "iy": "-",
-      "tercih": "Toplam Sayi UST",
-      "oran": "1.75",
-      "guven": "%76",
-      "analiz": "Ic saha avantaji / Yuksek skor temposu",
-      "state": "pre"
-    },
-    "401920578": {
-      "id": "401920578",
-      "lig": "NCAA Basketbol",
-      "durum": "CANLI (11:43 - 2nd)",
-      "ev": "UConn",
-      "skor": "61 - 35",
-      "dep": "Georgetown",
-      "iy": "61-35",
-      "tercih": "MS 1",
-      "oran": "1.65",
-      "guven": "%84",
-      "analiz": "Fark acildi, lider kontrolu",
-      "state": "in"
-    },
-    "401920577": {
-      "id": "401920577",
-      "lig": "NCAA Basketbol",
-      "durum": "24.12 04:00",
-      "ev": "Seton Hall",
-      "skor": "0 - 0",
-      "dep": "St John's",
-      "iy": "-",
-      "tercih": "MS 1",
-      "oran": "1.75",
-      "guven": "%76",
-      "analiz": "Ic saha avantaji / Yuksek skor temposu",
-      "state": "pre"
     }
   }
 }
