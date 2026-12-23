@@ -1,3 +1,16 @@
 {
-  "kupon": {}
+  "kupon": {
+    "401920578": {
+      "id": "401920578",
+      "lig": "NCAA Basketbol",
+      "durum": "CANLI (13:14 - 2nd)",
+      "ev": "UConn",
+      "skor": "56 - 32",
+      "dep": "Georgetown",
+      "tercih": "MS 1",
+      "oran": "1.78",
+      "analiz": "Fark açıldı, lider kontrolü",
+      "state": "in"
+    }
+  }
 }
