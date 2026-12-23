@@ -169,6 +169,12 @@ async function macSil(id){
   ciz();
 }
 
+async function coinSil(anahtar){
+  if(!V.kripto) return;
+  delete V.kripto[anahtar];
+  await ghYaz("kripto_takip.json", V.kripto, "Tabletten coin silindi");
+  ciz();
+}
 async function coinTakibeAl(idx){
   const c = V.coinler[idx];
   const hedef = document.getElementById("h_" + idx).value || (c.fiyat * 1.08).toFixed(4);
@@ -224,8 +230,15 @@ function ciz(){
       </div>`).join("");
   }
   else if(sk === "kripto"){
-    const a = V.kripto ? Object.values(V.kripto) : [];
-    b.innerHTML = a.length ? a.map(x => `<div class="card"><div class="title"><span>🪙 ${x.sembol||x.ad}</span><span class="score">${x.fiyat||x.giris}</span></div><div class="top"><span>Hedef: ${x.hedef||'-'}</span><span>Stop: ${x.stop||'-'}</span></div></div>`).join("") : '<div class="empty">Takipte coin yok.</div>';
+    const girisler = V.kripto ? Object.entries(V.kripto) : [];
+    b.innerHTML = girisler.length ? girisler.map(([k, x]) => `
+      <div class="card">
+        <div class="title"><span>🪙 ${x.sembol||x.ad||k}</span><span class="score">${x.fiyat||x.giris||''}</span></div>
+        <div class="row-act" style="justify-content:space-between">
+          <span style="color:#a0aec0;font-size:12px">Hedef: ${x.hedef||'-'} | Stop: ${x.stop||'-'}</span>
+          <button class="btn btn-del" onclick="coinSil('${k}')">Kaldır</button>
+        </div>
+      </div>`).join("") : '<div class="empty">Takipte coin yok.</div>';
   }
   else if(sk === "st"){
     const a = V.st && V.st.maclar ? V.st.maclar : [];
