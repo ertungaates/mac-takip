@@ -12,6 +12,19 @@
       "durum": "26/12 15:30",
       "tercih": "MS 1",
       "tercih_orani": "1.85"
+    },
+    "401878906": {
+      "id": "401878906",
+      "lig": "Belgian Pro League",
+      "ev": "Club Brugge",
+      "dep": "Royal Charleroi",
+      "skor": "0 - 0",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "state": "pre",
+      "durum": "26/12 15:30",
+      "tercih": "MS 1",
+      "tercih_orani": "1.85"
     }
   },
   "son_skorlar": {
