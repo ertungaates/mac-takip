@@ -77,6 +77,19 @@
       "durum": "26/12 15:30",
       "tercih": "MS 1",
       "tercih_orani": "1.85"
+    },
+    "401896717": {
+      "id": "401896717",
+      "lig": "Greek Super League",
+      "ev": "Olympiacos",
+      "dep": "AEK Athens",
+      "skor": "1 - 0",
+      "ev_gol": 1,
+      "dep_gol": 0,
+      "state": "in",
+      "durum": "CANLI 69'",
+      "tercih": "MS 1",
+      "tercih_orani": "1.85"
     }
   },
   "son_skorlar": {
