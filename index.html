@@ -74,12 +74,20 @@ async function ghYaz(dosya, yeniObj, mesaj){
 }
 
 async function bultenCek(){
-  const ligler = ["tur.1","eng.1","esp.1","ita.1","ger.1","fra.1","uefa.champions","uefa.europa","ned.1","por.1"];
+  const ligler = [
+    "tur.1","tur.2","tur.cup",
+    "eng.1","eng.2","eng.fa","eng.league_cup",
+    "esp.1","esp.2","esp.copa_del_rey",
+    "ita.1","ita.2","ita.coppa_italia",
+    "ger.1","ger.2","ger.dfb_pokal",
+    "fra.1","fra.2","ned.1","por.1","bel.1","sco.1","gre.1",
+    "uefa.champions","uefa.europa","uefa.europa.conf"
+  ];
   const d1 = new Date().toISOString().slice(0,10).replace(/-/g,"");
-  const d2 = new Date(Date.now() + 86400000*2).toISOString().slice(0,10).replace(/-/g,"");
+  const d2 = new Date(Date.now() + 86400000*5).toISOString().slice(0,10).replace(/-/g,"");
   let liste = [];
   const base = ["ht","tps://","si","te.","api.","es","pn.","com/apis/site/v2/sports/soccer/"].join("");
-  for(const lg of ligler){
+  await Promise.all(ligler.map(async (lg) => {
     try{
       let r = await fetch(base + lg + "/scoreboard?dates=" + d1 + "-" + d2);
       let d = await r.json();
@@ -88,8 +96,11 @@ async function bultenCek(){
         const st = c.status.type.state;
         if(st === "post") continue;
         const c0 = c.competitors[0], c1 = c.competitors[1];
+        const dt = new Date(ev.date);
+        const saatStr = isNaN(dt) ? (c.status.type.shortDetail || "") : dt.toLocaleString("tr-TR", {day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"});
         liste.push({
           id: String(ev.id),
+          tarihMs: isNaN(dt) ? 9999999999999 : dt.getTime(),
           lig: d.leagues && d.leagues[0] ? d.leagues[0].abbreviation : lg.toUpperCase(),
           ev: c0.team.shortDisplayName,
           dep: c1.team.shortDisplayName,
@@ -97,20 +108,28 @@ async function bultenCek(){
           ev_gol: Number(c0.score || 0),
           dep_gol: Number(c1.score || 0),
           state: st,
-          durum: c.status.type.shortDetail || "Yaklaşan"
+          durum: st === "in" ? ("CANLI " + (c.status.displayClock || "")) : saatStr
         });
       }
     }catch(e){}
-  }
+  }));
+  liste.sort((a,b) => a.tarihMs - b.tarihMs);
   V.bulten = liste;
 }
 async function coinListesiCek(){
   let out = [];
   try{
-    const cg = ["ht","tps://","api.","coin","gecko.","com/api/v3/simple/price?ids=bitcoin,ethereum,solana,ripple,avalanche-2,binancecoin,dogecoin,cardano,chainlink,sui&vs_currencies=usd"].join("");
+    const ids = "bitcoin,ethereum,solana,ripple,avalanche-2,binancecoin,dogecoin,cardano,chainlink,sui,toncoin,polkadot,tron,shiba-inu,litecoin,uniswap,near,aptos,arbitrum,optimism,render-token,injective-protocol,pepe,fetch-ai,stellar";
+    const cg = ["ht","tps://","api.","coin","gecko.","com/api/v3/simple/price?ids=",ids,"&vs_currencies=usd"].join("");
     let r = await fetch(cg);
     let d = await r.json();
-    const map = [["BTC","bitcoin"],["ETH","ethereum"],["SOL","solana"],["XRP","ripple"],["AVAX","avalanche-2"],["BNB","binancecoin"],["DOGE","dogecoin"],["ADA","cardano"],["LINK","chainlink"],["SUI","sui"]];
+    const map = [
+      ["BTC","bitcoin"],["ETH","ethereum"],["SOL","solana"],["XRP","ripple"],["AVAX","avalanche-2"],
+      ["BNB","binancecoin"],["DOGE","dogecoin"],["ADA","cardano"],["LINK","chainlink"],["SUI","sui"],
+      ["TON","toncoin"],["DOT","polkadot"],["TRX","tron"],["SHIB","shiba-inu"],["LTC","litecoin"],
+      ["UNI","uniswap"],["NEAR","near"],["APT","aptos"],["ARB","arbitrum"],["OP","optimism"],
+      ["RENDER","render-token"],["INJ","injective-protocol"],["PEPE","pepe"],["FET","fetch-ai"],["XLM","stellar"]
+    ];
     for(const [sym, id] of map){
       if(d[id] && d[id].usd) out.push({sembol: sym, fiyat: Number(d[id].usd)});
     }
