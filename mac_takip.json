@@ -1,18 +1,5 @@
 {
   "takipteki_kupon": {
-    "401878737": {
-      "id": "401878737",
-      "lig": "Premier League",
-      "ev": "Aston Villa",
-      "dep": "Leeds",
-      "skor": "0 - 0",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "state": "pre",
-      "durum": "26/12 15:30",
-      "tercih": "MS 1",
-      "tercih_orani": "1.85"
-    },
     "401879681": {
       "id": "401879681",
       "lig": "EFL Championship",
