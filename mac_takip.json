@@ -1,19 +1,5 @@
 {
-  "takipteki_kupon": {
-    "401896717": {
-      "id": "401896717",
-      "lig": "Greek Super League",
-      "ev": "Olympiacos",
-      "dep": "AEK Athens",
-      "skor": "1 - 0",
-      "ev_gol": 1,
-      "dep_gol": 0,
-      "state": "in",
-      "durum": "CANLI 69'",
-      "tercih": "MS 1",
-      "tercih_orani": "1.85"
-    }
-  },
+  "takipteki_kupon": {},
   "son_skorlar": {
     "401878500": [
       0,
