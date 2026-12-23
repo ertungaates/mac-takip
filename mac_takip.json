@@ -1,99 +1,12 @@
 {
-  "takipteki_kupon": {
-    "401878734": {
-      "id": "401878734",
-      "lig": "Premier League",
-      "ev": "Fulham",
-      "dep": "Brighton",
-      "skor": "0 - 0",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "state": "pre",
-      "durum": "26/12 18:00",
-      "tercih": "MS 1",
-      "tercih_orani": "1.85"
-    },
-    "401878737": {
-      "id": "401878737",
-      "lig": "Premier League",
-      "ev": "Aston Villa",
-      "dep": "Leeds",
-      "skor": "0 - 0",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "state": "pre",
-      "durum": "26/12 15:30",
-      "tercih": "MS 1",
-      "tercih_orani": "1.85"
-    },
-    "401878906": {
-      "id": "401878906",
-      "lig": "Belgian Pro League",
-      "ev": "Club Brugge",
-      "dep": "Royal Charleroi",
-      "skor": "0 - 0",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "state": "pre",
-      "durum": "26/12 15:30",
-      "tercih": "MS 1",
-      "tercih_orani": "1.85"
-    },
-    "401879197": {
-      "id": "401879197",
-      "lig": "Premier League",
-      "ev": "Everton",
-      "dep": "Sunderland",
-      "skor": "0 - 0",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "state": "pre",
-      "durum": "26/12 18:00",
-      "tercih": "MS 1",
-      "tercih_orani": "1.85"
-    },
-    "401879681": {
-      "id": "401879681",
-      "lig": "EFL Championship",
-      "ev": "Sheffield Utd",
-      "dep": "Boro",
-      "skor": "0 - 0",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "state": "pre",
-      "durum": "26/12 15:30",
-      "tercih": "MS 1",
-      "tercih_orani": "1.85"
-    },
-    "401880075": {
-      "id": "401880075",
-      "lig": "EFL Championship",
-      "ev": "Bolton",
-      "dep": "Burnley",
-      "skor": "0 - 0",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "state": "pre",
-      "durum": "26/12 15:30",
-      "tercih": "MS 1",
-      "tercih_orani": "1.85"
-    },
-    "401896717": {
-      "id": "401896717",
-      "lig": "Greek Super League",
-      "ev": "Olympiacos",
-      "dep": "AEK Athens",
-      "skor": "1 - 0",
-      "ev_gol": 1,
-      "dep_gol": 0,
-      "state": "in",
-      "durum": "CANLI 69'",
-      "tercih": "MS 1",
-      "tercih_orani": "1.85"
-    }
-  },
+  "takipteki_kupon": {},
   "son_skorlar": {
-    "401878500": [
+    "401896717": [
+      1,
+      0,
+      "in"
+    ],
+    "401939380": [
       0,
       0,
       "pre"
@@ -103,37 +16,17 @@
       0,
       "pre"
     ],
-    "401896717": [
-      1,
-      0,
-      "in"
-    ],
-    "401901977": [
-      0,
-      0,
-      "post"
-    ],
-    "401915250": [
+    "401878500": [
       0,
       0,
       "pre"
     ],
-    "401939313": [
-      0,
-      0,
-      "post"
-    ],
-    "401939380": [
+    "401946427": [
       0,
       0,
       "pre"
     ],
-    "401939382": [
-      1,
-      1,
-      "post"
-    ],
-    "401942555": [
+    "401944366": [
       0,
       0,
       "pre"
@@ -148,30 +41,45 @@
       0,
       "pre"
     ],
+    "401942555": [
+      0,
+      0,
+      "pre"
+    ],
     "401942563": [
       0,
       0,
       "pre"
     ],
-    "401943277": [
-      0,
-      0,
-      "post"
-    ],
-    "401944366": [
+    "401915250": [
       0,
       0,
       "pre"
+    ],
+    "401939382": [
+      1,
+      1,
+      "post"
+    ],
+    "401939313": [
+      0,
+      0,
+      "post"
     ],
     "401945375": [
       2,
       0,
       "post"
     ],
-    "401946427": [
+    "401901977": [
       0,
       0,
-      "pre"
+      "post"
+    ],
+    "401943277": [
+      0,
+      0,
+      "post"
     ]
   }
 }
