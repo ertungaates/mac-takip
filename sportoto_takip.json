@@ -1,12 +1,12 @@
 {
-  "program": "2026/2027 Sezonu - 1. Oyun Programı",
-  "tarih": "23.12.2026 14:57",
+  "program": "2026/2027 Sezonu - 24. Oyun Programı",
+  "tarih": "23.12.2026 15:23",
   "bildirildi": false,
   "maclar": [
     {
       "no": 1,
-      "ev": "Galatasaray",
-      "dep": "Arca Çorum FK",
+      "ev": "Aston Villa",
+      "dep": "Leeds United",
       "tercihler": [
         "1"
       ],
@@ -15,18 +15,18 @@
     },
     {
       "no": 2,
-      "ev": "Kasımpaşa",
-      "dep": "Trabzonspor",
+      "ev": "Everton",
+      "dep": "Sunderland",
       "tercihler": [
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
     },
     {
       "no": 3,
-      "ev": "Tümosan Konyaspor",
-      "dep": "Çaykur Rizespor",
+      "ev": "Fulham",
+      "dep": "Brighton",
       "tercihler": [
         "1"
       ],
@@ -35,8 +35,8 @@
     },
     {
       "no": 4,
-      "ev": "Gaziantep FK",
-      "dep": "Corendon Alanyaspor",
+      "ev": "Ipswich Town",
+      "dep": "Brentford",
       "tercihler": [
         "1"
       ],
@@ -45,8 +45,18 @@
     },
     {
       "no": 5,
-      "ev": "Gençlerbirliği",
-      "dep": "Fenerbahçe",
+      "ev": "Tottenham",
+      "dep": "Bournemouth",
+      "tercihler": [
+        "1"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 6,
+      "ev": "Hull City",
+      "dep": "Liverpool",
       "tercihler": [
         "2"
       ],
@@ -54,29 +64,19 @@
       "bitti": false
     },
     {
-      "no": 6,
-      "ev": "İstanbul Başakşehir",
-      "dep": "Kocaelispor",
-      "tercihler": [
-        "1"
-      ],
-      "skor": "-",
-      "bitti": false
-    },
-    {
       "no": 7,
-      "ev": "Amed Sportif Faaliyetler",
-      "dep": "Erzurumspor FK",
+      "ev": "Newcastle United",
+      "dep": "Manchester City",
       "tercihler": [
-        "1"
+        "2"
       ],
       "skor": "-",
       "bitti": false
     },
     {
       "no": 8,
-      "ev": "Beşiktaş",
-      "dep": "Eyüpspor",
+      "ev": "Coventry",
+      "dep": "Chelsea",
       "tercihler": [
         "1"
       ],
@@ -85,8 +85,8 @@
     },
     {
       "no": 9,
-      "ev": "Samsunspor",
-      "dep": "Göztepe",
+      "ev": "Manchester United",
+      "dep": "Nottingham Forest",
       "tercihler": [
         "1"
       ],
@@ -95,18 +95,18 @@
     },
     {
       "no": 10,
-      "ev": "Arsenal",
-      "dep": "Manchester City",
+      "ev": "Crystal Palace",
+      "dep": "Arsenal",
       "tercihler": [
-        "1"
+        "2"
       ],
       "skor": "-",
       "bitti": false
     },
     {
       "no": 11,
-      "ev": "Lens",
-      "dep": "Paris St Germain",
+      "ev": "Club Brugge",
+      "dep": "Charleroi",
       "tercihler": [
         "1"
       ],
@@ -115,8 +115,8 @@
     },
     {
       "no": 12,
-      "ev": "Sevilla",
-      "dep": "Rayo Vallecano",
+      "ev": "Kortrijk",
+      "dep": "Cercle Brugge",
       "tercihler": [
         "1"
       ],
@@ -125,8 +125,8 @@
     },
     {
       "no": 13,
-      "ev": "Racing Santander",
-      "dep": "Villarreal",
+      "ev": "Standard Liege",
+      "dep": "Union Saint Gilloise",
       "tercihler": [
         "1"
       ],
@@ -135,8 +135,8 @@
     },
     {
       "no": 14,
-      "ev": "Espanyol",
-      "dep": "Levante",
+      "ev": "KAA Gent",
+      "dep": "Antwerp",
       "tercihler": [
         "1"
       ],
@@ -145,8 +145,8 @@
     },
     {
       "no": 15,
-      "ev": "Celta Vigo",
-      "dep": "Osasuna",
+      "ev": "Mechelen",
+      "dep": "Zulte Waregem",
       "tercihler": [
         "1"
       ],
