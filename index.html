@@ -75,43 +75,45 @@ async function ghYaz(dosya, yeniObj, mesaj){
 
 async function bultenCek(){
   const ligler = [
-    "tur.1","tur.2","tur.cup",
-    "eng.1","eng.2","eng.fa","eng.league_cup",
-    "esp.1","esp.2","esp.copa_del_rey",
-    "ita.1","ita.2","ita.coppa_italia",
-    "ger.1","ger.2","ger.dfb_pokal",
-    "fra.1","fra.2","ned.1","por.1","bel.1","sco.1","gre.1",
+    "tur.1","tur.2","eng.1","eng.2","esp.1","ita.1","ger.1","fra.1",
+    "ned.1","por.1","bel.1","sco.1","gre.1","arg.1","bra.1","usa.1",
     "uefa.champions","uefa.europa","uefa.europa.conf"
   ];
-  const d1 = new Date().toISOString().slice(0,10).replace(/-/g,"");
-  const d2 = new Date(Date.now() + 86400000*5).toISOString().slice(0,10).replace(/-/g,"");
+  const gunler = ["", "?dates=" + new Date().toISOString().slice(0,10).replace(/-/g,""), "?dates=" + new Date(Date.now()+86400000).toISOString().slice(0,10).replace(/-/g,"")];
   let liste = [];
+  let gorulen = new Set();
   const base = ["ht","tps://","si","te.","api.","es","pn.","com/apis/site/v2/sports/soccer/"].join("");
   await Promise.all(ligler.map(async (lg) => {
-    try{
-      let r = await fetch(base + lg + "/scoreboard?dates=" + d1 + "-" + d2);
-      let d = await r.json();
-      for(const ev of (d.events || [])){
-        const c = ev.competitions[0];
-        const st = c.status.type.state;
-        if(st === "post") continue;
-        const c0 = c.competitors[0], c1 = c.competitors[1];
-        const dt = new Date(ev.date);
-        const saatStr = isNaN(dt) ? (c.status.type.shortDetail || "") : dt.toLocaleString("tr-TR", {day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"});
-        liste.push({
-          id: String(ev.id),
-          tarihMs: isNaN(dt) ? 9999999999999 : dt.getTime(),
-          lig: d.leagues && d.leagues[0] ? d.leagues[0].abbreviation : lg.toUpperCase(),
-          ev: c0.team.shortDisplayName,
-          dep: c1.team.shortDisplayName,
-          skor: (c0.score || "0") + " - " + (c1.score || "0"),
-          ev_gol: Number(c0.score || 0),
-          dep_gol: Number(c1.score || 0),
-          state: st,
-          durum: st === "in" ? ("CANLI " + (c.status.displayClock || "")) : saatStr
-        });
-      }
-    }catch(e){}
+    for(const q of gunler){
+      try{
+        let r = await fetch(base + lg + "/scoreboard" + q);
+        if(!r.ok) continue;
+        let d = await r.json();
+        for(const ev of (d.events || [])){
+          const mid = String(ev.id);
+          if(gorulen.has(mid)) continue;
+          const c = ev.competitions[0];
+          const st = c.status.type.state;
+          if(st === "post") continue;
+          gorulen.add(mid);
+          const c0 = c.competitors[0], c1 = c.competitors[1];
+          const dt = new Date(ev.date);
+          const saatStr = isNaN(dt) ? (c.status.type.shortDetail || "") : dt.toLocaleString("tr-TR", {day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"});
+          liste.push({
+            id: mid,
+            tarihMs: isNaN(dt) ? 9999999999999 : dt.getTime(),
+            lig: d.leagues && d.leagues[0] ? d.leagues[0].abbreviation : lg.toUpperCase(),
+            ev: c0.team.shortDisplayName,
+            dep: c1.team.shortDisplayName,
+            skor: (c0.score || "0") + " - " + (c1.score || "0"),
+            ev_gol: Number(c0.score || 0),
+            dep_gol: Number(c1.score || 0),
+            state: st,
+            durum: st === "in" ? ("CANLI " + (c.status.displayClock || "")) : saatStr
+          });
+        }
+      }catch(e){}
+    }
   }));
   liste.sort((a,b) => a.tarihMs - b.tarihMs);
   V.bulten = liste;
