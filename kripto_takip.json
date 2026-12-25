@@ -1,23 +1,15 @@
 {
-  "PEPE": {
-    "sembol": "PEPE",
-    "giris": 0.00000393,
-    "fiyat": 0.00000393,
-    "hedef": "0.0000",
-    "stop": "0.0000"
-  },
-  "SHIB": {
-    "sembol": "SHIB",
-    "giris": 0.00000317,
-    "fiyat": 0.00000317,
-    "hedef": "0.0000",
-    "stop": "0.0000"
-  },
-  "BTC": {
-    "sembol": "BTC",
-    "giris": 47056,
-    "fiyat": 47056,
-    "hedef": "50820.4800",
-    "stop": "44703.2000"
+  "takipteki_coinler": {
+    "ETHUSDT": {
+      "yon": "LONG (GUCLU)",
+      "giris": 1572.8,
+      "tp1": 1576.7,
+      "tp2": 1580.6,
+      "tp3": 1585.4,
+      "tp4": 1590.5,
+      "stop": 1570.2,
+      "vurulanlar": [],
+      "tamamlandi": false
+    }
   }
 }
