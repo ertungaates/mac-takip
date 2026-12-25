@@ -31,6 +31,7 @@
       "state": "pre"
     },
     "3407462": {
+      "sira_oncelik": 1,
       "ts": "1798236000",
       "id": "3407462",
       "lig": "NBA",
@@ -39,10 +40,10 @@
       "skor": "0 - 0",
       "dep": "Philadelphia",
       "iy": "-",
-      "tercih": "MS 1",
-      "oran": "1.41",
+      "tercih": "1. Ceyrek 1",
+      "oran": "1.78",
       "guven": "%74",
-      "analiz": "Gercek Iddaa MS1: 1.41 (MS2: 1.93) | Barem: 222.5",
+      "analiz": "Manuel tercih secimi",
       "state": "pre"
     },
     "3407463": {
