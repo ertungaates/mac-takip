@@ -16,19 +16,20 @@
       "state": "pre"
     },
     "3407459": {
+      "sira_oncelik": 0,
       "ts": "1798227000",
       "id": "3407459",
       "lig": "NBA",
-      "durum": "25.12 22:30",
+      "durum": "CANLI (6:46 - 1st)",
       "ev": "Boston",
-      "skor": "0 - 0",
+      "skor": "14 - 7",
       "dep": "Miami",
       "iy": "-",
-      "tercih": "MS 1",
-      "oran": "1.23",
-      "guven": "%85",
-      "analiz": "Gercek Iddaa MS1: 1.23 (MS2: 2.44) | Barem: 226.5",
-      "state": "pre"
+      "tercih": "1. Ceyrek 1",
+      "oran": "1.78",
+      "guven": "%74",
+      "analiz": "Manuel tercih secimi",
+      "state": "in"
     },
     "3407462": {
       "sira_oncelik": 1,
