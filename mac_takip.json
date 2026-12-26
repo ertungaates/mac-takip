@@ -3,7 +3,7 @@
     "401879197": {
       "id": "401879197",
       "lig": "Ingiltere Premiere Lig",
-      "durum": "CANLI (45'+1')",
+      "durum": "CANLI (45'+3')",
       "state": "in",
       "ev": "Everton",
       "skor": "0 - 1",
@@ -19,7 +19,7 @@
     "401878734": {
       "id": "401878734",
       "lig": "Ingiltere Premiere Lig",
-      "durum": "CANLI (45'+1')",
+      "durum": "CANLI (45'+3')",
       "state": "in",
       "ev": "Fulham",
       "skor": "0 - 1",
@@ -35,7 +35,7 @@
     "401879196": {
       "id": "401879196",
       "lig": "Ingiltere Premiere Lig",
-      "durum": "CANLI (45'+1')",
+      "durum": "CANLI (45'+3')",
       "state": "in",
       "ev": "Ipswich Town",
       "skor": "0 - 0",
@@ -51,7 +51,7 @@
     "401878731": {
       "id": "401878731",
       "lig": "Ingiltere Premiere Lig",
-      "durum": "CANLI (45')",
+      "durum": "CANLI (HT)",
       "state": "in",
       "ev": "Tottenham Hotspur",
       "skor": "1 - 0",
@@ -101,7 +101,7 @@
     "401879197": {
       "id": "401879197",
       "lig": "Ingiltere Premiere Lig",
-      "durum": "CANLI (45'+1')",
+      "durum": "CANLI (45'+3')",
       "state": "in",
       "ev": "Everton",
       "skor": "0 - 1",
@@ -117,7 +117,7 @@
     "401878734": {
       "id": "401878734",
       "lig": "Ingiltere Premiere Lig",
-      "durum": "CANLI (45'+1')",
+      "durum": "CANLI (45'+3')",
       "state": "in",
       "ev": "Fulham",
       "skor": "0 - 1",
@@ -133,7 +133,7 @@
     "401879196": {
       "id": "401879196",
       "lig": "Ingiltere Premiere Lig",
-      "durum": "CANLI (45'+1')",
+      "durum": "CANLI (45'+3')",
       "state": "in",
       "ev": "Ipswich Town",
       "skor": "0 - 0",
@@ -149,7 +149,7 @@
     "401878731": {
       "id": "401878731",
       "lig": "Ingiltere Premiere Lig",
-      "durum": "CANLI (45')",
+      "durum": "CANLI (HT)",
       "state": "in",
       "ev": "Tottenham Hotspur",
       "skor": "1 - 0",
@@ -201,7 +201,7 @@
       "lig": "Ingiltere Premiere Lig",
       "mac": "Everton - Sunderland",
       "skor": "0 - 1",
-      "durum": "CANLI (45'+1')",
+      "durum": "CANLI (45'+3')",
       "tercih": "MS 2",
       "oran": "1.50"
     },
@@ -210,7 +210,7 @@
       "lig": "Ingiltere Premiere Lig",
       "mac": "Fulham - Brighton & Hove Albion",
       "skor": "0 - 1",
-      "durum": "CANLI (45'+1')",
+      "durum": "CANLI (45'+3')",
       "tercih": "MS 2",
       "oran": "1.50"
     },
@@ -219,7 +219,7 @@
       "lig": "Ingiltere Premiere Lig",
       "mac": "Ipswich Town - Brentford",
       "skor": "0 - 0",
-      "durum": "CANLI (45'+1')",
+      "durum": "CANLI (45'+3')",
       "tercih": "1.5 UST",
       "oran": "1.35"
     },
@@ -228,7 +228,7 @@
       "lig": "Ingiltere Premiere Lig",
       "mac": "Tottenham Hotspur - AFC Bournemouth",
       "skor": "1 - 0",
-      "durum": "CANLI (45')",
+      "durum": "CANLI (HT)",
       "tercih": "MS 1",
       "oran": "1.45"
     },
@@ -251,5 +251,5 @@
       "oran": "1.95"
     }
   ],
-  "guncelleme": "26.12.2026 18:46:18"
+  "guncelleme": "26.12.2026 18:48:17"
 }
