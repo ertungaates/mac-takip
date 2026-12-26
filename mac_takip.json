@@ -35,7 +35,7 @@
     "401879196": {
       "id": "401879196",
       "lig": "Ingiltere Premiere Lig",
-      "durum": "CANLI (40')",
+      "durum": "CANLI (41')",
       "state": "in",
       "ev": "Ipswich Town",
       "skor": "0 - 0",
@@ -51,7 +51,7 @@
     "401878731": {
       "id": "401878731",
       "lig": "Ingiltere Premiere Lig",
-      "durum": "CANLI (39')",
+      "durum": "CANLI (40')",
       "state": "in",
       "ev": "Tottenham Hotspur",
       "skor": "1 - 0",
@@ -133,7 +133,7 @@
     "401879196": {
       "id": "401879196",
       "lig": "Ingiltere Premiere Lig",
-      "durum": "CANLI (40')",
+      "durum": "CANLI (41')",
       "state": "in",
       "ev": "Ipswich Town",
       "skor": "0 - 0",
@@ -149,7 +149,7 @@
     "401878731": {
       "id": "401878731",
       "lig": "Ingiltere Premiere Lig",
-      "durum": "CANLI (39')",
+      "durum": "CANLI (40')",
       "state": "in",
       "ev": "Tottenham Hotspur",
       "skor": "1 - 0",
@@ -219,7 +219,7 @@
       "lig": "Ingiltere Premiere Lig",
       "mac": "Ipswich Town - Brentford",
       "skor": "0 - 0",
-      "durum": "CANLI (40')",
+      "durum": "CANLI (41')",
       "tercih": "1.5 UST",
       "oran": "1.35"
     },
@@ -228,7 +228,7 @@
       "lig": "Ingiltere Premiere Lig",
       "mac": "Tottenham Hotspur - AFC Bournemouth",
       "skor": "1 - 0",
-      "durum": "CANLI (39')",
+      "durum": "CANLI (40')",
       "tercih": "MS 1",
       "oran": "1.45"
     },
@@ -251,5 +251,5 @@
       "oran": "1.95"
     }
   ],
-  "guncelleme": "26.12.2026 18:40:29"
+  "guncelleme": "26.12.2026 18:40:47"
 }
