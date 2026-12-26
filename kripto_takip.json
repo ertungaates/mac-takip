@@ -1,13 +1,13 @@
 {
   "takipteki_coinler": {
-    "GRIFFAINUSDT": {
+    "BTCUSDT": {
       "yon": "LONG (GUCLU)",
-      "giris": 0.008761,
-      "tp1": 0.0087829,
-      "tp2": 0.0088048,
-      "tp3": 0.0088311,
-      "tp4": 0.0088596,
-      "stop": 0.0087468,
+      "giris": 49389.0,
+      "tp1": 49641.0,
+      "tp2": 49892.0,
+      "tp3": 50194.0,
+      "tp4": 50521.0,
+      "stop": 49226.0,
       "vurulanlar": [],
       "tamamlandi": false
     }
