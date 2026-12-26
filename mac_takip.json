@@ -67,7 +67,7 @@
     "401880071": {
       "id": "401880071",
       "lig": "Ingiltere Championship",
-      "durum": "CANLI (73')",
+      "durum": "CANLI (75')",
       "state": "in",
       "ev": "Portsmouth",
       "skor": "3 - 2",
@@ -75,8 +75,8 @@
       "ev_gol": 3,
       "dep_gol": 2,
       "oranlar": "1.95 / 3.30 / 3.40",
-      "tercih": "2.5 UST (Canli)",
-      "tercih_orani": "1.48",
+      "tercih": "MS 1",
+      "tercih_orani": "1.55",
       "saat_sirala": "26.12 18:00",
       "kanal": "beIN SPORTS"
     },
@@ -229,7 +229,7 @@
     "401880071": {
       "id": "401880071",
       "lig": "Ingiltere Championship",
-      "durum": "CANLI (73')",
+      "durum": "CANLI (75')",
       "state": "in",
       "ev": "Portsmouth",
       "skor": "3 - 2",
@@ -237,8 +237,8 @@
       "ev_gol": 3,
       "dep_gol": 2,
       "oranlar": "1.95 / 3.30 / 3.40",
-      "tercih": "2.5 UST (Canli)",
-      "tercih_orani": "1.48",
+      "tercih": "MS 1",
+      "tercih_orani": "1.55",
       "saat_sirala": "26.12 18:00",
       "kanal": "beIN SPORTS"
     },
@@ -365,9 +365,9 @@
       "lig": "Ingiltere Championship",
       "mac": "Portsmouth - Watford",
       "skor": "3 - 2",
-      "durum": "CANLI (73')",
-      "tercih": "2.5 UST (Canli)",
-      "oran": "1.48"
+      "durum": "CANLI (75')",
+      "tercih": "MS 1",
+      "oran": "1.55"
     },
     {
       "id": "401880070",
@@ -415,5 +415,5 @@
       "oran": "1.48"
     }
   ],
-  "guncelleme": "26.12.2026 19:31:40"
+  "guncelleme": "26.12.2026 19:33:21"
 }
