@@ -147,12 +147,12 @@
     "401879678": {
       "id": "401879678",
       "lig": "Ingiltere Championship",
-      "durum": "CANLI (79')",
+      "durum": "CANLI (82')",
       "state": "in",
       "ev": "Wolverhampton Wanderers",
-      "skor": "1 - 1",
+      "skor": "2 - 1",
       "dep": "Swansea City",
-      "ev_gol": 1,
+      "ev_gol": 2,
       "dep_gol": 1,
       "oranlar": "1.65 / 3.30 / 4.40",
       "tercih": "2.5 UST (Canli)",
@@ -309,12 +309,12 @@
     "401879678": {
       "id": "401879678",
       "lig": "Ingiltere Championship",
-      "durum": "CANLI (79')",
+      "durum": "CANLI (82')",
       "state": "in",
       "ev": "Wolverhampton Wanderers",
-      "skor": "1 - 1",
+      "skor": "2 - 1",
       "dep": "Swansea City",
-      "ev_gol": 1,
+      "ev_gol": 2,
       "dep_gol": 1,
       "oranlar": "1.65 / 3.30 / 4.40",
       "tercih": "2.5 UST (Canli)",
@@ -409,11 +409,11 @@
       "id": "401879678",
       "lig": "Ingiltere Championship",
       "mac": "Wolverhampton Wanderers - Swansea City",
-      "skor": "1 - 1",
-      "durum": "CANLI (79')",
+      "skor": "2 - 1",
+      "durum": "CANLI (82')",
       "tercih": "2.5 UST (Canli)",
       "oran": "1.48"
     }
   ],
-  "guncelleme": "26.12.2026 19:36:24"
+  "guncelleme": "26.12.2026 19:39:25"
 }
