@@ -3,7 +3,7 @@
     "401879197": {
       "id": "401879197",
       "lig": "Ingiltere Premiere Lig",
-      "durum": "CANLI (27')",
+      "durum": "CANLI (31')",
       "state": "in",
       "ev": "Everton",
       "skor": "0 - 0",
@@ -19,7 +19,7 @@
     "401878734": {
       "id": "401878734",
       "lig": "Ingiltere Premiere Lig",
-      "durum": "CANLI (27')",
+      "durum": "CANLI (31')",
       "state": "in",
       "ev": "Fulham",
       "skor": "0 - 1",
@@ -35,7 +35,7 @@
     "401879196": {
       "id": "401879196",
       "lig": "Ingiltere Premiere Lig",
-      "durum": "CANLI (27')",
+      "durum": "CANLI (31')",
       "state": "in",
       "ev": "Ipswich Town",
       "skor": "0 - 0",
@@ -51,7 +51,7 @@
     "401878731": {
       "id": "401878731",
       "lig": "Ingiltere Premiere Lig",
-      "durum": "CANLI (26')",
+      "durum": "CANLI (31')",
       "state": "in",
       "ev": "Tottenham Hotspur",
       "skor": "1 - 0",
@@ -96,5 +96,62 @@
       "saat_sirala": "26.12 23:00",
       "kanal": "beIN SPORTS"
     }
-  }
+  },
+  "maclar": [
+    {
+      "id": "401879197",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Everton - Sunderland",
+      "skor": "0 - 0",
+      "durum": "CANLI (31')",
+      "tercih": "1.5 UST",
+      "oran": "1.35"
+    },
+    {
+      "id": "401878734",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Fulham - Brighton & Hove Albion",
+      "skor": "0 - 1",
+      "durum": "CANLI (31')",
+      "tercih": "MS 2",
+      "oran": "1.50"
+    },
+    {
+      "id": "401879196",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Ipswich Town - Brentford",
+      "skor": "0 - 0",
+      "durum": "CANLI (31')",
+      "tercih": "1.5 UST",
+      "oran": "1.35"
+    },
+    {
+      "id": "401878731",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Tottenham Hotspur - AFC Bournemouth",
+      "skor": "1 - 0",
+      "durum": "CANLI (31')",
+      "tercih": "MS 1",
+      "oran": "1.45"
+    },
+    {
+      "id": "401878733",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Hull City - Liverpool",
+      "skor": "v",
+      "durum": "TR 26.12 20:30",
+      "tercih": "MS 1",
+      "oran": "1.65"
+    },
+    {
+      "id": "401878732",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Newcastle United - Manchester City",
+      "skor": "v",
+      "durum": "TR 26.12 23:00",
+      "tercih": "MS 1",
+      "oran": "1.95"
+    }
+  ],
+  "guncelleme": "26.12.2026 18:31:32"
 }
