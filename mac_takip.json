@@ -75,8 +75,8 @@
       "ev_gol": 3,
       "dep_gol": 2,
       "oranlar": "1.95 / 3.30 / 3.40",
-      "tercih": "2.5 UST",
-      "tercih_orani": "1.75",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
       "saat_sirala": "26.12 18:00",
       "kanal": "beIN SPORTS"
     },
@@ -237,8 +237,8 @@
       "ev_gol": 3,
       "dep_gol": 2,
       "oranlar": "1.95 / 3.30 / 3.40",
-      "tercih": "2.5 UST",
-      "tercih_orani": "1.75",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
       "saat_sirala": "26.12 18:00",
       "kanal": "beIN SPORTS"
     },
@@ -366,8 +366,8 @@
       "mac": "Portsmouth - Watford",
       "skor": "3 - 2",
       "durum": "CANLI (75')",
-      "tercih": "2.5 UST",
-      "oran": "1.75"
+      "tercih": "1.5 UST",
+      "oran": "1.32"
     },
     {
       "id": "401880070",
@@ -415,5 +415,5 @@
       "oran": "1.48"
     }
   ],
-  "guncelleme": "26.12.2026 19:33:40"
+  "guncelleme": "26.12.2026 19:33:42"
 }
