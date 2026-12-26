@@ -75,8 +75,8 @@
       "ev_gol": 0,
       "dep_gol": 0,
       "oranlar": "1.65 / 3.30 / 4.40",
-      "tercih": "MS 1",
-      "tercih_orani": "1.65",
+      "tercih": "2.5 UST",
+      "tercih_orani": "1.72",
       "saat_sirala": "26.12 20:30",
       "kanal": "beIN SPORTS"
     },
@@ -90,10 +90,58 @@
       "dep": "Manchester City",
       "ev_gol": 0,
       "dep_gol": 0,
-      "oranlar": "1.95 / 3.30 / 3.40",
-      "tercih": "MS 1",
-      "tercih_orani": "1.95",
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "KG VAR",
+      "tercih_orani": "1.65",
       "saat_sirala": "26.12 23:00",
+      "kanal": "beIN SPORTS"
+    },
+    "401878736": {
+      "id": "401878736",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 27.12 17:00",
+      "state": "pre",
+      "ev": "Coventry City",
+      "skor": "v",
+      "dep": "Chelsea",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
+      "saat_sirala": "27.12 17:00",
+      "kanal": "beIN SPORTS"
+    },
+    "401879195": {
+      "id": "401879195",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 27.12 19:30",
+      "state": "pre",
+      "ev": "Manchester United",
+      "skor": "v",
+      "dep": "Nottingham Forest",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.95 / 3.30 / 3.40",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
+      "saat_sirala": "27.12 19:30",
+      "kanal": "beIN SPORTS"
+    },
+    "401878735": {
+      "id": "401878735",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 27.12 22:00",
+      "state": "pre",
+      "ev": "Crystal Palace",
+      "skor": "v",
+      "dep": "Arsenal",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "KG VAR",
+      "tercih_orani": "1.65",
+      "saat_sirala": "27.12 22:00",
       "kanal": "beIN SPORTS"
     }
   },
@@ -173,8 +221,8 @@
       "ev_gol": 0,
       "dep_gol": 0,
       "oranlar": "1.65 / 3.30 / 4.40",
-      "tercih": "MS 1",
-      "tercih_orani": "1.65",
+      "tercih": "2.5 UST",
+      "tercih_orani": "1.72",
       "saat_sirala": "26.12 20:30",
       "kanal": "beIN SPORTS"
     },
@@ -188,10 +236,58 @@
       "dep": "Manchester City",
       "ev_gol": 0,
       "dep_gol": 0,
-      "oranlar": "1.95 / 3.30 / 3.40",
-      "tercih": "MS 1",
-      "tercih_orani": "1.95",
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "KG VAR",
+      "tercih_orani": "1.65",
       "saat_sirala": "26.12 23:00",
+      "kanal": "beIN SPORTS"
+    },
+    "401878736": {
+      "id": "401878736",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 27.12 17:00",
+      "state": "pre",
+      "ev": "Coventry City",
+      "skor": "v",
+      "dep": "Chelsea",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
+      "saat_sirala": "27.12 17:00",
+      "kanal": "beIN SPORTS"
+    },
+    "401879195": {
+      "id": "401879195",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 27.12 19:30",
+      "state": "pre",
+      "ev": "Manchester United",
+      "skor": "v",
+      "dep": "Nottingham Forest",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.95 / 3.30 / 3.40",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
+      "saat_sirala": "27.12 19:30",
+      "kanal": "beIN SPORTS"
+    },
+    "401878735": {
+      "id": "401878735",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 27.12 22:00",
+      "state": "pre",
+      "ev": "Crystal Palace",
+      "skor": "v",
+      "dep": "Arsenal",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "KG VAR",
+      "tercih_orani": "1.65",
+      "saat_sirala": "27.12 22:00",
       "kanal": "beIN SPORTS"
     }
   },
@@ -238,8 +334,8 @@
       "mac": "Hull City - Liverpool",
       "skor": "v",
       "durum": "TR 26.12 20:30",
-      "tercih": "MS 1",
-      "oran": "1.65"
+      "tercih": "2.5 UST",
+      "oran": "1.72"
     },
     {
       "id": "401878732",
@@ -247,9 +343,36 @@
       "mac": "Newcastle United - Manchester City",
       "skor": "v",
       "durum": "TR 26.12 23:00",
-      "tercih": "MS 1",
-      "oran": "1.95"
+      "tercih": "KG VAR",
+      "oran": "1.65"
+    },
+    {
+      "id": "401878736",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Coventry City - Chelsea",
+      "skor": "v",
+      "durum": "TR 27.12 17:00",
+      "tercih": "1.5 UST",
+      "oran": "1.32"
+    },
+    {
+      "id": "401879195",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Manchester United - Nottingham Forest",
+      "skor": "v",
+      "durum": "TR 27.12 19:30",
+      "tercih": "1.5 UST",
+      "oran": "1.32"
+    },
+    {
+      "id": "401878735",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Crystal Palace - Arsenal",
+      "skor": "v",
+      "durum": "TR 27.12 22:00",
+      "tercih": "KG VAR",
+      "oran": "1.65"
     }
   ],
-  "guncelleme": "26.12.2026 18:48:17"
+  "guncelleme": "26.12.2026 19:24:36"
 }
