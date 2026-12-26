@@ -1,6 +1,50 @@
 {
-  "takipteki_kupon": {},
-  "kupon": {},
-  "maclar": [],
-  "guncelleme": "26.12.2026 20:26:14"
+  "takipteki_kupon": {
+    "401878733": {
+      "id": "401878733",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 26.12 20:30",
+      "state": "pre",
+      "ev": "Hull City",
+      "skor": "v",
+      "dep": "Liverpool",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "2.5 UST",
+      "tercih_orani": "1.72",
+      "saat_sirala": "26.12 20:30",
+      "kanal": "beIN SPORTS"
+    }
+  },
+  "kupon": {
+    "401878733": {
+      "id": "401878733",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 26.12 20:30",
+      "state": "pre",
+      "ev": "Hull City",
+      "skor": "v",
+      "dep": "Liverpool",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "2.5 UST",
+      "tercih_orani": "1.72",
+      "saat_sirala": "26.12 20:30",
+      "kanal": "beIN SPORTS"
+    }
+  },
+  "maclar": [
+    {
+      "id": "401878733",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Hull City - Liverpool",
+      "skor": "v",
+      "durum": "TR 26.12 20:30",
+      "tercih": "2.5 UST",
+      "oran": "1.72"
+    }
+  ],
+  "guncelleme": "26.12.2026 20:26:29"
 }
