@@ -75,8 +75,8 @@
       "ev_gol": 3,
       "dep_gol": 2,
       "oranlar": "1.95 / 3.30 / 3.40",
-      "tercih": "MS X",
-      "tercih_orani": "3.30",
+      "tercih": "KG VAR",
+      "tercih_orani": "1.68",
       "saat_sirala": "26.12 18:00",
       "kanal": "beIN SPORTS"
     },
@@ -237,8 +237,8 @@
       "ev_gol": 3,
       "dep_gol": 2,
       "oranlar": "1.95 / 3.30 / 3.40",
-      "tercih": "MS X",
-      "tercih_orani": "3.30",
+      "tercih": "KG VAR",
+      "tercih_orani": "1.68",
       "saat_sirala": "26.12 18:00",
       "kanal": "beIN SPORTS"
     },
@@ -366,8 +366,8 @@
       "mac": "Portsmouth - Watford",
       "skor": "3 - 2",
       "durum": "CANLI (75')",
-      "tercih": "MS X",
-      "oran": "3.30"
+      "tercih": "KG VAR",
+      "oran": "1.68"
     },
     {
       "id": "401880070",
@@ -415,5 +415,5 @@
       "oran": "1.48"
     }
   ],
-  "guncelleme": "26.12.2026 19:33:35"
+  "guncelleme": "26.12.2026 19:33:37"
 }
