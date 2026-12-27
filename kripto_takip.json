@@ -8,6 +8,19 @@
       "tp3": 0.25211,
       "tp4": 0.25144,
       "stop": 0.25478,
+      "vurulanlar": [
+        "TP1"
+      ],
+      "tamamlandi": false
+    },
+    "WLFIUSDT": {
+      "yon": "LONG (CROSS)",
+      "giris": 0.006614,
+      "tp1": 0.0066304,
+      "tp2": 0.0066469,
+      "tp3": 0.0066633,
+      "tp4": 0.0066797,
+      "stop": 0.0065976,
       "vurulanlar": [],
       "tamamlandi": false
     }
