@@ -8,6 +8,19 @@
       "tp3": 95.092,
       "tp4": 94.665,
       "stop": 96.796,
+      "vurulanlar": [
+        "TP1"
+      ],
+      "tamamlandi": false
+    },
+    "POWERUSDT": {
+      "yon": "LONG (CROSS)",
+      "giris": 0.13631,
+      "tp1": 0.14148,
+      "tp2": 0.14665,
+      "tp3": 0.15182,
+      "tp4": 0.15698,
+      "stop": 0.13114,
       "vurulanlar": [],
       "tamamlandi": false
     }
