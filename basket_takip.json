@@ -1,3 +1,52 @@
 {
-  "kupon": {}
+  "kupon": {
+    "3410158": {
+      "sira_oncelik": 0,
+      "ts": "1798329600",
+      "id": "3410158",
+      "lig": "ABD Amerika Basketbol Ligi",
+      "durum": "CANLI (Halftime)",
+      "ev": "Orlando",
+      "skor": "43 - 53",
+      "dep": "Toronto",
+      "iy": "-",
+      "tercih": "4. Ceyrek / Mac Sonu UST",
+      "oran": "1.27",
+      "guven": "%85",
+      "analiz": "Canli Mac Orani: 1.27 | Periyot Guncel",
+      "state": "in"
+    },
+    "3410167": {
+      "sira_oncelik": 0,
+      "ts": "1798333200",
+      "id": "3410167",
+      "lig": "ABD Amerika Basketbol Ligi",
+      "durum": "CANLI (7:46 - 1st)",
+      "ev": "Dallas",
+      "skor": "8 - 4",
+      "dep": "Phoenix",
+      "iy": "-",
+      "tercih": "Mac Sonu Handikap",
+      "oran": "1.32",
+      "guven": "%81",
+      "analiz": "Canli Mac Orani: 1.32 | Periyot Guncel",
+      "state": "in"
+    },
+    "3410160": {
+      "sira_oncelik": 0,
+      "ts": "1798333200",
+      "id": "3410160",
+      "lig": "ABD Amerika Basketbol Ligi",
+      "durum": "CANLI (8:07 - 1st)",
+      "ev": "Chicago",
+      "skor": "10 - 10",
+      "dep": "Detroit",
+      "iy": "-",
+      "tercih": "MS 1 (Canli)",
+      "oran": "1.87",
+      "guven": "%62",
+      "analiz": "Canli Mac Orani: 1.87 | Periyot Guncel",
+      "state": "in"
+    }
+  }
 }
