@@ -1,13 +1,13 @@
 {
   "takipteki_coinler": {
-    "AAVEUSDT": {
-      "yon": "LONG (GUCLU)",
-      "giris": 95.12,
-      "tp1": 95.358,
-      "tp2": 95.596,
-      "tp3": 95.881,
-      "tp4": 96.19,
-      "stop": 94.965,
+    "DOGEUSDT": {
+      "yon": "SHORT (CROSS)",
+      "giris": 0.04851,
+      "tp1": 0.048411,
+      "tp2": 0.048311,
+      "tp3": 0.048212,
+      "tp4": 0.048112,
+      "stop": 0.048609,
       "vurulanlar": [],
       "tamamlandi": false
     }
