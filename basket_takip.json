@@ -1,3 +1,68 @@
 {
-  "kupon": {}
+  "kupon": {
+    "3410167": {
+      "sira_oncelik": 1,
+      "ts": "1798333200",
+      "id": "3410167",
+      "lig": "ABD Amerika Basketbol Ligi",
+      "durum": "27.12 04:00",
+      "ev": "Dallas",
+      "skor": "0 - 0",
+      "dep": "Phoenix",
+      "iy": "-",
+      "tercih": "IY 1",
+      "oran": "1.68",
+      "guven": "%66",
+      "analiz": "Ev sahibi ilk yari baskili oyun",
+      "state": "pre"
+    },
+    "3410160": {
+      "sira_oncelik": 1,
+      "ts": "1798333200",
+      "id": "3410160",
+      "lig": "ABD Amerika Basketbol Ligi",
+      "durum": "27.12 04:00",
+      "ev": "Chicago",
+      "skor": "0 - 0",
+      "dep": "Detroit",
+      "iy": "-",
+      "tercih": "MS 1",
+      "oran": "1.52",
+      "guven": "%72",
+      "analiz": "Ev sahibi ic saha galibiyet egilimi",
+      "state": "pre"
+    },
+    "3410164": {
+      "sira_oncelik": 1,
+      "ts": "1798342200",
+      "id": "3410164",
+      "lig": "ABD Amerika Basketbol Ligi",
+      "durum": "27.12 06:30",
+      "ev": "LA Clippers",
+      "skor": "0 - 0",
+      "dep": "Memphis",
+      "iy": "-",
+      "tercih": "1. Ceyrek 1",
+      "oran": "1.75",
+      "guven": "%64",
+      "analiz": "Ev sahibi maca hizli baslangic",
+      "state": "pre"
+    },
+    "3410163": {
+      "sira_oncelik": 1,
+      "ts": "1798403400",
+      "id": "3410163",
+      "lig": "ABD Amerika Basketbol Ligi",
+      "durum": "27.12 23:30",
+      "ev": "Houston",
+      "skor": "0 - 0",
+      "dep": "Oklahoma",
+      "iy": "-",
+      "tercih": "Toplam Sayi UST",
+      "oran": "1.72",
+      "guven": "%65",
+      "analiz": "Hizli hucum temposu ve yuksek skor",
+      "state": "pre"
+    }
+  }
 }
