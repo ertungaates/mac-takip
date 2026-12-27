@@ -1,13 +1,13 @@
 {
   "takipteki_coinler": {
-    "PIPPINUSDT": {
-      "yon": "LONG (CROSS)",
-      "giris": 0.010704,
-      "tp1": 0.010783,
-      "tp2": 0.010862,
-      "tp3": 0.010941,
-      "tp4": 0.01102,
-      "stop": 0.010625,
+    "HOMEUSDT": {
+      "yon": "SHORT (CROSS)",
+      "giris": 0.009216,
+      "tp1": 0.0090711,
+      "tp2": 0.0089262,
+      "tp3": 0.0087813,
+      "tp4": 0.0086364,
+      "stop": 0.0093609,
       "vurulanlar": [],
       "tamamlandi": false
     }
