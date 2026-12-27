@@ -1,13 +1,13 @@
 {
   "takipteki_coinler": {
-    "BNBUSDT": {
-      "yon": "LONG",
-      "giris": 466.8,
-      "tp1": 467.97,
-      "tp2": 469.13,
-      "tp3": 470.53,
-      "tp4": 472.05,
-      "stop": 466.04,
+    "BTCUSDT": {
+      "yon": "SHORT",
+      "giris": 49284.0,
+      "tp1": 49160.0,
+      "tp2": 49037.0,
+      "tp3": 48889.0,
+      "tp4": 48729.0,
+      "stop": 49364.0,
       "vurulanlar": [],
       "tamamlandi": false
     }
