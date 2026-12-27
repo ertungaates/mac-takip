@@ -1,6 +1,91 @@
 {
-  "takipteki_kupon": {},
-  "kupon": {},
-  "maclar": [],
-  "guncelleme": "27.12.2026 13:24:03"
+  "takipteki_kupon": {
+    "401879195": {
+      "id": "401879195",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 27.12 19:30",
+      "state": "pre",
+      "ev": "Manchester United",
+      "skor": "v",
+      "dep": "Nottingham Forest",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
+      "saat_sirala": "27.12 19:30",
+      "kanal": "beIN SPORTS"
+    },
+    "401878735": {
+      "id": "401878735",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 27.12 22:00",
+      "state": "pre",
+      "ev": "Crystal Palace",
+      "skor": "v",
+      "dep": "Arsenal",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "KG VAR",
+      "tercih_orani": "1.65",
+      "saat_sirala": "27.12 22:00",
+      "kanal": "beIN SPORTS"
+    }
+  },
+  "kupon": {
+    "401879195": {
+      "id": "401879195",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 27.12 19:30",
+      "state": "pre",
+      "ev": "Manchester United",
+      "skor": "v",
+      "dep": "Nottingham Forest",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
+      "saat_sirala": "27.12 19:30",
+      "kanal": "beIN SPORTS"
+    },
+    "401878735": {
+      "id": "401878735",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 27.12 22:00",
+      "state": "pre",
+      "ev": "Crystal Palace",
+      "skor": "v",
+      "dep": "Arsenal",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "KG VAR",
+      "tercih_orani": "1.65",
+      "saat_sirala": "27.12 22:00",
+      "kanal": "beIN SPORTS"
+    }
+  },
+  "maclar": [
+    {
+      "id": "401879195",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Manchester United - Nottingham Forest",
+      "skor": "v",
+      "durum": "TR 27.12 19:30",
+      "tercih": "1.5 UST",
+      "oran": "1.32"
+    },
+    {
+      "id": "401878735",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Crystal Palace - Arsenal",
+      "skor": "v",
+      "durum": "TR 27.12 22:00",
+      "tercih": "KG VAR",
+      "oran": "1.65"
+    }
+  ],
+  "guncelleme": "27.12.2026 19:14:27"
 }
