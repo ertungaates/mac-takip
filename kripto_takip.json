@@ -1,39 +1,13 @@
 {
   "takipteki_coinler": {
-    "BTCUSDT": {
-      "yon": "SHORT",
-      "giris": 49284.0,
-      "tp1": 49160.0,
-      "tp2": 49037.0,
-      "tp3": 48889.0,
-      "tp4": 48729.0,
-      "stop": 49364.0,
-      "vurulanlar": [
-        "STOP"
-      ],
-      "tamamlandi": true
-    },
-    "AAVEUSDT": {
+    "WLDUSDT": {
       "yon": "SHORT (CROSS)",
-      "giris": 94.65,
-      "tp1": 94.532,
-      "tp2": 94.415,
-      "tp3": 94.297,
-      "tp4": 94.18,
-      "stop": 94.768,
-      "vurulanlar": [
-        "TP1"
-      ],
-      "tamamlandi": false
-    },
-    "MOVRUSDT": {
-      "yon": "LONG (CROSS)",
-      "giris": 0.11958,
-      "tp1": 0.12145,
-      "tp2": 0.12333,
-      "tp3": 0.1252,
-      "tp4": 0.12708,
-      "stop": 0.11771,
+      "giris": 0.25411,
+      "tp1": 0.25344,
+      "tp2": 0.25278,
+      "tp3": 0.25211,
+      "tp4": 0.25144,
+      "stop": 0.25478,
       "vurulanlar": [],
       "tamamlandi": false
     }
