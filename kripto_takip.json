@@ -1,16 +1,14 @@
 {
   "takipteki_coinler": {
     "AAVEUSDT": {
-      "yon": "SHORT (CROSS)",
-      "giris": 96.37,
-      "tp1": 95.944,
-      "tp2": 95.518,
-      "tp3": 95.092,
-      "tp4": 94.665,
-      "stop": 96.796,
-      "vurulanlar": [
-        "TP1"
-      ],
+      "yon": "LONG (AKTIF)",
+      "giris": 95.82,
+      "tp1": 96.4,
+      "tp2": 96.981,
+      "tp3": 97.678,
+      "tp4": 98.432,
+      "stop": 95.443,
+      "vurulanlar": [],
       "tamamlandi": false
     },
     "POWERUSDT": {
