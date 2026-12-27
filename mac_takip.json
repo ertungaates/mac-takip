@@ -1,6 +1,91 @@
 {
-  "takipteki_kupon": {},
-  "kupon": {},
-  "maclar": [],
-  "guncelleme": "27.12.2026 10:25:12"
+  "takipteki_kupon": {
+    "IDD_3409942": {
+      "id": "IDD_3409942",
+      "lig": "BAE 1. Lig",
+      "durum": "TR 27.12 15:45",
+      "state": "pre",
+      "ev": "Dibba",
+      "skor": "v",
+      "dep": "Al Urooba UAE",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "2.97 / 2.97 / 1.84",
+      "tercih": "MS 2",
+      "tercih_orani": "1.84",
+      "saat_sirala": "27.12 15:45",
+      "kanal": "Iddaa / Web"
+    },
+    "IDD_3409940": {
+      "id": "IDD_3409940",
+      "lig": "BAE 1. Lig",
+      "durum": "TR 27.12 15:50",
+      "state": "pre",
+      "ev": "AL Ittifaq",
+      "skor": "v",
+      "dep": "Fujairah FC",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "3.48 / 3.45 / 1.57",
+      "tercih": "MS 2",
+      "tercih_orani": "1.57",
+      "saat_sirala": "27.12 15:50",
+      "kanal": "Iddaa / Web"
+    }
+  },
+  "kupon": {
+    "IDD_3409942": {
+      "id": "IDD_3409942",
+      "lig": "BAE 1. Lig",
+      "durum": "TR 27.12 15:45",
+      "state": "pre",
+      "ev": "Dibba",
+      "skor": "v",
+      "dep": "Al Urooba UAE",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "2.97 / 2.97 / 1.84",
+      "tercih": "MS 2",
+      "tercih_orani": "1.84",
+      "saat_sirala": "27.12 15:45",
+      "kanal": "Iddaa / Web"
+    },
+    "IDD_3409940": {
+      "id": "IDD_3409940",
+      "lig": "BAE 1. Lig",
+      "durum": "TR 27.12 15:50",
+      "state": "pre",
+      "ev": "AL Ittifaq",
+      "skor": "v",
+      "dep": "Fujairah FC",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "3.48 / 3.45 / 1.57",
+      "tercih": "MS 2",
+      "tercih_orani": "1.57",
+      "saat_sirala": "27.12 15:50",
+      "kanal": "Iddaa / Web"
+    }
+  },
+  "maclar": [
+    {
+      "id": "IDD_3409942",
+      "lig": "BAE 1. Lig",
+      "mac": "Dibba - Al Urooba UAE",
+      "skor": "v",
+      "durum": "TR 27.12 15:45",
+      "tercih": "MS 2",
+      "oran": "1.84"
+    },
+    {
+      "id": "IDD_3409940",
+      "lig": "BAE 1. Lig",
+      "mac": "AL Ittifaq - Fujairah FC",
+      "skor": "v",
+      "durum": "TR 27.12 15:50",
+      "tercih": "MS 2",
+      "oran": "1.57"
+    }
+  ],
+  "guncelleme": "27.12.2026 13:23:45"
 }
