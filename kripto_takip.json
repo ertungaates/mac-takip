@@ -1,24 +1,13 @@
 {
   "takipteki_coinler": {
-    "AAVEUSDT": {
-      "yon": "LONG (AKTIF)",
-      "giris": 95.82,
-      "tp1": 96.4,
-      "tp2": 96.981,
-      "tp3": 97.678,
-      "tp4": 98.432,
-      "stop": 95.443,
-      "vurulanlar": [],
-      "tamamlandi": false
-    },
-    "POWERUSDT": {
+    "PIPPINUSDT": {
       "yon": "LONG (CROSS)",
-      "giris": 0.13631,
-      "tp1": 0.14148,
-      "tp2": 0.14665,
-      "tp3": 0.15182,
-      "tp4": 0.15698,
-      "stop": 0.13114,
+      "giris": 0.010704,
+      "tp1": 0.010783,
+      "tp2": 0.010862,
+      "tp3": 0.010941,
+      "tp4": 0.01102,
+      "stop": 0.010625,
       "vurulanlar": [],
       "tamamlandi": false
     }
