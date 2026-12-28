@@ -1,13 +1,13 @@
 {
   "takipteki_coinler": {
     "MAGMAUSDT": {
-      "yon": "BEKLEMEDE",
-      "giris": 0.65973,
-      "tp1": 0.62674,
-      "tp2": 0.59376,
-      "tp3": 0.55417,
-      "tp4": 0.51129,
-      "stop": 0.68117,
+      "yon": "SHORT (GUCLU)",
+      "giris": 0.74495,
+      "tp1": 0.7077,
+      "tp2": 0.67046,
+      "tp3": 0.62576,
+      "tp4": 0.57734,
+      "stop": 0.76916,
       "vurulanlar": [],
       "tamamlandi": false
     }
