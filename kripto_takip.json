@@ -1,13 +1,13 @@
 {
   "takipteki_coinler": {
     "HOMEUSDT": {
-      "yon": "LONG (GUCLU)",
-      "giris": 0.009828,
-      "tp1": 0.0098649,
-      "tp2": 0.0099018,
-      "tp3": 0.009946,
-      "tp4": 0.009994,
-      "stop": 0.009804,
+      "yon": "SHORT (GUCLU)",
+      "giris": 0.009807,
+      "tp1": 0.0097121,
+      "tp2": 0.0096171,
+      "tp3": 0.0095032,
+      "tp4": 0.0093798,
+      "stop": 0.0098687,
       "vurulanlar": [],
       "tamamlandi": false
     }
