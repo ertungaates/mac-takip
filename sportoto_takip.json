@@ -1,11 +1,11 @@
 {
-  "program": "2026/2027 Sezonu - 24. Oyun Programı",
-  "tarih": "23.12.2026 15:23",
+  "program": "2026/2027 Sezonu - 25. Oyun Programı",
+  "tarih": "28.12.2026 19:16",
   "bildirildi": false,
   "maclar": [
     {
       "no": 1,
-      "ev": "Aston Villa",
+      "ev": "Hull City",
       "dep": "Leeds United",
       "tercihler": [
         "1"
@@ -15,17 +15,7 @@
     },
     {
       "no": 2,
-      "ev": "Everton",
-      "dep": "Sunderland",
-      "tercihler": [
-        "1"
-      ],
-      "skor": "-",
-      "bitti": false
-    },
-    {
-      "no": 3,
-      "ev": "Fulham",
+      "ev": "Tottenham",
       "dep": "Brighton",
       "tercihler": [
         "1"
@@ -34,8 +24,18 @@
       "bitti": false
     },
     {
+      "no": 3,
+      "ev": "Everton",
+      "dep": "Manchester City",
+      "tercihler": [
+        "2"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
       "no": 4,
-      "ev": "Ipswich Town",
+      "ev": "Coventry",
       "dep": "Brentford",
       "tercihler": [
         "1"
@@ -45,7 +45,7 @@
     },
     {
       "no": 5,
-      "ev": "Tottenham",
+      "ev": "Crystal Palace",
       "dep": "Bournemouth",
       "tercihler": [
         "1"
@@ -55,47 +55,7 @@
     },
     {
       "no": 6,
-      "ev": "Hull City",
-      "dep": "Liverpool",
-      "tercihler": [
-        "2"
-      ],
-      "skor": "-",
-      "bitti": false
-    },
-    {
-      "no": 7,
-      "ev": "Newcastle United",
-      "dep": "Manchester City",
-      "tercihler": [
-        "2"
-      ],
-      "skor": "-",
-      "bitti": false
-    },
-    {
-      "no": 8,
-      "ev": "Coventry",
-      "dep": "Chelsea",
-      "tercihler": [
-        "1"
-      ],
-      "skor": "-",
-      "bitti": false
-    },
-    {
-      "no": 9,
-      "ev": "Manchester United",
-      "dep": "Nottingham Forest",
-      "tercihler": [
-        "1"
-      ],
-      "skor": "-",
-      "bitti": false
-    },
-    {
-      "no": 10,
-      "ev": "Crystal Palace",
+      "ev": "Fulham",
       "dep": "Arsenal",
       "tercihler": [
         "2"
@@ -104,9 +64,49 @@
       "bitti": false
     },
     {
+      "no": 7,
+      "ev": "Manchester United",
+      "dep": "Sunderland",
+      "tercihler": [
+        "1"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 8,
+      "ev": "Newcastle United",
+      "dep": "Nottingham Forest",
+      "tercihler": [
+        "1"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 9,
+      "ev": "Aston Villa",
+      "dep": "Liverpool",
+      "tercihler": [
+        "2"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
+      "no": 10,
+      "ev": "Ipswich Town",
+      "dep": "Chelsea",
+      "tercihler": [
+        "1"
+      ],
+      "skor": "-",
+      "bitti": false
+    },
+    {
       "no": 11,
-      "ev": "Club Brugge",
-      "dep": "Charleroi",
+      "ev": "Benfica",
+      "dep": "Sporting Lizbon",
       "tercihler": [
         "1"
       ],
@@ -115,8 +115,8 @@
     },
     {
       "no": 12,
-      "ev": "Kortrijk",
-      "dep": "Cercle Brugge",
+      "ev": "Swansea City",
+      "dep": "Queens Park Rangers",
       "tercihler": [
         "1"
       ],
@@ -125,8 +125,8 @@
     },
     {
       "no": 13,
-      "ev": "Standard Liege",
-      "dep": "Union Saint Gilloise",
+      "ev": "Watford",
+      "dep": "Wolverhampton",
       "tercihler": [
         "1"
       ],
@@ -135,8 +135,8 @@
     },
     {
       "no": 14,
-      "ev": "KAA Gent",
-      "dep": "Antwerp",
+      "ev": "Birmingham",
+      "dep": "Cardiff City",
       "tercihler": [
         "1"
       ],
@@ -145,8 +145,8 @@
     },
     {
       "no": 15,
-      "ev": "Mechelen",
-      "dep": "Zulte Waregem",
+      "ev": "Southampton",
+      "dep": "West Ham",
       "tercihler": [
         "1"
       ],
