@@ -19,7 +19,6 @@
       "ev": "Tottenham",
       "dep": "Brighton",
       "tercihler": [
-        "1",
         "0"
       ],
       "skor": "-",
@@ -41,8 +40,7 @@
       "ev": "Coventry",
       "dep": "Brentford",
       "tercihler": [
-        "1",
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -52,8 +50,7 @@
       "ev": "Crystal Palace",
       "dep": "Bournemouth",
       "tercihler": [
-        "1",
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -63,8 +60,7 @@
       "ev": "Fulham",
       "dep": "Arsenal",
       "tercihler": [
-        "0",
-        "2"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -74,7 +70,6 @@
       "ev": "Manchester United",
       "dep": "Sunderland",
       "tercihler": [
-        "1",
         "0"
       ],
       "skor": "-",
@@ -96,8 +91,7 @@
       "ev": "Aston Villa",
       "dep": "Liverpool",
       "tercihler": [
-        "0",
-        "2"
+        "0"
       ],
       "skor": "-",
       "bitti": false
@@ -107,8 +101,7 @@
       "ev": "Ipswich Town",
       "dep": "Chelsea",
       "tercihler": [
-        "1",
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
@@ -129,7 +122,6 @@
       "ev": "Swansea City",
       "dep": "Queens Park Rangers",
       "tercihler": [
-        "1",
         "0"
       ],
       "skor": "-",
@@ -151,8 +143,7 @@
       "ev": "Birmingham",
       "dep": "Cardiff City",
       "tercihler": [
-        "1",
-        "0"
+        "1"
       ],
       "skor": "-",
       "bitti": false
