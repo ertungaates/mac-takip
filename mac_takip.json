@@ -127,6 +127,118 @@
       "tercih_orani": "1.65",
       "saat_sirala": "29.12 23:45",
       "kanal": "Web / Yurtdisi"
+    },
+    "401878730": {
+      "id": "401878730",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 30.12 22:30",
+      "state": "pre",
+      "ev": "Coventry City",
+      "skor": "v",
+      "dep": "Brentford",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
+      "saat_sirala": "30.12 22:30",
+      "kanal": "beIN SPORTS"
+    },
+    "401879193": {
+      "id": "401879193",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 30.12 22:30",
+      "state": "pre",
+      "ev": "Crystal Palace",
+      "skor": "v",
+      "dep": "AFC Bournemouth",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.95 / 3.30 / 3.40",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
+      "saat_sirala": "30.12 22:30",
+      "kanal": "beIN SPORTS"
+    },
+    "401879191": {
+      "id": "401879191",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 30.12 22:30",
+      "state": "pre",
+      "ev": "Fulham",
+      "skor": "v",
+      "dep": "Arsenal",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
+      "saat_sirala": "30.12 22:30",
+      "kanal": "beIN SPORTS"
+    },
+    "401879188": {
+      "id": "401879188",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 30.12 22:30",
+      "state": "pre",
+      "ev": "Manchester United",
+      "skor": "v",
+      "dep": "Sunderland",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
+      "saat_sirala": "30.12 22:30",
+      "kanal": "beIN SPORTS"
+    },
+    "401879187": {
+      "id": "401879187",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 30.12 22:30",
+      "state": "pre",
+      "ev": "Newcastle United",
+      "skor": "v",
+      "dep": "Nottingham Forest",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.95 / 3.30 / 3.40",
+      "tercih": "2.5 UST",
+      "tercih_orani": "1.72",
+      "saat_sirala": "30.12 22:30",
+      "kanal": "beIN SPORTS"
+    },
+    "401879194": {
+      "id": "401879194",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 30.12 23:15",
+      "state": "pre",
+      "ev": "Aston Villa",
+      "skor": "v",
+      "dep": "Liverpool",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.95 / 3.30 / 3.40",
+      "tercih": "KG VAR",
+      "tercih_orani": "1.65",
+      "saat_sirala": "30.12 23:15",
+      "kanal": "beIN SPORTS"
+    },
+    "401879189": {
+      "id": "401879189",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 30.12 23:15",
+      "state": "pre",
+      "ev": "Ipswich Town",
+      "skor": "v",
+      "dep": "Chelsea",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
+      "saat_sirala": "30.12 23:15",
+      "kanal": "beIN SPORTS"
     }
   },
   "kupon": {
@@ -257,6 +369,118 @@
       "tercih_orani": "1.65",
       "saat_sirala": "29.12 23:45",
       "kanal": "Web / Yurtdisi"
+    },
+    "401878730": {
+      "id": "401878730",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 30.12 22:30",
+      "state": "pre",
+      "ev": "Coventry City",
+      "skor": "v",
+      "dep": "Brentford",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
+      "saat_sirala": "30.12 22:30",
+      "kanal": "beIN SPORTS"
+    },
+    "401879193": {
+      "id": "401879193",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 30.12 22:30",
+      "state": "pre",
+      "ev": "Crystal Palace",
+      "skor": "v",
+      "dep": "AFC Bournemouth",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.95 / 3.30 / 3.40",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
+      "saat_sirala": "30.12 22:30",
+      "kanal": "beIN SPORTS"
+    },
+    "401879191": {
+      "id": "401879191",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 30.12 22:30",
+      "state": "pre",
+      "ev": "Fulham",
+      "skor": "v",
+      "dep": "Arsenal",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
+      "saat_sirala": "30.12 22:30",
+      "kanal": "beIN SPORTS"
+    },
+    "401879188": {
+      "id": "401879188",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 30.12 22:30",
+      "state": "pre",
+      "ev": "Manchester United",
+      "skor": "v",
+      "dep": "Sunderland",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
+      "saat_sirala": "30.12 22:30",
+      "kanal": "beIN SPORTS"
+    },
+    "401879187": {
+      "id": "401879187",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 30.12 22:30",
+      "state": "pre",
+      "ev": "Newcastle United",
+      "skor": "v",
+      "dep": "Nottingham Forest",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.95 / 3.30 / 3.40",
+      "tercih": "2.5 UST",
+      "tercih_orani": "1.72",
+      "saat_sirala": "30.12 22:30",
+      "kanal": "beIN SPORTS"
+    },
+    "401879194": {
+      "id": "401879194",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 30.12 23:15",
+      "state": "pre",
+      "ev": "Aston Villa",
+      "skor": "v",
+      "dep": "Liverpool",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.95 / 3.30 / 3.40",
+      "tercih": "KG VAR",
+      "tercih_orani": "1.65",
+      "saat_sirala": "30.12 23:15",
+      "kanal": "beIN SPORTS"
+    },
+    "401879189": {
+      "id": "401879189",
+      "lig": "Ingiltere Premiere Lig",
+      "durum": "TR 30.12 23:15",
+      "state": "pre",
+      "ev": "Ipswich Town",
+      "skor": "v",
+      "dep": "Chelsea",
+      "ev_gol": 0,
+      "dep_gol": 0,
+      "oranlar": "1.65 / 3.30 / 4.40",
+      "tercih": "1.5 UST",
+      "tercih_orani": "1.32",
+      "saat_sirala": "30.12 23:15",
+      "kanal": "beIN SPORTS"
     }
   },
   "maclar": [
@@ -331,50 +555,70 @@
       "durum": "TR 29.12 23:45",
       "tercih": "KG VAR",
       "oran": "1.65"
+    },
+    {
+      "id": "401878730",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Coventry City - Brentford",
+      "skor": "v",
+      "durum": "TR 30.12 22:30",
+      "tercih": "1.5 UST",
+      "oran": "1.32"
+    },
+    {
+      "id": "401879193",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Crystal Palace - AFC Bournemouth",
+      "skor": "v",
+      "durum": "TR 30.12 22:30",
+      "tercih": "1.5 UST",
+      "oran": "1.32"
+    },
+    {
+      "id": "401879191",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Fulham - Arsenal",
+      "skor": "v",
+      "durum": "TR 30.12 22:30",
+      "tercih": "1.5 UST",
+      "oran": "1.32"
+    },
+    {
+      "id": "401879188",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Manchester United - Sunderland",
+      "skor": "v",
+      "durum": "TR 30.12 22:30",
+      "tercih": "1.5 UST",
+      "oran": "1.32"
+    },
+    {
+      "id": "401879187",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Newcastle United - Nottingham Forest",
+      "skor": "v",
+      "durum": "TR 30.12 22:30",
+      "tercih": "2.5 UST",
+      "oran": "1.72"
+    },
+    {
+      "id": "401879194",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Aston Villa - Liverpool",
+      "skor": "v",
+      "durum": "TR 30.12 23:15",
+      "tercih": "KG VAR",
+      "oran": "1.65"
+    },
+    {
+      "id": "401879189",
+      "lig": "Ingiltere Premiere Lig",
+      "mac": "Ipswich Town - Chelsea",
+      "skor": "v",
+      "durum": "TR 30.12 23:15",
+      "tercih": "1.5 UST",
+      "oran": "1.32"
     }
   ],
-  "guncelleme": "28.12.2026 19:43:43",
-  "son_skorlar": {
-    "401879190": [
-      0,
-      5,
-      "post"
-    ],
-    "401879186": [
-      1,
-      1,
-      "post"
-    ],
-    "401879192": [
-      0,
-      0,
-      "post"
-    ],
-    "401885354": [
-      0,
-      2,
-      "post"
-    ],
-    "401885355": [
-      1,
-      1,
-      "post"
-    ],
-    "401885352": [
-      3,
-      1,
-      "post"
-    ],
-    "401885357": [
-      2,
-      2,
-      "post"
-    ],
-    "401885350": [
-      3,
-      1,
-      "post"
-    ]
-  },
-  "bildirilen_kupon_imza": "401879186|401879190|401879192|401885350|401885352|401885354|401885355|401885357"
+  "guncelleme": "30.12.2026 11:09:39"
 }
