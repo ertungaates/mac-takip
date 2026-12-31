@@ -192,22 +192,6 @@
       "saat_sirala": "31.12 23:00",
       "kanal": "Iddaa / Web"
     },
-    "IDD_3485862": {
-      "id": "IDD_3485862",
-      "lig": "Jamaika Premier Lig",
-      "durum": "TR 31.12 23:00",
-      "state": "pre",
-      "ev": "Portmore United",
-      "skor": "v",
-      "dep": "Arnett Gardens FC",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "1.99 / 2.33 / 3.53",
-      "tercih": "MS 1",
-      "tercih_orani": "1.99",
-      "saat_sirala": "31.12 23:00",
-      "kanal": "Iddaa / Web"
-    },
     "IDD_3485865": {
       "id": "IDD_3485865",
       "lig": "Jamaika Premier Lig",
@@ -418,22 +402,6 @@
       "saat_sirala": "31.12 23:00",
       "kanal": "Iddaa / Web"
     },
-    "IDD_3485862": {
-      "id": "IDD_3485862",
-      "lig": "Jamaika Premier Lig",
-      "durum": "TR 31.12 23:00",
-      "state": "pre",
-      "ev": "Portmore United",
-      "skor": "v",
-      "dep": "Arnett Gardens FC",
-      "ev_gol": 0,
-      "dep_gol": 0,
-      "oranlar": "1.99 / 2.33 / 3.53",
-      "tercih": "MS 1",
-      "tercih_orani": "1.99",
-      "saat_sirala": "31.12 23:00",
-      "kanal": "Iddaa / Web"
-    },
     "IDD_3485865": {
       "id": "IDD_3485865",
       "lig": "Jamaika Premier Lig",
@@ -561,15 +529,6 @@
       "oran": "1.95"
     },
     {
-      "id": "IDD_3485862",
-      "lig": "Jamaika Premier Lig",
-      "mac": "Portmore United - Arnett Gardens FC",
-      "skor": "v",
-      "durum": "TR 31.12 23:00",
-      "tercih": "MS 1",
-      "oran": "1.99"
-    },
-    {
       "id": "IDD_3485865",
       "lig": "Jamaika Premier Lig",
       "mac": "Cavalier FC - Mount Pleasant FC",
@@ -579,5 +538,5 @@
       "oran": "1.79"
     }
   ],
-  "guncelleme": "31.12.2026 10:18:31"
+  "guncelleme": "31.12.2026 12:58:28"
 }
